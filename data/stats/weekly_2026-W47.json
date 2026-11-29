@@ -1,8 +1,8 @@
 {
  "week_key": "2026-W47",
- "generated_at": "2026-11-29T03:57:32+08:00",
- "total": 1440,
- "fact_count": 1259,
+ "generated_at": "2026-11-29T10:03:10+08:00",
+ "total": 1441,
+ "fact_count": 1260,
  "opinion_count": 181,
  "track_activity": [
   {
@@ -37,9 +37,9 @@
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 86,
+   "count": 87,
    "opinion_count": 8,
-   "score": 2549.0
+   "score": 2570.4
   },
   {
    "track_id": "INV-EXIT",
@@ -66,7 +66,7 @@
    "is_focus": false,
    "count": 66,
    "opinion_count": 4,
-   "score": 1848.0
+   "score": 1846.2
   },
   {
    "track_id": "TEC-COMPUTE",
@@ -214,7 +214,7 @@
   }
  ],
  "market_dist": {
-  "M-GL": 1158,
+  "M-GL": 1159,
   "M-CN": 86,
   "M-A": 76,
   "M-HK": 120
@@ -222,7 +222,7 @@
  "importance_dist": {
   "normal": 288,
   "critical": 51,
-  "low": 813,
+  "low": 814,
   "important": 107
  },
  "source_dist": {
@@ -238,7 +238,7 @@
   "The Decoder": 53,
   "MIT 科技评论": 15,
   "量子位": 1,
-  "Simon Willison": 15,
+  "Simon Willison": 16,
   "Google AI 博客": 3,
   "美联储": 3
  },
@@ -404,7 +404,7 @@
    "count": 13
   }
  ],
- "total_score": 29527.6,
+ "total_score": 29547.2,
  "other_count": 286,
  "other_opinion_count": 20
 }
