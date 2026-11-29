@@ -1,36 +1,36 @@
 {
  "week_key": "2026-W48",
- "generated_at": "2026-11-29T19:52:32+08:00",
- "total": 1192,
- "fact_count": 1015,
- "opinion_count": 177,
+ "generated_at": "2026-11-30T04:29:41+08:00",
+ "total": 1238,
+ "fact_count": 1052,
+ "opinion_count": 186,
  "track_activity": [
   {
    "track_id": "TEC-AI",
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 111,
-   "opinion_count": 9,
-   "score": 3418.2
+   "count": 117,
+   "opinion_count": 11,
+   "score": 3636.6
   },
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 73,
-   "opinion_count": 10,
-   "score": 2339.2
+   "count": 74,
+   "opinion_count": 13,
+   "score": 2360.0
   },
   {
    "track_id": "MAC-TRADE",
    "name": "国际贸易与地缘",
    "domain": "macro",
    "is_focus": false,
-   "count": 75,
+   "count": 81,
    "opinion_count": 11,
-   "score": 2020.2
+   "score": 2188.2
   },
   {
    "track_id": "TEC-CLOUD",
@@ -38,89 +38,89 @@
    "domain": "tech",
    "is_focus": false,
    "count": 48,
-   "opinion_count": 1,
-   "score": 1369.8
-  },
-  {
-   "track_id": "TEC-AUTO",
-   "name": "自动驾驶与智能车",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 38,
    "opinion_count": 2,
-   "score": 1215.8
-  },
-  {
-   "track_id": "TEC-COMPUTE",
-   "name": "算力与基础设施",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 37,
-   "opinion_count": 4,
-   "score": 1155.4
+   "score": 1375.2
   },
   {
    "track_id": "TEC-CE",
    "name": "消费电子与智能硬件",
    "domain": "tech",
    "is_focus": false,
-   "count": 42,
+   "count": 51,
    "opinion_count": 4,
-   "score": 1138.8
+   "score": 1368.6
   },
   {
-   "track_id": "TEC-SEMI",
-   "name": "半导体",
+   "track_id": "TEC-COMPUTE",
+   "name": "算力与基础设施",
    "domain": "tech",
-   "is_focus": true,
-   "count": 31,
-   "opinion_count": 4,
-   "score": 1084.0
-  },
-  {
-   "track_id": "INV-FLOW",
-   "name": "资金流向与配置",
-   "domain": "investment",
    "is_focus": false,
-   "count": 28,
-   "opinion_count": 7,
-   "score": 1076.8
+   "count": 41,
+   "opinion_count": 5,
+   "score": 1251.2
   },
   {
-   "track_id": "TEC-SEC",
-   "name": "网络安全",
+   "track_id": "TEC-AUTO",
+   "name": "自动驾驶与智能车",
    "domain": "tech",
    "is_focus": false,
    "count": 39,
-   "opinion_count": 2,
-   "score": 1025.4
-  },
-  {
-   "track_id": "MAC-DATA",
-   "name": "增长与景气数据",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 26,
-   "opinion_count": 1,
-   "score": 993.8
+   "opinion_count": 3,
+   "score": 1239.0
   },
   {
    "track_id": "MAC-GLOBAL",
    "name": "全球宏观",
    "domain": "macro",
    "is_focus": false,
-   "count": 35,
-   "opinion_count": 15,
-   "score": 965.6
+   "count": 40,
+   "opinion_count": 16,
+   "score": 1125.4
+  },
+  {
+   "track_id": "INV-FLOW",
+   "name": "资金流向与配置",
+   "domain": "investment",
+   "is_focus": false,
+   "count": 29,
+   "opinion_count": 6,
+   "score": 1104.8
+  },
+  {
+   "track_id": "TEC-SEC",
+   "name": "网络安全",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 40,
+   "opinion_count": 2,
+   "score": 1056.4
+  },
+  {
+   "track_id": "MAC-DATA",
+   "name": "增长与景气数据",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 27,
+   "opinion_count": 1,
+   "score": 1039.8
+  },
+  {
+   "track_id": "TEC-SEMI",
+   "name": "半导体",
+   "domain": "tech",
+   "is_focus": true,
+   "count": 30,
+   "opinion_count": 5,
+   "score": 1002.6
   },
   {
    "track_id": "INV-VC",
    "name": "一级市场投融资",
    "domain": "investment",
    "is_focus": false,
-   "count": 31,
+   "count": 33,
    "opinion_count": 0,
-   "score": 901.0
+   "score": 953.4
   },
   {
    "track_id": "INV-EXIT",
@@ -128,7 +128,7 @@
    "domain": "investment",
    "is_focus": false,
    "count": 24,
-   "opinion_count": 1,
+   "opinion_count": 0,
    "score": 874.8
   },
   {
@@ -136,27 +136,27 @@
    "name": "大宗商品与能源",
    "domain": "macro",
    "is_focus": false,
-   "count": 20,
-   "opinion_count": 2,
-   "score": 761.6
+   "count": 16,
+   "opinion_count": 3,
+   "score": 641.2
   },
   {
    "track_id": "MAC-FP",
    "name": "财政与产业政策",
    "domain": "macro",
    "is_focus": false,
-   "count": 19,
+   "count": 20,
    "opinion_count": 2,
-   "score": 536.2
+   "score": 562.4
   },
   {
    "track_id": "MAC-MP",
    "name": "货币政策与利率",
    "domain": "macro",
    "is_focus": false,
-   "count": 11,
-   "opinion_count": 9,
-   "score": 474.2
+   "count": 13,
+   "opinion_count": 8,
+   "score": 539.2
   },
   {
    "track_id": "TEC-ROBO",
@@ -172,18 +172,27 @@
    "name": "投资政策与监管",
    "domain": "investment",
    "is_focus": false,
-   "count": 10,
+   "count": 9,
    "opinion_count": 0,
-   "score": 318.4
+   "score": 289.2
   },
   {
    "track_id": "INV-VIEW",
    "name": "赛道投资观点",
    "domain": "investment",
    "is_focus": false,
-   "count": 7,
-   "opinion_count": 72,
-   "score": 275.2
+   "count": 6,
+   "opinion_count": 71,
+   "score": 267.0
+  },
+  {
+   "track_id": "MAC-FX",
+   "name": "汇率与资本流动",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 6,
+   "opinion_count": 1,
+   "score": 200.4
   },
   {
    "track_id": "INV-FUND",
@@ -195,61 +204,52 @@
    "score": 193.8
   },
   {
-   "track_id": "MAC-FX",
-   "name": "汇率与资本流动",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 5,
-   "opinion_count": 1,
-   "score": 172.4
-  },
-  {
    "track_id": "MAC-PROP",
    "name": "地产与信贷周期",
    "domain": "macro",
    "is_focus": false,
-   "count": 2,
-   "opinion_count": 3,
-   "score": 62.0
+   "count": 1,
+   "opinion_count": 1,
+   "score": 26.2
   }
  ],
  "market_dist": {
-  "M-GL": 942,
-  "M-CN": 68,
-  "M-A": 74,
-  "M-HK": 108
+  "M-GL": 973,
+  "M-CN": 74,
+  "M-A": 80,
+  "M-HK": 111
  },
  "importance_dist": {
-  "important": 88,
-  "normal": 275,
-  "low": 609,
+  "important": 90,
+  "normal": 278,
+  "low": 641,
   "critical": 43
  },
  "source_dist": {
-  "华尔街见闻": 324,
-  "南华早报": 446,
-  "TechCrunch": 65,
-  "The Decoder": 47,
+  "华尔街见闻": 327,
+  "南华早报": 464,
+  "TechCrunch": 72,
+  "The Decoder": 50,
   "MIT 科技评论": 14,
   "MarkTechPost": 13,
-  "Techmeme": 163,
-  "The Verge": 88,
+  "Techmeme": 170,
+  "The Verge": 95,
   "国家统计局": 2,
   "Simon Willison": 12,
   "OpenAI 官方博客": 7,
   "Google AI 博客": 2,
-  "IEEE Spectrum": 4,
+  "IEEE Spectrum": 5,
   "Google DeepMind": 2,
   "美联储": 3
  },
  "top_entities": [
   {
-   "name": "Huang",
+   "name": "Nvidia",
    "count": 57
   },
   {
-   "name": "Nvidia",
-   "count": 56
+   "name": "Huang",
+   "count": 57
   },
   {
    "name": "Jensen",
@@ -264,52 +264,52 @@
    "count": 34
   },
   {
-   "name": "Sources",
-   "count": 31
+   "name": "Anthropic",
+   "count": 32
   },
   {
-   "name": "Anthropic",
-   "count": 30
+   "name": "Sources",
+   "count": 32
   },
   {
    "name": "OpenAI",
-   "count": 27
+   "count": 28
   },
   {
    "name": "Black",
-   "count": 27
+   "count": 25
   },
   {
    "name": "Financial",
-   "count": 21
+   "count": 22
   },
   {
    "name": "美联储",
-   "count": 20
+   "count": 21
   },
   {
    "name": "GPT",
-   "count": 19
+   "count": 20
   },
   {
    "name": "Meta",
-   "count": 18
+   "count": 19
   },
   {
    "name": "York",
+   "count": 19
+  },
+  {
+   "name": "Claude",
+   "count": 18
+  },
+  {
+   "name": "Washington",
    "count": 17
   },
   {
    "name": "Google",
    "count": 17
-  },
-  {
-   "name": "Claude",
-   "count": 16
-  },
-  {
-   "name": "Washington",
-   "count": 15
   },
   {
    "name": "芯片",
@@ -332,7 +332,15 @@
    "count": 13
   },
   {
+   "name": "SpaceX",
+   "count": 13
+  },
+  {
    "name": "After",
+   "count": 12
+  },
+  {
+   "name": "首席",
    "count": 12
   },
   {
@@ -344,7 +352,7 @@
    "count": 11
   },
   {
-   "name": "首席",
+   "name": "Musk",
    "count": 11
   },
   {
@@ -356,11 +364,19 @@
    "count": 11
   },
   {
+   "name": "Kuomintang",
+   "count": 11
+  },
+  {
    "name": "IPO",
    "count": 10
   },
   {
    "name": "加息",
+   "count": 10
+  },
+  {
+   "name": "Iran",
    "count": 10
   },
   {
@@ -372,11 +388,7 @@
    "count": 10
   },
   {
-   "name": "SpaceX",
-   "count": 10
-  },
-  {
-   "name": "Kuomintang",
+   "name": "Wall",
    "count": 10
   },
   {
@@ -390,21 +402,9 @@
   {
    "name": "数据中心",
    "count": 9
-  },
-  {
-   "name": "Astra",
-   "count": 9
-  },
-  {
-   "name": "Muse",
-   "count": 9
-  },
-  {
-   "name": "算力",
-   "count": 9
   }
  ],
- "total_score": 22721.8,
- "other_count": 288,
- "other_opinion_count": 16
+ "total_score": 23644.6,
+ "other_count": 292,
+ "other_opinion_count": 20
 }

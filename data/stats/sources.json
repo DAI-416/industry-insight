@@ -1,42 +1,42 @@
 [
  {
   "name": "南华早报",
-  "count": 1882
+  "count": 1425
  },
  {
   "name": "华尔街见闻",
-  "count": 1233
+  "count": 926
  },
  {
   "name": "Techmeme",
-  "count": 880
- },
- {
-  "name": "TechCrunch",
-  "count": 420
+  "count": 653
  },
  {
   "name": "The Verge",
-  "count": 410
+  "count": 309
+ },
+ {
+  "name": "TechCrunch",
+  "count": 307
  },
  {
   "name": "The Decoder",
-  "count": 205
+  "count": 154
  },
  {
   "name": "MarkTechPost",
-  "count": 90
+  "count": 65
  },
  {
   "name": "OpenAI 官方博客",
-  "count": 86
+  "count": 61
  },
  {
   "name": "Simon Willison",
-  "count": 66
+  "count": 51
  },
  {
   "name": "MIT 科技评论",
-  "count": 59
+  "count": 43
  }
 ]
