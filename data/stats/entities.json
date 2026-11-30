@@ -1,6 +1,94 @@
 [
  {
+  "name": "Cyber",
+  "count": 5
+ },
+ {
+  "name": "加息",
+  "count": 4
+ },
+ {
+  "name": "Former",
+  "count": 3
+ },
+ {
+  "name": "美联储",
+  "count": 3
+ },
+ {
+  "name": "Anthropic",
+  "count": 3
+ },
+ {
+  "name": "Google",
+  "count": 3
+ },
+ {
+  "name": "Financial",
+  "count": 3
+ },
+ {
+  "name": "半导体",
+  "count": 2
+ },
+ {
   "name": "PMI",
+  "count": 2
+ },
+ {
+  "name": "Jong-un",
+  "count": 2
+ },
+ {
+  "name": "人形机器人",
+  "count": 2
+ },
+ {
+  "name": "芯片",
+  "count": 2
+ },
+ {
+  "name": "算力",
+  "count": 2
+ },
+ {
+  "name": "上市",
+  "count": 2
+ },
+ {
+  "name": "Greater",
+  "count": 2
+ },
+ {
+  "name": "Asia-Pacific",
+  "count": 2
+ },
+ {
+  "name": "Cooperation",
+  "count": 2
+ },
+ {
+  "name": "Series",
+  "count": 2
+ },
+ {
+  "name": "Microsoft",
+  "count": 2
+ },
+ {
+  "name": "Amazon",
+  "count": 2
+ },
+ {
+  "name": "Jensen",
+  "count": 2
+ },
+ {
+  "name": "Huang",
+  "count": 2
+ },
+ {
+  "name": "Reuters",
   "count": 2
  }
 ]
