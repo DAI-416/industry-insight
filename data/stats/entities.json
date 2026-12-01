@@ -1,14 +1,106 @@
 [
  {
+  "name": "Anthropic",
+  "count": 13
+ },
+ {
   "name": "Cyber",
-  "count": 5
+  "count": 12
+ },
+ {
+  "name": "Google",
+  "count": 10
+ },
+ {
+  "name": "Amazon",
+  "count": 8
+ },
+ {
+  "name": "Nvidia",
+  "count": 8
+ },
+ {
+  "name": "OpenAI",
+  "count": 8
+ },
+ {
+  "name": "算力",
+  "count": 6
  },
  {
   "name": "加息",
+  "count": 6
+ },
+ {
+  "name": "芯片",
+  "count": 5
+ },
+ {
+  "name": "融资",
+  "count": 5
+ },
+ {
+  "name": "Apple",
+  "count": 5
+ },
+ {
+  "name": "Bloomberg",
+  "count": 5
+ },
+ {
+  "name": "PMI",
   "count": 4
  },
  {
+  "name": "Jong-un",
+  "count": 4
+ },
+ {
+  "name": "首席",
+  "count": 4
+ },
+ {
+  "name": "GPU",
+  "count": 4
+ },
+ {
+  "name": "Trump",
+  "count": 4
+ },
+ {
+  "name": "Series",
+  "count": 4
+ },
+ {
+  "name": "Huang",
+  "count": 4
+ },
+ {
+  "name": "Jensen",
+  "count": 4
+ },
+ {
+  "name": "Financial",
+  "count": 4
+ },
+ {
+  "name": "半导体",
+  "count": 3
+ },
+ {
+  "name": "密码",
+  "count": 3
+ },
+ {
+  "name": "Prime",
+  "count": 3
+ },
+ {
   "name": "Former",
+  "count": 3
+ },
+ {
+  "name": "人形机器人",
   "count": 3
  },
  {
@@ -16,79 +108,55 @@
   "count": 3
  },
  {
-  "name": "Anthropic",
-  "count": 3
- },
- {
-  "name": "Google",
-  "count": 3
- },
- {
-  "name": "Financial",
-  "count": 3
- },
- {
-  "name": "半导体",
-  "count": 2
- },
- {
-  "name": "PMI",
-  "count": 2
- },
- {
-  "name": "Jong-un",
-  "count": 2
- },
- {
-  "name": "人形机器人",
-  "count": 2
- },
- {
-  "name": "芯片",
-  "count": 2
- },
- {
-  "name": "算力",
-  "count": 2
- },
- {
   "name": "上市",
-  "count": 2
- },
- {
-  "name": "Greater",
-  "count": 2
- },
- {
-  "name": "Asia-Pacific",
-  "count": 2
- },
- {
-  "name": "Cooperation",
-  "count": 2
- },
- {
-  "name": "Series",
-  "count": 2
+  "count": 3
  },
  {
   "name": "Microsoft",
+  "count": 3
+ },
+ {
+  "name": "Andy",
+  "count": 3
+ },
+ {
+  "name": "After",
+  "count": 3
+ },
+ {
+  "name": "Amodei",
+  "count": 3
+ },
+ {
+  "name": "Congress",
+  "count": 3
+ },
+ {
+  "name": "Radio",
   "count": 2
  },
  {
-  "name": "Amazon",
+  "name": "Macau",
   "count": 2
  },
  {
-  "name": "Jensen",
+  "name": "While",
   "count": 2
  },
  {
-  "name": "Huang",
+  "name": "Digital",
   "count": 2
  },
  {
-  "name": "Reuters",
+  "name": "网络安全",
+  "count": 2
+ },
+ {
+  "name": "原油",
+  "count": 2
+ },
+ {
+  "name": "Agent",
   "count": 2
  }
 ]

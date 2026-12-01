@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W47",
- "generated_at": "2026-11-30T21:28:23+08:00",
+ "generated_at": "2026-12-01T13:48:18+08:00",
  "events": [
   {
    "id": "41a256cd9089",
@@ -72411,7 +72411,7 @@
    "summary": "Muru\n\nGraham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since.\n\nMuru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in development and production.\n\nAs he did with wrapture, he's been publishing an extraordinarily detailed account of the project as he works on it - as part of his development process.\n\nHere's everything he's published so far, all in the last three weeks:\n\n2026-11-04 — Twenty years of mod_wsgi, and what comes next",
    "content": "Muru\n\nGraham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since.\n\nMuru is his new, AI-assisted Rust server that aims to provide the best possible tools for running ASGI and WSGI Python apps both in development and production.\n\nAs he did with wrapture, he's been publishing an extraordinarily detailed account of the project as he works on it - as part of his development process.\n\nHere's everything he's published so far, all in the last three weeks:\n\n2026-11-04 — Twenty years of mod_wsgi, and what comes next\n2026-11-05 — A first look at Muru\n2026-11-07 — Muru: looking inside the workers\n2026-11-08 — Muru: how it fits together\n2026-11-09 — Muru: import once, fork many\n2026-11-10 — Muru: HTTPS in development\n2026-11-11 — Muru: WSGI and ASGI together\n2026-11-11 — AI as a lifestyle choice\n2026-11-12 — Muru: releases, not restarts\n2026-11-13 — Muru: canaries without a service mesh\n2026-11-14 — Muru: a better tenant in a container\n2026-11-15 — Muru: working with Kubernetes, not around it\n2026-11-16 — Muru: scaling from what the workers report\n2026-11-17 — Muru: scaling to zero\n2026-11-18 — Muru: overlays on a schedule\n2026-11-19 — Muru: noticing and responding\n2026-11-20 — Muru: a toolbar on every page\n2026-11-21 — Muru: tracing in the toolbar\n2026-11-22 — Muru: when lazy imports help\n\nThat post about AI as a lifestyle choice is particularly worth a read:\n\nThe AI may be doing a lot of the work on the surface, but deciding what isn't good enough yet is still down to me, and twenty years of getting things wrong with mod_wsgi turns out to be useful for that. I am prepared to put in the hard work to keep polishing Muru until it is something I would trust, and something you would too.\n\n Tags: graham-dumpleton, modwsgi, python, wsgi, ai, rust, asgi, generative-ai, llms, ai-assisted-programming",
    "published_at": "2026-11-21T23:56:28+00:00",
-   "fetched_at": "2026-11-30T21:27:25.603539+08:00",
+   "fetched_at": "2026-12-01T13:45:46.017317+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -72432,7 +72432,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 25,
@@ -77592,7 +77592,7 @@
    "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
    "content": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
    "published_at": "2026-11-22T00:00:00+00:00",
-   "fetched_at": "2026-11-30T21:27:25.189575+08:00",
+   "fetched_at": "2026-12-01T13:45:44.965036+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -77613,7 +77613,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "opinion",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 0,
@@ -78342,7 +78342,7 @@
    "summary": "Tool: Select Styling Specimens\n\n I got frustrated at how HTML <select> boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome:\n\nSo I had Claude Fable 5.2 build me this page showing all of the ways they can be styled:\n\nBuild an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser\n\nAfter some experimentation I've decided my favorite CSS for select boxes is this:\n\nselect {\n appearance: none;\n color: #1f2933;\n padding: 0.5em 2.25em 0.5em 0.75em;\n border: 1px solid #c4cbd3;\n border-r",
    "content": "Tool: Select Styling Specimens\n\n I got frustrated at how HTML <select> boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome:\n\nSo I had Claude Fable 5.2 build me this page showing all of the ways they can be styled:\n\nBuild an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser\n\nAfter some experimentation I've decided my favorite CSS for select boxes is this:\n\nselect {\n appearance: none;\n color: #1f2933;\n padding: 0.5em 2.25em 0.5em 0.75em;\n border: 1px solid #c4cbd3;\n border-radius: 6px;\n background: #fff url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23667085' stroke-width='1.5'/%3E%3C/svg%3E\") no-repeat right 0.75em center / 0.75em;\n}\n\nHere's what that looks like in the three browsers:\n\n \n \n Tags: tools, css, html",
    "published_at": "2026-11-22T19:45:06+00:00",
-   "fetched_at": "2026-11-30T21:27:25.603339+08:00",
+   "fetched_at": "2026-12-01T13:45:46.017185+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -78359,14 +78359,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "TEC-CLOUD",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.9,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 29,
+   "importance_score": 25,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -78375,7 +78375,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": true
+    "focus_boost": false
    },
    "ai_summary": "Tool: Select Styling Specimens\n\n I got frustrated at how HTML boxes default to looking different in different browsers, and are (I think) q…",
    "ai_summary_raw": "Tool: Select Styling Specimens\n\n I got frustrated at how HTML boxes default to looking different in different browsers, and are (I think) q…",
