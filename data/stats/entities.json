@@ -1,50 +1,114 @@
 [
  {
   "name": "Anthropic",
-  "count": 13
- },
- {
-  "name": "Cyber",
-  "count": 12
- },
- {
-  "name": "Google",
-  "count": 10
- },
- {
-  "name": "Amazon",
-  "count": 8
+  "count": 18
  },
  {
   "name": "Nvidia",
-  "count": 8
+  "count": 18
+ },
+ {
+  "name": "Google",
+  "count": 17
+ },
+ {
+  "name": "Cyber",
+  "count": 13
+ },
+ {
+  "name": "Amazon",
+  "count": 12
  },
  {
   "name": "OpenAI",
-  "count": 8
+  "count": 12
+ },
+ {
+  "name": "Huang",
+  "count": 10
+ },
+ {
+  "name": "Jensen",
+  "count": 10
  },
  {
   "name": "算力",
-  "count": 6
+  "count": 9
  },
  {
   "name": "加息",
-  "count": 6
- },
- {
-  "name": "芯片",
-  "count": 5
+  "count": 9
  },
  {
   "name": "融资",
-  "count": 5
+  "count": 9
  },
  {
-  "name": "Apple",
-  "count": 5
+  "name": "Jong-un",
+  "count": 8
+ },
+ {
+  "name": "Trump",
+  "count": 8
  },
  {
   "name": "Bloomberg",
+  "count": 8
+ },
+ {
+  "name": "芯片",
+  "count": 7
+ },
+ {
+  "name": "Apple",
+  "count": 7
+ },
+ {
+  "name": "Search",
+  "count": 7
+ },
+ {
+  "name": "Series",
+  "count": 6
+ },
+ {
+  "name": "After",
+  "count": 6
+ },
+ {
+  "name": "数据中心",
+  "count": 6
+ },
+ {
+  "name": "半导体",
+  "count": 5
+ },
+ {
+  "name": "首席",
+  "count": 5
+ },
+ {
+  "name": "美联储",
+  "count": 5
+ },
+ {
+  "name": "GPU",
+  "count": 5
+ },
+ {
+  "name": "Meta",
+  "count": 5
+ },
+ {
+  "name": "SpaceX",
+  "count": 5
+ },
+ {
+  "name": "AI-driven",
+  "count": 5
+ },
+ {
+  "name": "Congress",
   "count": 5
  },
  {
@@ -52,31 +116,19 @@
   "count": 4
  },
  {
-  "name": "Jong-un",
+  "name": "密码",
   "count": 4
  },
  {
-  "name": "首席",
+  "name": "网络安全",
   "count": 4
  },
  {
-  "name": "GPU",
+  "name": "上市",
   "count": 4
  },
  {
-  "name": "Trump",
-  "count": 4
- },
- {
-  "name": "Series",
-  "count": 4
- },
- {
-  "name": "Huang",
-  "count": 4
- },
- {
-  "name": "Jensen",
+  "name": "Donald",
   "count": 4
  },
  {
@@ -84,79 +136,27 @@
   "count": 4
  },
  {
-  "name": "半导体",
-  "count": 3
+  "name": "收购",
+  "count": 4
  },
  {
-  "name": "密码",
-  "count": 3
- },
- {
-  "name": "Prime",
-  "count": 3
- },
- {
-  "name": "Former",
-  "count": 3
- },
- {
-  "name": "人形机器人",
-  "count": 3
- },
- {
-  "name": "美联储",
-  "count": 3
- },
- {
-  "name": "上市",
-  "count": 3
- },
- {
-  "name": "Microsoft",
-  "count": 3
- },
- {
-  "name": "Andy",
-  "count": 3
- },
- {
-  "name": "After",
-  "count": 3
+  "name": "Sources",
+  "count": 4
  },
  {
   "name": "Amodei",
-  "count": 3
+  "count": 4
  },
  {
-  "name": "Congress",
-  "count": 3
+  "name": "Claude",
+  "count": 4
+ },
+ {
+  "name": "Washington",
+  "count": 4
  },
  {
   "name": "Radio",
-  "count": 2
- },
- {
-  "name": "Macau",
-  "count": 2
- },
- {
-  "name": "While",
-  "count": 2
- },
- {
-  "name": "Digital",
-  "count": 2
- },
- {
-  "name": "网络安全",
-  "count": 2
- },
- {
-  "name": "原油",
-  "count": 2
- },
- {
-  "name": "Agent",
-  "count": 2
+  "count": 3
  }
 ]

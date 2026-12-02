@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W47",
- "generated_at": "2026-12-01T13:48:18+08:00",
+ "generated_at": "2026-12-02T10:11:21+08:00",
  "total": 1441,
  "fact_count": 1260,
  "opinion_count": 181,
@@ -10,9 +10,9 @@
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 131,
+   "count": 132,
    "opinion_count": 13,
-   "score": 3934.4
+   "score": 3955.8
   },
   {
    "track_id": "MAC-GLOBAL",
@@ -60,15 +60,6 @@
    "score": 1873.2
   },
   {
-   "track_id": "TEC-CLOUD",
-   "name": "云计算与软件",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 66,
-   "opinion_count": 4,
-   "score": 1844.4
-  },
-  {
    "track_id": "TEC-COMPUTE",
    "name": "算力与基础设施",
    "domain": "tech",
@@ -76,6 +67,15 @@
    "count": 61,
    "opinion_count": 8,
    "score": 1837.0
+  },
+  {
+   "track_id": "TEC-CLOUD",
+   "name": "云计算与软件",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 65,
+   "opinion_count": 4,
+   "score": 1825.4
   },
   {
    "track_id": "TEC-CE",
@@ -376,11 +376,11 @@
    "count": 14
   },
   {
-   "name": "Astra",
+   "name": "GPT-6",
    "count": 14
   },
   {
-   "name": "GPT-6",
+   "name": "Astra",
    "count": 14
   },
   {
@@ -404,7 +404,7 @@
    "count": 13
   }
  ],
- "total_score": 29594.2,
+ "total_score": 29596.6,
  "other_count": 284,
  "other_opinion_count": 22
 }

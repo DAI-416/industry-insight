@@ -1,8 +1,8 @@
 {
  "week_key": "2026-W48",
- "generated_at": "2026-12-01T13:48:18+08:00",
- "total": 1257,
- "fact_count": 1068,
+ "generated_at": "2026-12-02T10:11:21+08:00",
+ "total": 1258,
+ "fact_count": 1069,
  "opinion_count": 189,
  "track_activity": [
   {
@@ -11,17 +11,17 @@
    "domain": "tech",
    "is_focus": true,
    "count": 114,
-   "opinion_count": 11,
-   "score": 3471.0
+   "opinion_count": 10,
+   "score": 3474.0
   },
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 76,
-   "opinion_count": 13,
-   "score": 2409.4
+   "count": 75,
+   "opinion_count": 10,
+   "score": 2375.4
   },
   {
    "track_id": "MAC-TRADE",
@@ -38,8 +38,8 @@
    "domain": "tech",
    "is_focus": false,
    "count": 51,
-   "opinion_count": 2,
-   "score": 1444.8
+   "opinion_count": 3,
+   "score": 1438.2
   },
   {
    "track_id": "TEC-CE",
@@ -48,7 +48,7 @@
    "is_focus": false,
    "count": 53,
    "opinion_count": 4,
-   "score": 1424.0
+   "score": 1422.2
   },
   {
    "track_id": "TEC-AUTO",
@@ -73,9 +73,9 @@
    "name": "网络安全",
    "domain": "tech",
    "is_focus": false,
-   "count": 43,
+   "count": 44,
    "opinion_count": 3,
-   "score": 1132.0
+   "score": 1156.4
   },
   {
    "track_id": "INV-FLOW",
@@ -154,9 +154,9 @@
    "name": "货币政策与利率",
    "domain": "macro",
    "is_focus": false,
-   "count": 12,
+   "count": 13,
    "opinion_count": 8,
-   "score": 520.2
+   "score": 549.4
   },
   {
    "track_id": "TEC-ROBO",
@@ -191,7 +191,7 @@
    "domain": "investment",
    "is_focus": false,
    "count": 5,
-   "opinion_count": 71,
+   "opinion_count": 74,
    "score": 221.0
   },
   {
@@ -208,21 +208,21 @@
    "name": "地产与信贷周期",
    "domain": "macro",
    "is_focus": false,
-   "count": 3,
+   "count": 2,
    "opinion_count": 1,
-   "score": 88.2
+   "score": 57.2
   }
  ],
  "market_dist": {
-  "M-GL": 997,
-  "M-CN": 65,
+  "M-GL": 1001,
+  "M-CN": 62,
   "M-A": 82,
   "M-HK": 113
  },
  "importance_dist": {
   "important": 92,
-  "normal": 271,
-  "low": 664,
+  "normal": 269,
+  "low": 667,
   "critical": 41
  },
  "source_dist": {
@@ -235,7 +235,7 @@
   "Techmeme": 173,
   "The Verge": 99,
   "国家统计局": 2,
-  "Simon Willison": 15,
+  "Simon Willison": 16,
   "OpenAI 官方博客": 7,
   "Google AI 博客": 2,
   "IEEE Spectrum": 6,
@@ -404,7 +404,7 @@
    "count": 9
   }
  ],
- "total_score": 23760.6,
- "other_count": 300,
+ "total_score": 23743.8,
+ "other_count": 301,
  "other_opinion_count": 20
 }

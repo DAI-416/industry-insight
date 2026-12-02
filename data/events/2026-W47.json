@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W47",
- "generated_at": "2026-12-01T13:48:18+08:00",
+ "generated_at": "2026-12-02T10:11:20+08:00",
  "events": [
   {
    "id": "41a256cd9089",
@@ -78342,7 +78342,7 @@
    "summary": "Tool: Select Styling Specimens\n\n I got frustrated at how HTML <select> boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome:\n\nSo I had Claude Fable 5.2 build me this page showing all of the ways they can be styled:\n\nBuild an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser\n\nAfter some experimentation I've decided my favorite CSS for select boxes is this:\n\nselect {\n appearance: none;\n color: #1f2933;\n padding: 0.5em 2.25em 0.5em 0.75em;\n border: 1px solid #c4cbd3;\n border-r",
    "content": "Tool: Select Styling Specimens\n\n I got frustrated at how HTML <select> boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome:\n\nSo I had Claude Fable 5.2 build me this page showing all of the ways they can be styled:\n\nBuild an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser\n\nAfter some experimentation I've decided my favorite CSS for select boxes is this:\n\nselect {\n appearance: none;\n color: #1f2933;\n padding: 0.5em 2.25em 0.5em 0.75em;\n border: 1px solid #c4cbd3;\n border-radius: 6px;\n background: #fff url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23667085' stroke-width='1.5'/%3E%3C/svg%3E\") no-repeat right 0.75em center / 0.75em;\n}\n\nHere's what that looks like in the three browsers:\n\n \n \n Tags: tools, css, html",
    "published_at": "2026-11-22T19:45:06+00:00",
-   "fetched_at": "2026-12-01T13:45:46.017185+08:00",
+   "fetched_at": "2026-12-02T10:10:19.050221+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -78359,14 +78359,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-CLOUD",
+   "track_id": "TEC-AI",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 25,
+   "importance_score": 29,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -78375,7 +78375,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "Tool: Select Styling Specimens\n\n I got frustrated at how HTML boxes default to looking different in different browsers, and are (I think) q…",
    "ai_summary_raw": "Tool: Select Styling Specimens\n\n I got frustrated at how HTML boxes default to looking different in different browsers, and are (I think) q…",
