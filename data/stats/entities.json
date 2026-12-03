@@ -1,66 +1,98 @@
 [
  {
-  "name": "Anthropic",
-  "count": 18
+  "name": "Google",
+  "count": 27
  },
  {
   "name": "Nvidia",
-  "count": 18
+  "count": 27
  },
  {
-  "name": "Google",
-  "count": 17
+  "name": "Anthropic",
+  "count": 24
+ },
+ {
+  "name": "OpenAI",
+  "count": 20
+ },
+ {
+  "name": "Huang",
+  "count": 16
+ },
+ {
+  "name": "Jensen",
+  "count": 16
+ },
+ {
+  "name": "Amazon",
+  "count": 14
+ },
+ {
+  "name": "算力",
+  "count": 13
+ },
+ {
+  "name": "芯片",
+  "count": 13
  },
  {
   "name": "Cyber",
   "count": 13
  },
  {
-  "name": "Amazon",
-  "count": 12
- },
- {
-  "name": "OpenAI",
-  "count": 12
- },
- {
-  "name": "Huang",
-  "count": 10
- },
- {
-  "name": "Jensen",
-  "count": 10
- },
- {
-  "name": "算力",
-  "count": 9
- },
- {
-  "name": "加息",
-  "count": 9
- },
- {
-  "name": "融资",
-  "count": 9
+  "name": "Bloomberg",
+  "count": 13
  },
  {
   "name": "Jong-un",
-  "count": 8
+  "count": 12
+ },
+ {
+  "name": "融资",
+  "count": 12
  },
  {
   "name": "Trump",
-  "count": 8
+  "count": 12
  },
  {
-  "name": "Bloomberg",
-  "count": 8
- },
- {
-  "name": "芯片",
-  "count": 7
+  "name": "加息",
+  "count": 11
  },
  {
   "name": "Apple",
+  "count": 10
+ },
+ {
+  "name": "数据中心",
+  "count": 10
+ },
+ {
+  "name": "Meta",
+  "count": 9
+ },
+ {
+  "name": "Congress",
+  "count": 9
+ },
+ {
+  "name": "GPU",
+  "count": 8
+ },
+ {
+  "name": "Sources",
+  "count": 8
+ },
+ {
+  "name": "Series",
+  "count": 7
+ },
+ {
+  "name": "SpaceX",
+  "count": 7
+ },
+ {
+  "name": "Claude",
   "count": 7
  },
  {
@@ -68,7 +100,19 @@
   "count": 7
  },
  {
-  "name": "Series",
+  "name": "美联储",
+  "count": 6
+ },
+ {
+  "name": "智能体",
+  "count": 6
+ },
+ {
+  "name": "Donald",
+  "count": 6
+ },
+ {
+  "name": "Reuters",
   "count": 6
  },
  {
@@ -76,7 +120,11 @@
   "count": 6
  },
  {
-  "name": "数据中心",
+  "name": "State",
+  "count": 6
+ },
+ {
+  "name": "GPT",
   "count": 6
  },
  {
@@ -84,79 +132,31 @@
   "count": 5
  },
  {
+  "name": "密码",
+  "count": 5
+ },
+ {
+  "name": "Open",
+  "count": 5
+ },
+ {
   "name": "首席",
   "count": 5
  },
  {
-  "name": "美联储",
+  "name": "上市",
   "count": 5
  },
  {
-  "name": "GPU",
+  "name": "Agent",
   "count": 5
  },
  {
-  "name": "Meta",
-  "count": 5
- },
- {
-  "name": "SpaceX",
+  "name": "House",
   "count": 5
  },
  {
   "name": "AI-driven",
   "count": 5
- },
- {
-  "name": "Congress",
-  "count": 5
- },
- {
-  "name": "PMI",
-  "count": 4
- },
- {
-  "name": "密码",
-  "count": 4
- },
- {
-  "name": "网络安全",
-  "count": 4
- },
- {
-  "name": "上市",
-  "count": 4
- },
- {
-  "name": "Donald",
-  "count": 4
- },
- {
-  "name": "Financial",
-  "count": 4
- },
- {
-  "name": "收购",
-  "count": 4
- },
- {
-  "name": "Sources",
-  "count": 4
- },
- {
-  "name": "Amodei",
-  "count": 4
- },
- {
-  "name": "Claude",
-  "count": 4
- },
- {
-  "name": "Washington",
-  "count": 4
- },
- {
-  "name": "Radio",
-  "count": 3
  }
 ]
