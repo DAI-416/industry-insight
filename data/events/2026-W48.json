@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W48",
- "generated_at": "2026-12-04T22:45:45+08:00",
+ "generated_at": "2026-12-05T06:29:36+08:00",
  "events": [
   {
    "id": "e66a7c9e6a05",
@@ -20191,7 +20191,7 @@
    "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months.\n\nHere's the video of the talk. In this post I'm going to pull out the major inflection point theme and interrogate it more deeply.\n\n \n\nCoding agents in November 2025\nToday, November 24th 2026, is the one year anniversary of the release of Claude Opus 4.5. With hindsight, this was a consequential model.\n\nIn the Opus 4.5 announcement, Anthropic said:\n\nTesters noted that Cla",
    "content": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months.\n\nHere's the video of the talk. In this post I'm going to pull out the major inflection point theme and interrogate it more deeply.\n\n \n\nCoding agents in November 2025\nToday, November 24th 2026, is the one year anniversary of the release of Claude Opus 4.5. With hindsight, this was a consequential model.\n\nIn the Opus 4.5 announcement, Anthropic said:\n\nTesters noted that Claude Opus 4.5 handles ambiguity and reasons about tradeoffs without hand-holding. They told us that, when pointed at a complex, multi-system bug, Opus 4.5 figures out the fix. They said that tasks that were near-impossible for Sonnet 4.5 just a few weeks ago are now within reach.\n\nThis held up.\n\nClaude Code was 9 months old at that point, having been introduced alongside Claude 3.7 Sonnet on February 24th, 2025.\n\nOpus 4.5 was the first model I had used with Claude Code where the default result was generally the right thing. I hadn't been using Claude Code as a daily driver because it didn't feel reliable enough - I had to correct it often enough that it didn't feel like a clear accelerant.\n\nThe new Opus changed that. For most of the coding problems I faced on a daily basis, Opus would get them right. It was clearly faster than working through the problems myself.\n\nAlso in November, OpenAI released GPT-5.1 Instant, GPT-5.1 Thinking, GPT-5.1-Codex, and GPT-5.1-Codex-Max. These had a similar effect on their Codex coding agent: it became reliably useful for many of my coding tasks.\n\nThe timing was convenient, because the December holidays were upon us. A lot of people, myself included, spent December tinkering with these new tools to see what they could do. By January we were ready to use them for our actual work.\n\nFable class models in June/July\nWe got our first hint of Claude Fable in April, when Anthropic announced Claude Mythos and said that it was too dangerous to release, due to its improved cybersecurity capabilities. Mythos was a model that could not just find security vulnerabilities, it could also figure out how to exploit them.\n\nIn June we got to see how good that model was for ourselves, with the release of Claude Fable 5 - a defanged Mythos, that would solve most problems but would actively block you from using it for security work.\n\nAfter three glorious days... the US government took it away from us. Fable 5 was placed under export controls that effectively banned the model. We wouldn't get it back until July 1st.\n\nFor me, Fable was an inflection point because it introduced us to what I now think of as Fable class models. My definition of these:\n\nIn June I wrote about how Claude Fable is relentlessly proactive, after I asked it to help fix a display glitch in Safari and it spun up its own pyobjc-framework-Quartz screenshot mechanism and a CORS-enabled localhost logging server to help resolve the bug.\n\nA more recent example of the power of Fable class models is my mysterious beep finder from a couple of weeks ago. I gave Opus 5.5 and then Fable 5.2 access to five WebAudio microphones in a room full of boxes and it was able to triangulate the source of an infuriating mysterious beep to within about 40cm.\n\nGive it a goal, give it the right tools, and watch it cook.\n\nI'd currently class Claude Fable 5, 5.1, 5.2 and Claude Opus 5.5 as Fable class (I think of Opus 5.5 as \"cheap Fable\"). GPT-6 Astra got there for me too, and I think the new Gemini 4 Neon may count as well.\n\nThese now represent the baseline for what I expect from a frontier model.\n\n3D modeling and game development in September/October\nSomething interesting happened with frontier LLMs over just the past four months: they got really good at 3D modeling. Set them up with Blender or ask them to write Three.js code and they'll produce credible models of almost anything you as",
    "published_at": "2026-11-24T23:02:07+00:00",
-   "fetched_at": "2026-12-04T22:43:21.759685+08:00",
+   "fetched_at": "2026-12-05T06:28:25.471143+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -35936,7 +35936,7 @@
    "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the complexity-theoretic universe, and the whole universe of mathematical truth beyond it, has now improved.\n\n&mdash; Scott Aaronson\n\n Tags: mathematics, llms, ai, generative-ai",
    "content": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the complexity-theoretic universe, and the whole universe of mathematical truth beyond it, has now improved.\n\n&mdash; Scott Aaronson\n\n Tags: mathematics, llms, ai, generative-ai",
    "published_at": "2026-11-25T23:26:32+00:00",
-   "fetched_at": "2026-12-04T22:43:21.759095+08:00",
+   "fetched_at": "2026-12-05T06:28:25.470669+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -35953,7 +35953,7 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "opinion",
@@ -36753,7 +36753,7 @@
    "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
    "content": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
    "published_at": "2026-11-25T20:00:00+00:00",
-   "fetched_at": "2026-12-04T22:43:16.189627+08:00",
+   "fetched_at": "2026-12-05T06:28:20.526155+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -36771,11 +36771,11 @@
     "MAC-MP",
     "MAC-GLOBAL"
    ],
-   "track_id": "MAC-PROP",
-   "market_primary": "M-GL",
+   "track_id": "MAC-MP",
+   "market_primary": "M-CN",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.9,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 42,
@@ -36809,7 +36809,7 @@
    "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
    "content": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
    "published_at": "2026-11-25T20:00:00+00:00",
-   "fetched_at": "2026-12-04T22:43:16.189572+08:00",
+   "fetched_at": "2026-12-05T06:28:20.526212+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -36828,10 +36828,10 @@
     "MAC-GLOBAL"
    ],
    "track_id": "MAC-PROP",
-   "market_primary": "M-GL",
+   "market_primary": "M-CN",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.9,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 42,
@@ -39914,7 +39914,7 @@
    "summary": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude.\n\n&mdash; Jack Despain Zhou, Spitting in the Face of Glaude\n\n Tags: ai-misuse, claude, generative-ai, ai, llms",
    "content": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude.\n\n&mdash; Jack Despain Zhou, Spitting in the Face of Glaude\n\n Tags: ai-misuse, claude, generative-ai, ai, llms",
    "published_at": "2026-11-26T15:09:31+00:00",
-   "fetched_at": "2026-12-04T22:43:21.758734+08:00",
+   "fetched_at": "2026-12-05T06:28:25.470423+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -39931,11 +39931,11 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "opinion",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 0,
@@ -43708,7 +43708,7 @@
    "summary": "sqlite3_rsync: Database Remote-Copy Tool For SQLite\n\nThis additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025. It was only today that I understood one of its most attractive characteristics.\n\nNormally, if you want to grab a snapshot copy of a SQLite database, you need to use either the backup API or VACUUM INTO. In both cases you need enough disk space to create a duplicate copy of your database, so if you're on a small instance and you already use more than half of the available disk",
    "content": "sqlite3_rsync: Database Remote-Copy Tool For SQLite\n\nThis additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025. It was only today that I understood one of its most attractive characteristics.\n\nNormally, if you want to grab a snapshot copy of a SQLite database, you need to use either the backup API or VACUUM INTO. In both cases you need enough disk space to create a duplicate copy of your database, so if you're on a small instance and you already use more than half of the available disk you are plain out of luck.\n\nsqlite3_rsync can copy a snapshot of your database over an SSH connection to another machine, without first needing to create a full local copy!\n\nIt's also good for synchronizing an existing copy of a database without re-transmitting the entire thing over the network. It works in a similar way to regular rsync:\n\nThe core idea behind the protocol is that the replica sends cryptographic hashes for pages or groups of pages over to the origin side. The origin sends back page content that differs, or requests finer-grain hashes if a multi-page hash does not match. If the origin and replica start out being vastly different, the total network bandwidth can exceed the size of the entire database, due to the overhead of exchanging hashes, but the excess bandwidth is not great - a few percent at most.\n\nUpdate: Hah! Turns out I wrote about this application of sqlite_rsync back in October 2024 when the tool was first released.\n\n Tags: backups, sqlite",
    "published_at": "2026-11-26T06:08:25+00:00",
-   "fetched_at": "2026-12-04T22:43:21.758873+08:00",
+   "fetched_at": "2026-12-05T06:28:25.470530+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -44042,7 +44042,7 @@
    "summary": "My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News.\nI had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that.\n\nHe did spend a bunch of time trying to find the best possible natural lighting for the shots he wanted.\n\nThe photo at the top of https://www.nytimes.com/2",
    "content": "My comment on The New York Times warns photographers not to update Photoshop over AI features &mdash; Hacker News.\nI had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that.\n\nHe did spend a bunch of time trying to find the best possible natural lighting for the shots he wanted.\n\nThe photo at the top of https://www.nytimes.com/2026/02/02/technology/moltbook-ai-so... is my laptop, taken in my garden, after hunting around for the best spot that didn't have too much glare on the screen. You can see how dirty my screen is, too!\n\nPhotography for a newspaper is photo journalism, and they take it seriously.\n\n(Thankfully I did not have a visible stain on my shirt.)\n\n \n \n Tags: photography, new-york-times, hacker-news, journalism",
    "published_at": "2026-11-26T05:08:46+00:00",
-   "fetched_at": "2026-12-04T22:43:21.759001+08:00",
+   "fetched_at": "2026-12-05T06:28:25.470607+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -44063,7 +44063,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 29,
@@ -49101,7 +49101,7 @@
    "summary": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%（按可比口径计算，详见附注二）。  1—10月份，规模以上工业企业中，国有控股企业实现利润总额21080.3亿元，同比增长13.0%；股份制企业实现利润总额52426.6亿元，增长21.4%；外商及港澳台投资企业实现利润总额14678.7亿元，增长0.2%；私...",
    "content": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%（按可比口径计算，详见附注二）。  1—10月份，规模以上工业企业中，国有控股企业实现利润总额21080.3亿元，同比增长13.0%；股份制企业实现利润总额52426.6亿元，增长21.4%；外商及港澳台投资企业实现利润总额14678.7亿元，增长0.2%；私营企业实现利润总额17589.3亿元，增长11.4%。  1—10月份，采矿业实现利润总额9936.1亿元，同比增长38.8%；制造业实现利润总额51137.5亿元，增长17.5%；电力、热力、燃气及水生产和供应业实现利润总额6299.9亿元，下降14.8%。  1—10月份，主要行业利润情况如下：计算机、通信和其他电子设备制造业利润同比增长1.0倍，有色金属冶炼和压延加工业增长71.7%，煤炭开采和洗选业增长61.4%，化学原料和化学制品制造业增长50.3%，石油和天然气开采业增长22.8%，纺织业增长5.4%，通用设备制造业增长2.9%，石油、煤炭及其他燃料加工业由亏转盈，专用设备制造业下降2.9%，电气机械和器材制造业下降8.0%，黑色金属冶炼和压延加工业下降14.2%，电力、热力生产和供应业下降18.4%，农副食品加工业下降19.5%，汽车制造业下降26.0%，非金属矿物制品业下降46.7%。  1—10月份，规模以上工业企业实现营业收入118.41万亿元，同比增长6.7%；发生营业成本100.72万亿元，增长6.2%；营业收入利润率为5.69%，同比提高0.45个百分点。  10月末，规模以上工业企业资产总计200.55万亿元，同比增长6.8%；负债合计117.50万亿元，增长7.5%；所有者权益合计83.05万亿元，增长5.7%；资产负债率为58.6%，同比上升0.4个百分点。  10月末，规模以上工业企业应收账款30.45万亿元，同比增长10.5%；产成品存货7.54万亿元，增长12.0%。  1—10月份，规模以上工业企业每百元营业收入中的成本为85.06元，同比减少0.42元；每百元营业收入中的费用为8.34元，同比减少0.15元。  10月末，规模以上工业企业每百元资产实现的营业收入为73.1元，同比增加0.4元；人均营业收入为195.2万元，同比增加13.0万元；产成品存货周转天数为21.2天，同比增加0.6天；应收账款平均回收期为72.2天，同比增加1.4天。  10月份，规模以上工业企业利润同比增长20.1%。    表1 2026年1-10月份规模以上工业企业主要财务指标 分 组营业收入营业成本利润总额金额（亿元）同比增长（%）金额（亿元）同比增长（%）金额（亿元）同比增长（%）总计1184144.86.71007200.36.267373.616.0其中：采矿业46958.810.430108.82.99936.138.8 制造业1030970.97.2881364.76.851137.517.5 电力、热力、燃气及水生产和供应业106215.20.995726.82.46299.9-14.8其中：国有控股企业326039.25.4273951.74.921080.313.0其中：股份制企业962228.37.5821001.06.852426.621.4 外商及港澳台投资企业217206.14.0182245.74.014678.70.2其中：私营企业404524.34.4347552.44.217589.311.4注：1.经济类型分组之间存在交叉，故各经济类型企业数据之和大于总计。2.本表部分指标存在总计不等于分项之和情况，是数据四舍五入所致，未作机械调整。  点击下载：相关数据表 表2 2026年1-10月份规模以上工业企业经济效益指标 分 组营业收入利润率每百元营业收入中的成本每百元营业收入中的费用每百元资产实现的营业收入人均营业收入资产负债率产成品存货周转天数应收账款平均回收期1-10月1-10月1-10月10月末10月末10月末10月末10月末（%）（元）（元）（元）（万元/人）（%）（天）（天）总计5.6985.068.3473.1195.258.621.272.2其中：采矿业21.1664.129.5037.6148.356.615.653.4 制造业4.9685.498.6285.8188.458.323.574.2 电力、热力、燃气及水生产和供应业5.9390.135.1136.2383.260.71.360.9其中：国有控股企业6.4784.025.9554.2332.457.912.656.0其中：股份制企业5.4585.328.1171.7194.459.621.469.9 外商及港澳台投资企业6.7683.909.3479.8202.553.519.882.7其中：私营企业4.3585.929.8790.3140.659.927.076.7 表3 2026年1-10月份规模以上工业企业主要财务指标（分行业） 行 业营业收入营业成本利润总额金额同比增长金额同比增长金额同比增长（亿元）（%）（亿元）（%）（亿元）（%）总计1184144.86.71007200.36.267373.616.0 煤炭开采和洗选业23959.213.416136.05.64171.461.4 石油和天然气开采业11208.817.65937.911.23422.822.8 黑色金属矿采选业3473.8-8.92757.6-9.3383.1-7.6 有色金属矿采选业4289.224.72021.43.81692.160.2 非金属矿采选业2284.2-16.31640.5-15.1218.8-24.2 开采专业及辅助性活动1741.3-6.81613.8-6.247.681.7 其他采矿业2.2-8.31.6-5.90.20.0 农副食品加工业42710.71.939724.72.2762.4-19.5 食品制造业18221.44.114386.44.41321.7-3.3 酒、饮料和精制茶制造业10994.6-7.37312.8-5.92121.8-16.4 烟草制品业12879.11.43674.40.51690.01.7 纺织业17793.12.415819.82.2481.45.4 纺织服装、服饰业7972.8-3.66718.9-4.3250.4-13.2 皮革、毛皮、羽毛及其制品和制鞋业5026.3-6.34334.4-6.4221.7-11.3 木材加工和木、竹、藤、棕、草制品业5114.7-14.94699.2-14.574.8-44.3 家具制造业4272.2-9.93545.6-9.495.5-52.4 造纸和纸制品业11578.13.710231.63.8303.88.6 印刷和记录媒介复制业5015.00.84181.71.2202.7-13.3 文教、工美、体育和娱乐用品制造业9676.1-12.58458.0-13.6280.3-24.5 石油、煤炭及其他燃料加工业46274.38.338587.95.91066.7（注1） 化学原料和化学制品制造业79008.810.167700.98.64414.150.3 医药制造业19139.3-0.411056.60.62697.53.3 化学纤维制造业8859.04.47996.42.0378.087.0 橡胶和塑料制品业25621.73.021678.43.11129.4-9.2 非金属矿物制品业31920.9-10.427403.6-9.9595.2-46.7 黑色金属冶炼和压延加工业61764.6-1.658974.5-0.6846.1-14.2 有色金属冶炼和压延加工业90883.116.783890.814.64859.571.7 金属制品业39299.54.534933.14.81125.3-8.6 通用设备制造业43365.55.835148.25.92880.12.9 专用设备制造业32348.76.825127.76.92132.1-2.9 汽车制造业90588.71.980809.13.22866.7-26.0 铁路、船舶、航空航天和其他运输设备制造业15591.311.712892.411.61221.09.1 电气机械和器材制造业103239.611.489694.612.44543.7-8.0 计算机、通信和其他电子设备制造业168467.321.4142699.418.011253.0100.9 仪器仪表制造业9357.17.56914.07.4832.0-1.3 其他制造业1706.33.21390.12.689.7-1.5 废弃资源综合利用业9834.81.39290.70.2226.339.0 金属制品、机械和设备修理业2446.210.92088.811.9174.74.7 电力、热力生产和供应业83363.30.175211.01.95170.0-18.4 燃气生产和供应业18995.95.117743.15.1762.916.8 水的生产和供应业3856.1-0.92772.7-0.3367.1-8.3注：1.石油、煤炭及其他燃料加工业上年同期为亏损，无法计算同比增速。2.本表部分指标存在总计不等于分项之和情况，是数据四舍五入所致，未作机械调整。  附注  一、指标解释及相关说明  1.利润总额：指企业在生产经营过程中各种收入扣除各种耗费后的盈余，反映企业在报告期内实现的盈亏总额。  2.营业收入：指企业从事销售商品、提供劳务和让渡资产使用权等生产经营活动形成的经济利益",
    "published_at": "2026-11-27T09:30:01+08:00",
-   "fetched_at": "2026-12-04T22:43:41.324542+08:00",
+   "fetched_at": "2026-12-05T06:28:35.084711+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -53212,7 +53212,7 @@
    "summary": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job.\nAt the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully wording instructions, supplying examples, and giving the systems personas or other context.\nDinesh Rai\nEmployer: \nBoston Children’s Hospital\nOccupation: \nClinical AI Engineer\nEducation: \nBachelor’s degree in supply-chain management and marketi",
    "content": "When Boston Children’s Hospital posted a job listing for a prompt engineer in 2023, Dinesh Rai decided to apply. He didn’t expect to get the job.\nAt the time, prompt engineering was being touted as one of the hot new jobs created by generative AI. Companies wanted people who knew how to coax the best answers from large language models (LLMs) by carefully wording instructions, supplying examples, and giving the systems personas or other context.\nDinesh Rai\nEmployer: \nBoston Children’s Hospital\nOccupation: \nClinical AI Engineer\nEducation: \nBachelor’s degree in supply-chain management and marketing sciences, Rutgers Business School; Doctor of Medicine, Albert Einstein College of Medicine\nIt was an unusual role for a hospital, but Rai had an unusual résumé. While he was trained as an emergency physician, he had also taught himself to code just before entering medical school. After completing a fellowship in clinical informatics—which focuses on the intersection of clinical practice and IT systems—he moved into health technology. \nBoston Children’s brought him on board in August 2023. Three years later, Rai still works there. Prompt engineering, however, has become a much less important part of the job.\nWhen he joined, the expectation was that prompting would become a job in itself. “Knowing how to prompt AI properly was going to be the job function of the future,” says John Brownstein, chief innovation officer at Boston Children’s.\nEarly on, the hospital needed internal expertise about how to begin using AI, Brownstein says. Now, better models have made elaborate prompting less important, so the harder work is building AI into actual health care systems—and determining whether its answers can be trusted. Brownstein says the questions they focus on these days have shifted: “How do you embed these tools in your day-to-day operations? How do you build agents to manage literally everything that you do?”\nFor Rai, that has meant embracing a job broader than the role that brought him to Boston. “I’m more like a clinical AI engineer now,” he says.\nBetween medicine and engineeringRai originally studied business as an undergraduate and began teaching himself to code in 2014 (the same year he entered medical school), as neural networks and image recognition were starting to attract wider attention. He kept building software while training as a doctor. In medical school, for instance, he created a platform called Academius for students to track residency interviews and assemble their rank lists.\nFor Rai, the appeal of coding was its scale. In emergency medicine, he could make a direct difference for the individual patient in front of him. Software offered the possibility of building something that thousands of clinicians might use for many more patients.\nHis 2021–22 informatics fellowship made the possibility of doing that full-time feel real. In 2022, Rai took a job at Pieces, a health care AI company, where he led work to bring LLM-based medical summarization into clinical use.\nThat meant taking a break from practicing medicine altogether. “Stepping away was definitely a hard decision,” Rai says. But he wanted to give the technology work his full attention. He has since reactivated his medical license and hopes to return to clinical practice in some capacity within the next year.\nAt Boston Children’s, roughly half his day now looks like an engineer’s: working with developers, writing code, and advancing projects from the technical side. The other half is spent with clinicians, figuring out what they actually need. That combination has become the point of the job. \nUncovering “clinical doppelgangers”One project, called clinical doppelgangers, is designed to help doctors treating complicated patients find similar cases buried in the hospital’s historical data. Medical guidelines are generally based on large populations, but at a hospital that handles rare and complex diseases, an individual child may not fit neatly into the populations repres",
    "published_at": "2026-11-27T14:00:01+00:00",
-   "fetched_at": "2026-12-04T22:43:20.404945+08:00",
+   "fetched_at": "2026-12-05T06:28:24.495151+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -53235,7 +53235,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.9,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 39,
@@ -54483,7 +54483,7 @@
    "summary": "On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look for places that could support life in the ocean beneath the moon’s thick shell of ice. Tim Larson is the project manager for the mission at the Jet Propulsion Laboratory, and he spoke to IEEE Spectrum about designing and flying the Europa Clipper.\nTim Larson\nTim Larson is the project manager for NASA’s Europa Clipper mission. He has been at the Jet Propulsion Laboratory in Pasa",
    "content": "On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look for places that could support life in the ocean beneath the moon’s thick shell of ice. Tim Larson is the project manager for the mission at the Jet Propulsion Laboratory, and he spoke to IEEE Spectrum about designing and flying the Europa Clipper.\nTim Larson\nTim Larson is the project manager for NASA’s Europa Clipper mission. He has been at the Jet Propulsion Laboratory in Pasadena, Calif., for over 35 years.\nWhy take such a roundabout route to Jupiter?\nTim Larson: That’s all driven by the energy that we got from our launch vehicle, the Falcon Heavy. It set a MEGA trajectory: Mars-Earth Gravity Assist. So about 4 months after launch, we flew by Mars, got an assist there. Now we’re coming back in for a final assist from Earth to get on our outbound trajectory to Jupiter.\nThe Europa Clipper is set to orbit Jupiter and fly by Europa about 50 times to study it. Why not just orbit it directly?\nLarson: The big challenge is the radiation environment. It is so intense that any spacecraft orbiting Europa wouldn’t last very long. So the mission designers came through with this concept of the flybys.\nWe will be in a three-week orbit around Jupiter, but the orbit is synchronized so that every time we fly by Jupiter, Europa is right there. Over time, you build up the coverage of the surface that we’re ultimately after. We spend a relatively short time in the high-radiation environment, and then the rest of the orbit is in a more benign environment where we can relay data back down to Earth, et cetera.\nThe Europa Clipper relies on solar panels to generate power. Why not use a compact radioisotope thermoelectric generator (RTG)?\nLarson: It’s a national policy to only use RTGs if it is absolutely essential. A lot of the early concepts that focused on orbiting Europa had to go with RTG approaches, because you’d spend so much time in the shadow of Jupiter. Once we shifted over to the flyby mission approach, it turned out solar arrays would be feasible.\nHow are Europa Clipper’s electronics different from other probes?\nLarson: One of the things that we dealt with in our design was the level of radiation tolerance that we had to get in all our parts. In our main avionics module—we call it the vault—everything in there is designed to an exposure of 150 kilorads (1,500 sieverts). To get our usual factor-of-two margin, we were buying parts that rated to 300 kilorads.\nThat brings up side challenges, because when you buy high-radiation-tolerance versions of parts, you can’t always get the exact same part functionality. You might have to change your circuits a little bit. And they don’t always have the same form factor, so you have to accommodate that.\nHow do you preserve fine-grained technical knowledge about the spacecraft over its yearslong mission lifetime?\nLarson: By the time we launch, we try to get everything documented. As we learn about the idiosyncrasies of the spacecraft, we capture that in databases. When we have personnel turnover, we try to have a lot of overlap. We’re looking at how AI can take in this broad array of information we have in multiple different formats and locations, and extract information.\nThis article appears in the December 2026 print issue as “Tim Larson.”",
    "published_at": "2026-11-26T14:00:02+00:00",
-   "fetched_at": "2026-12-04T22:43:20.405232+08:00",
+   "fetched_at": "2026-12-05T06:28:24.495368+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -56505,7 +56505,7 @@
    "summary": "Release: datasette-mcp 0.4\n\n Fixed for compatibility with Datasette 1.0a44.\n\n \n \n Tags: model-context-protocol, datasette",
    "content": "Release: datasette-mcp 0.4\n\n Fixed for compatibility with Datasette 1.0a44.\n\n \n \n Tags: model-context-protocol, datasette",
    "published_at": "2026-11-27T00:26:17+00:00",
-   "fetched_at": "2026-12-04T22:43:21.758658+08:00",
+   "fetched_at": "2026-12-05T06:28:25.470370+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -59437,7 +59437,7 @@
    "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.\n\nPoster desi",
    "content": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.\n\nPoster design with Gemini 4 Neon\nGemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:\n\nCreate an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design\n\nIt took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance.\n\nMake the kakapo a bit more realistic, especially the face (image search for references)\n\nThen:\n\n[IMAGE] The text here doesn't fit the pill, fix it\n\nAnd:\n\n[IMAGE 2], [IMAGE 3] Also these\n\nHere's the full transcript, exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view.\n\nThe end result is pretty solid:\n\nAI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season.\n\nWhether or not you like the poster, the key thing about it is that everything is editable. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually.\n\nIt's not just SVG\nI have a well documented fondness for SVG generation, but it's not the only game in town.\n\nA model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent.\n\nOne of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code.\n\nBuilding them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code.\n\nIn comparison to image models\nMost AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess.\n\nThey still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system.\n\nThey are also inherently flat. You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want.\n\nUpdate: There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims \"bounding-box layout control\" through structured JSON prompting.\n\nImages created through generated code solve all of those problems",
    "published_at": "2026-11-28T17:45:40+00:00",
-   "fetched_at": "2026-12-04T22:43:21.758326+08:00",
+   "fetched_at": "2026-12-05T06:28:25.470137+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -59454,11 +59454,11 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "opinion",
-   "classify_confidence": 0.9,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 0,
@@ -67514,7 +67514,7 @@
    "summary": "I. Odysseus asks the oracle:\nShortest route to Ithaca?\nAvoid Cyclops.\nAvoid Sirens.\nPrefer ferries with Wi-Fi.\nThe oracle thinks for three seconds:\nRecalculating...\nThinking...\nWould you like a more scenic route?\nII. \nOdysseus tries again:\nTell me what lies beyond the known world.\nThe oracle offers twelve sources,\nthree maps, two warnings,\nand one confident island\nthat has never existed.\nOdysseus mutters to himself:\nOh Muse, yet again\nthe oracle is hallucinating...\nThe oracle continues:\nLook, I know a special place on Kefalonia,\nand a few tricks to get you back home.\nWould you like me to conti",
    "content": "I. Odysseus asks the oracle:\nShortest route to Ithaca?\nAvoid Cyclops.\nAvoid Sirens.\nPrefer ferries with Wi-Fi.\nThe oracle thinks for three seconds:\nRecalculating...\nThinking...\nWould you like a more scenic route?\nII. \nOdysseus tries again:\nTell me what lies beyond the known world.\nThe oracle offers twelve sources,\nthree maps, two warnings,\nand one confident island\nthat has never existed.\nOdysseus mutters to himself:\nOh Muse, yet again\nthe oracle is hallucinating...\nThe oracle continues:\nLook, I know a special place on Kefalonia,\nand a few tricks to get you back home.\nWould you like me to continue?\nIII. \nSo Odysseus asks his final question:\nIf I can know everything,\nwhy do I still need to go?\nWhat is the worth of knowledge\nthat has never crossed the salt sea?\nThe oracle pauses.\nA cursor blinks.\nNo answer.\nStill polytropos, Odysseus sets out to sea and shouts:\nWho, then, is navigating whom?",
    "published_at": "2026-11-28T14:00:01+00:00",
-   "fetched_at": "2026-12-04T22:43:20.404413+08:00",
+   "fetched_at": "2026-12-05T06:28:24.494712+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -67536,13 +67536,21 @@
    "track_id": "TEC-AI",
    "market_primary": "M-GL",
    "market_related": [],
-   "content_type": "opinion",
+   "content_type": "fact",
    "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 0,
-   "importance_level": "opinion",
-   "event_type": "观点评论",
+   "importance_score": 43,
+   "importance_level": "normal",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 17,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 5,
+    "focus_boost": true
+   },
    "ai_summary": "I.Odysseus asks the oracle:\nShortest route to Ithaca?",
    "ai_summary_raw": "I.Odysseus asks the oracle:\nShortest route to Ithaca?",
    "summary_method": "first_sentence",
@@ -67563,7 +67571,7 @@
    "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.\n\nAt one point Lenny asked me if I think we will continue to need experienced engineers, and I said:\n\nThere are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics ",
    "content": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.\n\nAt one point Lenny asked me if I think we will continue to need experienced engineers, and I said:\n\nThere are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...]\n\nBut the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well.\n\nAnd on fears of AI takeover (at 1:04:49:\n\nThe one thing I don't think agents have is agency. That I still think is a uniquely human trait, where you think about your position in the world and what you want to change about the world, and why you want to change it, and you go and you get things going, you make things happen.\n\nAnd human agency is also the reason I'm not so scared about terrifying AI takeovers, because humans adapt. As a species, we are very, very good at adapting to what is going on.\n\nIf AI stuff gets super scary, I think I trust human beings, both the ones who are directly involved in labs and just general society, to react to that in a way that counteracts the bad things that are happening.\n\nThat's a very optimistic take on all of this. But I do think it's important to remember that stuff does not just happen to people, people happen to everything else.\n\nWe covered a whole lot of ground in the episode. Here's the YouTube version:\n\n \n\nHere's a Claude-assisted index of other interesting topics we covered:\n\n7:17 AI mania\n11:00 The game that got fun overnight\n14:33 Maybe robots don't need world models\n17:15 Finding the beep in the box\n22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love\n28:14 The default moat is gone\n34:18 Deep Blue: it doesn't get easier, you just get faster\n37:10 The job is management now\n40:26 Has any career been upended this quickly?\n42:19 Mathematicians are having it worse\n44:33 OpenAI accidentally hacking Hugging Face\n49:25 The million fridges problem\n52:59 The Challenger disaster that didn't happen: prompt injection\n57:58 Predictions for 2027: speed\n1:01:09 Recursive self-improvement is already happening\n1:04:49 Agents don't have agency\n1:06:32 Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe)\n1:08:19 Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead)\n1:10:08 Prediction check: kākāpō will have an outstanding breeding season (spectacular)\n\n \n Tags: youtube, ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection",
    "published_at": "2026-11-29T23:58:09+00:00",
-   "fetched_at": "2026-12-04T22:43:21.757879+08:00",
+   "fetched_at": "2026-12-05T06:28:25.469773+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -67580,7 +67588,7 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
@@ -67674,7 +67682,7 @@
    "summary": "Release: sqlite-utils 4.2.2\n\n A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\n\n \n \n Tags: sqlite-utils, sqlite",
    "content": "Release: sqlite-utils 4.2.2\n\n A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\n\n \n \n Tags: sqlite-utils, sqlite",
    "published_at": "2026-11-29T22:28:22+00:00",
-   "fetched_at": "2026-12-04T22:43:21.757945+08:00",
+   "fetched_at": "2026-12-05T06:28:25.469838+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -68494,7 +68502,7 @@
    "summary": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I reached into the bowels of our web analytics software and pulled out the top 25 percent of our most-read articles. The big winners were radio, retrocomputing, and hi-fi audio projects. We had a nice chart and everything. But I can’t do that anymore. Now I need your help.\nIn the four years since that article, the rise of AI assistants has eviscerated the web traffic of many publicati",
    "content": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I reached into the bowels of our web analytics software and pulled out the top 25 percent of our most-read articles. The big winners were radio, retrocomputing, and hi-fi audio projects. We had a nice chart and everything. But I can’t do that anymore. Now I need your help.\nIn the four years since that article, the rise of AI assistants has eviscerated the web traffic of many publications, Spectrum included. Although we’re not doing as badly as some, what would generally be considered a high-performing article today has numbers equivalent to a bottom-ranking article from a few years ago. That makes drawing comparisons and determining trends difficult. And knowing what you all like is a major ingredient in how I choose the projects for Hands On. (Although sometimes the “rule of cool” does prevail over the data.)\n \nI’ve been turning to alternate signals of interest, including seeing what pops on social media (please check out the “Packrat Mondays” series on YouTube or Instagram!), and the projects people email us about. One of my favorite things about this job is hearing from readers when an article sparks a question, inspiration, reminiscence, or even a complaint. So here’s my ask: More, please! Below are my 10 personal favorites from the last four years in ascending order. Drop me a line if you agree, disagree, or want to say something else entirely. Tell me what kinds of projects you want to see in Hands On at cass.s@ieee.org!\n10: The One That Was the Most Personal\nThe collision of a broken vintage hi-fi from my wife’s childhood with the passing of my engineer father turned a repair job into a reflection on family legacies: Turn a Vintage Hi-Fi Into a Modern Entertainment Center.\n\n9: The One That Was the Most Bonkers\nThe joy of a homebrew project is that you can follow your whims wherever they take you. And in this case they led Linus Akesson to turn a bunch of old floppy disks and couple of Commodore 64 home computers into a working bitpop musical instrument: Two C64s Plus a Pile of Floppy Disks Equals One Accordion.\n\n8: The One That Led to the Most Arguments\nInspired by Spectrum’s coverage of cryptography, I dived into my stash and pulled out an old receipt printer. Adding a microcontroller and a circuit that generates random bytes from electronic noise produced a machine that creates one-time pads. Used correctly, one-time pads are a physically limited but unbreakable form of encryption. But when I posted a video about my Pad-O-Matic, a war broke out on Instagram between those convinced that quantum computers would prevail and those who understood the math: Build a Perfect Cryptographic Machine.\n\n7. The One That Frankensteined Two Old-School Technologies\nOne day, this column will be edited by someone with fond reminisces of early Tumblr and bopping in front of an Xbox Kinect. But for now, you’re stuck with me, someone who grew up with teletext information services and enjoys ham radio. So I merged these two interests and created a way to send teletext pages over the amateur airwaves. This prompted interest from other hams, and now that the codebase has been cleaned up for public consumption, I’ll be doing a round of real-world testing this winter: Reviving Teletext for Ham Radio.\n\n6. The One That Was Most Prescient\nBack in 2023, when programmers were just getting into the swing of prompting large language models to write chunks of code for them, Jose Antonio Garcia Peiro was looking to the future. “Could we take the next step and take the human programmer out of the loop? Could a working program be written and deployed on demand with just the touch of a button?” he wrote. Presaging today’s agentic AI, he built a handheld gaming device based around a Raspberry Pi Pico. Press just one button and the device connected ",
    "published_at": "2026-11-29T14:00:01+00:00",
-   "fetched_at": "2026-12-04T22:43:20.404301+08:00",
+   "fetched_at": "2026-12-05T06:28:24.494628+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -68513,11 +68521,11 @@
     "TEC-BCI",
     "TEC-QUANT"
    ],
-   "track_id": "OTHER-1",
+   "track_id": "TEC-CE",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
+   "classify_confidence": 0.75,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 37,
@@ -68756,7 +68764,7 @@
    "summary": "Release: datasette-charts 0.4a0\n\n The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic.\n\nI've also added a website for the plugin, at charts.datasette.io. The new website includes a tutorial for plugin authors, and a gallery showing all of the core ch",
    "content": "Release: datasette-charts 0.4a0\n\n The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic.\n\nI've also added a website for the plugin, at charts.datasette.io. The new website includes a tutorial for plugin authors, and a gallery showing all of the core charts and annotations, each one linking to an interactive demo on Datasette Lite.\n\n \n \n Tags: datasette-charts, datasette, visualization, datasette-lite",
    "published_at": "2026-11-27T23:57:17+00:00",
-   "fetched_at": "2026-12-04T22:43:21.758605+08:00",
+   "fetched_at": "2026-12-05T06:28:25.470336+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
