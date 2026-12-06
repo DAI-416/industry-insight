@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W47",
- "generated_at": "2026-12-06T08:00:35+08:00",
+ "generated_at": "2026-12-06T15:25:19+08:00",
  "total": 1441,
  "fact_count": 1260,
  "opinion_count": 181,
@@ -376,11 +376,11 @@
    "count": 14
   },
   {
-   "name": "Astra",
+   "name": "GPT-6",
    "count": 14
   },
   {
-   "name": "GPT-6",
+   "name": "Astra",
    "count": 14
   },
   {

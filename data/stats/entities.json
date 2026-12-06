@@ -1,11 +1,11 @@
 [
  {
   "name": "Nvidia",
-  "count": 55
+  "count": 56
  },
  {
   "name": "Huang",
-  "count": 51
+  "count": 52
  },
  {
   "name": "OpenAI",
@@ -17,7 +17,7 @@
  },
  {
   "name": "Jensen",
-  "count": 44
+  "count": 45
  },
  {
   "name": "Google",
@@ -25,7 +25,7 @@
  },
  {
   "name": "Trump",
-  "count": 34
+  "count": 35
  },
  {
   "name": "Bloomberg",
@@ -37,18 +37,22 @@
  },
  {
   "name": "芯片",
-  "count": 19
- },
- {
-  "name": "融资",
-  "count": 18
+  "count": 20
  },
  {
   "name": "Donald",
-  "count": 18
+  "count": 20
  },
  {
   "name": "Amazon",
+  "count": 19
+ },
+ {
+  "name": "算力",
+  "count": 18
+ },
+ {
+  "name": "融资",
   "count": 18
  },
  {
@@ -56,20 +60,24 @@
   "count": 17
  },
  {
+  "name": "Congress",
+  "count": 17
+ },
+ {
   "name": "Jong-un",
   "count": 16
  },
  {
-  "name": "算力",
-  "count": 16
- },
- {
-  "name": "Congress",
-  "count": 16
+  "name": "美联储",
+  "count": 15
  },
  {
   "name": "Cyber",
   "count": 15
+ },
+ {
+  "name": "Meta",
+  "count": 14
  },
  {
   "name": "Apple",
@@ -84,14 +92,6 @@
   "count": 13
  },
  {
-  "name": "美联储",
-  "count": 13
- },
- {
-  "name": "Meta",
-  "count": 13
- },
- {
   "name": "House",
   "count": 12
  },
@@ -100,31 +100,39 @@
   "count": 12
  },
  {
+  "name": "York",
+  "count": 12
+ },
+ {
+  "name": "GPU",
+  "count": 11
+ },
+ {
+  "name": "Financial",
+  "count": 11
+ },
+ {
   "name": "CNBC",
   "count": 11
  },
  {
-  "name": "York",
+  "name": "Releases",
   "count": 11
- },
- {
-  "name": "GPU",
-  "count": 10
  },
  {
   "name": "估值",
   "count": 10
  },
  {
-  "name": "Releases",
+  "name": "Model",
   "count": 10
  },
  {
-  "name": "智能体",
+  "name": "网络安全",
   "count": 9
  },
  {
-  "name": "Financial",
+  "name": "智能体",
   "count": 9
  },
  {
@@ -149,14 +157,6 @@
  },
  {
   "name": "Washington",
-  "count": 9
- },
- {
-  "name": "GPT",
-  "count": 9
- },
- {
-  "name": "Model",
   "count": 9
  }
 ]
