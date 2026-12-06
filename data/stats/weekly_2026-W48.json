@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W48",
- "generated_at": "2026-12-06T01:57:55+08:00",
+ "generated_at": "2026-12-06T08:00:35+08:00",
  "total": 1260,
  "fact_count": 1070,
  "opinion_count": 190,
@@ -20,7 +20,7 @@
    "domain": "tech",
    "is_focus": true,
    "count": 75,
-   "opinion_count": 13,
+   "opinion_count": 12,
    "score": 2375.4
   },
   {
@@ -38,8 +38,8 @@
    "domain": "tech",
    "is_focus": false,
    "count": 51,
-   "opinion_count": 2,
-   "score": 1446.6
+   "opinion_count": 3,
+   "score": 1443.0
   },
   {
    "track_id": "TEC-CE",
@@ -221,8 +221,8 @@
  },
  "importance_dist": {
   "important": 91,
-  "normal": 270,
-  "low": 668,
+  "normal": 269,
+  "low": 669,
   "critical": 41
  },
  "source_dist": {
@@ -404,7 +404,7 @@
    "count": 9
   }
  ],
- "total_score": 23792.6,
+ "total_score": 23789.0,
  "other_count": 300,
  "other_opinion_count": 21
 }
