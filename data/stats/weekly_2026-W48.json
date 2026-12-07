@@ -1,9 +1,9 @@
 {
  "week_key": "2026-W48",
- "generated_at": "2026-12-07T08:11:03+08:00",
+ "generated_at": "2026-12-07T15:59:52+08:00",
  "total": 1260,
- "fact_count": 1069,
- "opinion_count": 191,
+ "fact_count": 1070,
+ "opinion_count": 190,
  "track_activity": [
   {
    "track_id": "TEC-AI",
@@ -11,7 +11,7 @@
    "domain": "tech",
    "is_focus": true,
    "count": 116,
-   "opinion_count": 11,
+   "opinion_count": 13,
    "score": 3519.8
   },
   {
@@ -20,7 +20,7 @@
    "domain": "tech",
    "is_focus": true,
    "count": 75,
-   "opinion_count": 12,
+   "opinion_count": 11,
    "score": 2375.4
   },
   {
@@ -33,22 +33,22 @@
    "score": 2197.2
   },
   {
+   "track_id": "TEC-CE",
+   "name": "消费电子与智能硬件",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 54,
+   "opinion_count": 4,
+   "score": 1446.6
+  },
+  {
    "track_id": "TEC-CLOUD",
    "name": "云计算与软件",
    "domain": "tech",
    "is_focus": false,
    "count": 51,
-   "opinion_count": 3,
+   "opinion_count": 2,
    "score": 1441.2
-  },
-  {
-   "track_id": "TEC-CE",
-   "name": "消费电子与智能硬件",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 53,
-   "opinion_count": 5,
-   "score": 1422.2
   },
   {
    "track_id": "TEC-AUTO",
@@ -222,7 +222,7 @@
  "importance_dist": {
   "important": 91,
   "normal": 269,
-  "low": 668,
+  "low": 669,
   "critical": 41
  },
  "source_dist": {
@@ -404,7 +404,7 @@
    "count": 9
   }
  ],
- "total_score": 23787.2,
+ "total_score": 23811.6,
  "other_count": 299,
  "other_opinion_count": 21
 }

@@ -1,1 +1,74 @@
-[]
+[
+ {
+  "name": "Bloomberg",
+  "count": 5
+ },
+ {
+  "name": "OpenAI",
+  "count": 4
+ },
+ {
+  "name": "IPO",
+  "count": 4
+ },
+ {
+  "name": "Dario",
+  "count": 3
+ },
+ {
+  "name": "Anthropic",
+  "count": 3
+ },
+ {
+  "name": "SpaceX",
+  "count": 2
+ },
+ {
+  "name": "GPU",
+  "count": 2
+ },
+ {
+  "name": "美联储",
+  "count": 2
+ },
+ {
+  "name": "首席",
+  "count": 2
+ },
+ {
+  "name": "算力",
+  "count": 2
+ },
+ {
+  "name": "Energy",
+  "count": 2
+ },
+ {
+  "name": "Solution",
+  "count": 2
+ },
+ {
+  "name": "Nasdaq",
+  "count": 2
+ },
+ {
+  "name": "Exchange",
+  "count": 2
+ },
+ {
+  "name": "Yasutaka",
+  "count": 2
+ },
+ {
+  "name": "Tamura",
+  "count": 2
+ },
+ {
+  "name": "Amodei",
+  "count": 2
+ },
+ {
+  "name": "Series",
+  "count": 2
+ }
+]
