@@ -1,10 +1,50 @@
 [
  {
+  "name": "OpenAI",
+  "count": 12
+ },
+ {
+  "name": "Nvidia",
+  "count": 10
+ },
+ {
   "name": "Bloomberg",
+  "count": 8
+ },
+ {
+  "name": "Anthropic",
+  "count": 6
+ },
+ {
+  "name": "Jensen",
+  "count": 6
+ },
+ {
+  "name": "加息",
   "count": 5
  },
  {
-  "name": "OpenAI",
+  "name": "美联储",
+  "count": 5
+ },
+ {
+  "name": "Series",
+  "count": 5
+ },
+ {
+  "name": "Trump",
+  "count": 5
+ },
+ {
+  "name": "Huang",
+  "count": 5
+ },
+ {
+  "name": "SpaceX",
+  "count": 4
+ },
+ {
+  "name": "Dario",
   "count": 4
  },
  {
@@ -12,27 +52,103 @@
   "count": 4
  },
  {
-  "name": "Dario",
+  "name": "York",
+  "count": 4
+ },
+ {
+  "name": "Teter",
+  "count": 4
+ },
+ {
+  "name": "Tesla",
   "count": 3
  },
  {
-  "name": "Anthropic",
+  "name": "MiniMax",
   "count": 3
- },
- {
-  "name": "SpaceX",
-  "count": 2
  },
  {
   "name": "GPU",
-  "count": 2
- },
- {
-  "name": "美联储",
-  "count": 2
+  "count": 3
  },
  {
   "name": "首席",
+  "count": 3
+ },
+ {
+  "name": "Energy",
+  "count": 3
+ },
+ {
+  "name": "Solution",
+  "count": 3
+ },
+ {
+  "name": "黄金",
+  "count": 3
+ },
+ {
+  "name": "Amodei",
+  "count": 3
+ },
+ {
+  "name": "Wall",
+  "count": 3
+ },
+ {
+  "name": "Google",
+  "count": 3
+ },
+ {
+  "name": "TechCrunch",
+  "count": 3
+ },
+ {
+  "name": "Cohere",
+  "count": 3
+ },
+ {
+  "name": "Vance",
+  "count": 3
+ },
+ {
+  "name": "DeepSeek",
+  "count": 3
+ },
+ {
+  "name": "DoorDash",
+  "count": 3
+ },
+ {
+  "name": "Transcript",
+  "count": 3
+ },
+ {
+  "name": "Microsoft",
+  "count": 3
+ },
+ {
+  "name": "Zhuhai",
+  "count": 3
+ },
+ {
+  "name": "Elon",
+  "count": 2
+ },
+ {
+  "name": "融资",
+  "count": 2
+ },
+ {
+  "name": "数据中心",
+  "count": 2
+ },
+ {
+  "name": "云计算",
+  "count": 2
+ },
+ {
+  "name": "目标价",
   "count": 2
  },
  {
@@ -40,35 +156,7 @@
   "count": 2
  },
  {
-  "name": "Energy",
-  "count": 2
- },
- {
-  "name": "Solution",
-  "count": 2
- },
- {
   "name": "Nasdaq",
-  "count": 2
- },
- {
-  "name": "Exchange",
-  "count": 2
- },
- {
-  "name": "Yasutaka",
-  "count": 2
- },
- {
-  "name": "Tamura",
-  "count": 2
- },
- {
-  "name": "Amodei",
-  "count": 2
- },
- {
-  "name": "Series",
   "count": 2
  }
 ]

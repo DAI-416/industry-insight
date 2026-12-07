@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W48",
- "generated_at": "2026-12-07T15:59:52+08:00",
+ "generated_at": "2026-12-08T06:49:49+08:00",
  "total": 1260,
  "fact_count": 1070,
  "opinion_count": 190,
@@ -11,7 +11,7 @@
    "domain": "tech",
    "is_focus": true,
    "count": 116,
-   "opinion_count": 13,
+   "opinion_count": 12,
    "score": 3519.8
   },
   {
@@ -20,7 +20,7 @@
    "domain": "tech",
    "is_focus": true,
    "count": 75,
-   "opinion_count": 11,
+   "opinion_count": 12,
    "score": 2375.4
   },
   {
