@@ -1,10 +1,37 @@
 {
  "week_key": "2026-W50",
- "generated_at": "2026-12-07T01:51:04+08:00",
- "total": 0,
- "fact_count": 0,
+ "generated_at": "2026-12-07T08:11:03+08:00",
+ "total": 4,
+ "fact_count": 4,
  "opinion_count": 0,
  "track_activity": [
+  {
+   "track_id": "MAC-GLOBAL",
+   "name": "全球宏观",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 1,
+   "opinion_count": 0,
+   "score": 53.2
+  },
+  {
+   "track_id": "MAC-FX",
+   "name": "汇率与资本流动",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 1,
+   "opinion_count": 0,
+   "score": 31.0
+  },
+  {
+   "track_id": "INV-EXIT",
+   "name": "退出与并购",
+   "domain": "investment",
+   "is_focus": false,
+   "count": 1,
+   "opinion_count": 0,
+   "score": 26.2
+  },
   {
    "track_id": "INV-VC",
    "name": "一级市场投融资",
@@ -17,15 +44,6 @@
   {
    "track_id": "INV-FUND",
    "name": "基金与募资",
-   "domain": "investment",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "INV-EXIT",
-   "name": "退出与并购",
    "domain": "investment",
    "is_focus": false,
    "count": 0,
@@ -177,15 +195,6 @@
    "score": 0.0
   },
   {
-   "track_id": "MAC-FX",
-   "name": "汇率与资本流动",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
    "track_id": "MAC-CMD",
    "name": "大宗商品与能源",
    "domain": "macro",
@@ -202,22 +211,22 @@
    "count": 0,
    "opinion_count": 0,
    "score": 0.0
-  },
-  {
-   "track_id": "MAC-GLOBAL",
-   "name": "全球宏观",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
   }
  ],
- "market_dist": {},
- "importance_dist": {},
- "source_dist": {},
+ "market_dist": {
+  "M-GL": 4
+ },
+ "importance_dist": {
+  "normal": 1,
+  "critical": 1,
+  "low": 2
+ },
+ "source_dist": {
+  "华尔街见闻": 2,
+  "南华早报": 2
+ },
  "top_entities": [],
- "total_score": 0.0,
- "other_count": 0,
+ "total_score": 110.4,
+ "other_count": 1,
  "other_opinion_count": 0
 }

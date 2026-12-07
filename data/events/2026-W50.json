@@ -1,0 +1,237 @@
+{
+ "week_key": "2026-W50",
+ "generated_at": "2026-12-07T08:11:03+08:00",
+ "events": [
+  {
+   "id": "fa4d925566eb",
+   "source_id": "wallstreetcn",
+   "source_name": "华尔街见闻",
+   "source_level": "A",
+   "title": "今天，美股开始“23小时交易”",
+   "url": "https://wallstreetcn.com/articles/3787459",
+   "summary": "美国东部时间12月6日晚9时（北京时间12月7日上午10时）起，纽约证券交易所和纳斯达克将把美股和ETF的交易时间拉长到每周五天、每天23小时，只在晚8点休市一小时。这是全球最大的股票市场第一次把交易时段延伸到深夜，也是美股向“随时可交易”迈出的最大一步。\n\n按北京时间计算，美股新的交易时段从本周一上午10点开始，一直持续到周六上午9点，其间每天上午9点至10点休市一小时。而A股常规交易时间为北京时间09:30–11:30和13:00–15:00（共 4 小时）。每天两个市场的重叠时间合计3.5小时，均落在美股隔夜交易时段。\n\n这一安排已获美国证券交易委员会（SEC）今年批准。纽交所首席产品官Kevin Tyrrell表示，交易所已设置隔夜时段的涨跌幅限制与熔断机制，但触发阈值宽于常规时段。传统的美股市场常规时段保持不变，开市与收市钟照常敲响。\n\n支持者认为，这是对全球投资者需求的回应，尤其是亚洲散户，他们希望在自己的白天时段买卖美股。反对的声音集中在一点：深夜成交清淡，买卖价差会变宽，价格波动可能被放大，经验不足的投资者容易吃亏。\n\n大机构按兵不动，深夜成交预计清淡\n市场普遍预期，开盘头几周的交易仍会集中在传统的美东时间9点30分至16点。养老基金、保险公司等大型机构没有调整作息的打算，至少初期如此。\n\n“市场要动，得有人真的在搬钱，”30岁的日内交易员Steven Carpen",
+   "content": "美国东部时间12月6日晚9时（北京时间12月7日上午10时）起，纽约证券交易所和纳斯达克将把美股和ETF的交易时间拉长到每周五天、每天23小时，只在晚8点休市一小时。这是全球最大的股票市场第一次把交易时段延伸到深夜，也是美股向“随时可交易”迈出的最大一步。\n\n按北京时间计算，美股新的交易时段从本周一上午10点开始，一直持续到周六上午9点，其间每天上午9点至10点休市一小时。而A股常规交易时间为北京时间09:30–11:30和13:00–15:00（共 4 小时）。每天两个市场的重叠时间合计3.5小时，均落在美股隔夜交易时段。\n\n这一安排已获美国证券交易委员会（SEC）今年批准。纽交所首席产品官Kevin Tyrrell表示，交易所已设置隔夜时段的涨跌幅限制与熔断机制，但触发阈值宽于常规时段。传统的美股市场常规时段保持不变，开市与收市钟照常敲响。\n\n支持者认为，这是对全球投资者需求的回应，尤其是亚洲散户，他们希望在自己的白天时段买卖美股。反对的声音集中在一点：深夜成交清淡，买卖价差会变宽，价格波动可能被放大，经验不足的投资者容易吃亏。\n\n大机构按兵不动，深夜成交预计清淡\n市场普遍预期，开盘头几周的交易仍会集中在传统的美东时间9点30分至16点。养老基金、保险公司等大型机构没有调整作息的打算，至少初期如此。\n\n“市场要动，得有人真的在搬钱，”30岁的日内交易员Steven Carpenter说。他每天盯盘六小时，但周日夜里不会上线。“如果那些大资金不参与这些新时段，我为什么要参与？”\n\n这种观望直接决定了深夜盘的特征。做市商在隔夜时段不受与常规时段同样严格的报价规则约束，买卖价差会变宽。瑞士交易员Adrian Melchior-Bonnet在一个有100名成员的Discord期权研究社群里说：“把时钟拉长，并不会创造新的流动性，只会把现有的流动性摊得更薄。”\n\n券商也没有全部跟进。Fidelity在社交媒体上表示，正在“花时间确保技术、运营、风险管理和支持团队准备就绪”，之后再推出新的交易时段。\n\n亚洲散户是主要增量\n真正被期待在深夜出现的，是美国以外的投资者。对亚洲和澳大利亚的交易者来说，美股深夜盘恰好是他们的白天。\n\n“美国出现的这股自主投资趋势，已经在全球铺开，”券商基础设施公司DriveWealth首席执行官Naureen Hassan说，“国际市场的兴趣很大。”\n\n需求已有数据支撑。据SEC数据，今年8月隔夜股票交易量同比增长359%，日均达到1.446亿股，外国账户持有人的参与度明显偏高。另据Bruce Markets和Blue Ocean的数据，两家平台上约一半的成交来自亚洲交易者。\n\n纽交所首席产品官Kevin Tyrrell说：“很多散户已经习惯了随时可用的金融产品。从全球看，如果人们希望美国市场随时可用，我们认为这对美国市场是好事。”\n\n从6.5小时到23小时，走了四十年\n美股现代交易时段成型于上世纪80年代：美东时间9点30分开盘集合竞价，16点收盘。美东时间16点的收盘价至今仍是共同基金和ETF估值、以及跨期比较的基准。\n\n90年代，交易所开始提供盘后交易，最初只有一个多小时，后来逐步延长，使股票每天可交易16小时。2021年，Blue Ocean开始在不依赖纽交所和纳斯达克的情况下提供隔夜交易，Bruce Markets、Moon等平台随后跟进。据纽约时报报道，隔夜成交目前不到全天总量的1%，但增长很快。Bruce Markets称，自2025年11月以来，Blue Ocean、Moon和其自身平台的隔夜成交量增长了106%。\n\n结算曾是障碍。交易场所能撮合买卖，却不能完成结算，这一步要经过存管信托与结算公司（DTCC）。SEC在批准23小时交易时要求交易所与DTCC协同推进，其清算子公司现已每周五天全天开放，隔夜成交可以在正常流程中处理，不必等到早上。\n\n“这是一个大时刻，”Blue Ocean首席执行官Brian Hyndman说，“我们起步时，想让人听我们说句话都很难。”\n\n波动与保护：监管的取舍\n纽交所的Tyrrell表示，交易所已设置措施防止隔夜价格剧烈波动，例如在触发暂停交易前设定价格变动上限，但这些上限比常规时段的同类保护更宽。\n\n批评者认为这还不够。游说机构Better Markets证券政策主管Benjamin Schiffrin说：“隔夜开市的交易所会吸引那些不了解隔夜成交价格可能比正常交易时段更差的人。”他理解大型交易所为何感到必须跟上，但批评监管机构不该批准这一变化。\n\n爱荷华州立大学金融系主任Bidisha Chakrabarty提醒散户注意对手方：“你没有算法，没有来自所有交易所的实时数据，机构投资者拥有的很多东西你都没有。在这些市场里，你最好先搞清楚自己在跟谁交易。不能就这么跳进去。”\n\n隔夜的大幅波动还可能影响常规时段的情绪。当多数投资者在9点30分进场时，面对的已是一个被深夜交易定过调的价格。\n\n终点可能是24/7\n业内普遍认为，23/5只是中间站。Hassan估计，真正不间断的市场不到两年就会到来。纽交所和纳斯达克已在筹划代币化股票的上市交易，用加密货币背后的数字账本记录上市公司股份，那意味着股票最终将全天候交易。\n\nRobinhood已允许用户在工作日24小时交易，并与Bruce Markets合作，从明年1月起对部分股票和ETF提供包括周末在内的连续交易。\n\n“毫无疑问，”Schiffrin说，23/5只是通往24/7的“中转站”。\n\n对Carpenter这样的交易员来说，眼下要做的调整很有限。他打算用Claude搭一个AI代理，在自己离线时提示重大行情。但多数时候，他还是会在纽约时间上午9点左右上线。\n\n“市场的黄金时段还是那个时段，”他说，“我不确定大家会不会为晚上9点或者凌晨两点发生的事操心。”\n本文来自华尔街见闻，欢迎下载APP查看更多",
+   "published_at": "2026-12-07T08:05:40+08:00",
+   "fetched_at": "2026-12-07T08:10:01.050788+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "wallstreetcn",
+     "name": "华尔街见闻",
+     "level": "A",
+     "url": "https://wallstreetcn.com/articles/3787459",
+     "title": "今天，美股开始“23小时交易”",
+     "published_at": "2026-12-07T08:05:40+08:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "MAC-GLOBAL",
+    "MAC-MP"
+   ],
+   "track_id": "MAC-FX",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.85,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 45,
+   "importance_level": "normal",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 20,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "美国东部时间12月6日晚9时（北京时间12月7日上午10时）起，纽约证券交易所和纳斯达克将把美股和ETF的交易时间拉长到每周五天、每天23小时，只在晚8点休市一小时。",
+   "ai_summary_raw": "美国东部时间12月6日晚9时（北京时间12月7日上午10时）起，纽约证券交易所和纳斯达克将把美股和ETF的交易时间拉长到每周五天、每天23小时，只在晚8点休市一小时。",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W50"
+  },
+  {
+   "id": "52f233fac930",
+   "source_id": "wallstreetcn",
+   "source_name": "华尔街见闻",
+   "source_level": "A",
+   "title": "华尔街见闻早餐FM-Radio | 2026年12月7日",
+   "url": "https://wallstreetcn.com/articles/3787457",
+   "summary": "华见早安之声\n\n要闻精选\n\n中国\n\n中国证监会拟立新规严打“老鼠仓”，明确认定范围和处罚标准，趋同交易金额超2亿将被重罚。证监会披露上市公司治理专项行动阶段性成果：违规占用资金较峰值减少98%，分红、收购等四项监管工作新纳入治理专项行动。\n\n特斯拉FSD在中国大陆正式推送，首批适配10款车型，售价6.4万元的辅助驾驶套件仍标注为待推出。\n\n海外\n\n美国11月非农就业人数意外不增反降0.6万，前两月合计下修7.8万人。非农负增长未改市场本周加息预判、但不再预计50基点加息且削弱明年加息押注。“新美联储通讯社”：就业令人困惑，通胀仍是焦点。\n\n美国12月密歇根消费者信心指数创10个月新高，通胀预期降温，民主党选民情绪改善最明显。\n\n伊外长：“非战非和”不可接受，伊朗从未离开谈判桌，若美国展现诚意，伊方愿谈；若美方满足伊方要求，霍尔木兹海峡将立即开放。特朗普：正认真考虑恢复对伊大规模打击，美国也可迅速结束战事，在等待伊方表态。\n\n艾森科特宣布成功组建以色列政府并将提交议会批准。\n\n英伟达股价大跌、几乎抹平黄仁勋复职以来涨幅，官宣推迟提交10-Q季报，承认财务内控“存在重大缺陷”。特朗普再挺黄仁勋：没发现任何犯罪，希望听证到此为止，没他英伟达“不复存在”。黄仁勋闭门作证纪录曝光：万斯亲自致电“保驾”，白宫为复职背书。特朗普首席经济顾问：黄仁勋去留由英伟达董事会决定，降息或抑制通胀。\n\n营收",
+   "content": "华见早安之声\n\n要闻精选\n\n中国\n\n中国证监会拟立新规严打“老鼠仓”，明确认定范围和处罚标准，趋同交易金额超2亿将被重罚。证监会披露上市公司治理专项行动阶段性成果：违规占用资金较峰值减少98%，分红、收购等四项监管工作新纳入治理专项行动。\n\n特斯拉FSD在中国大陆正式推送，首批适配10款车型，售价6.4万元的辅助驾驶套件仍标注为待推出。\n\n海外\n\n美国11月非农就业人数意外不增反降0.6万，前两月合计下修7.8万人。非农负增长未改市场本周加息预判、但不再预计50基点加息且削弱明年加息押注。“新美联储通讯社”：就业令人困惑，通胀仍是焦点。\n\n美国12月密歇根消费者信心指数创10个月新高，通胀预期降温，民主党选民情绪改善最明显。\n\n伊外长：“非战非和”不可接受，伊朗从未离开谈判桌，若美国展现诚意，伊方愿谈；若美方满足伊方要求，霍尔木兹海峡将立即开放。特朗普：正认真考虑恢复对伊大规模打击，美国也可迅速结束战事，在等待伊方表态。\n\n艾森科特宣布成功组建以色列政府并将提交议会批准。\n\n英伟达股价大跌、几乎抹平黄仁勋复职以来涨幅，官宣推迟提交10-Q季报，承认财务内控“存在重大缺陷”。特朗普再挺黄仁勋：没发现任何犯罪，希望听证到此为止，没他英伟达“不复存在”。黄仁勋闭门作证纪录曝光：万斯亲自致电“保驾”，白宫为复职背书。特朗普首席经济顾问：黄仁勋去留由英伟达董事会决定，降息或抑制通胀。\n\n营收增长失速，OpenAI被曝11月年化收入500亿美元、相比前两月几无增长，比预期少20%。OpenAI增长放缓，客户集中度风险浮现，甲骨文股价跌超9%、创近三年半新低。\n\nOpenAI和Anthropic确认发现密码学底层漏洞、研究成果已封存，给出“后量子转移”六个月大限。比特币周末一度跌破4.5万美元创近三年新低。密码安全冲击“币圈”，上周四至周六三天内，超1200个至少休眠七年的比特币钱包“异动”、转移币值12亿美元。\n\n报道：SK海力士放弃纽约州450亿美元NAND工厂计划。韩国最大海外收购案：三星据称150亿美元洽购Modexus，进军数据中心冷却系统。\n\n市场概述\n上周五，OpenAI营收增长停滞和英伟达推迟季报的消息冲击AI交易，三大美股指全周首度齐跌，纳指收跌超2%、仍连涨两周，标普跌超1%、与道指全周转跌；英伟达收跌近8%；OpenAI风险冲击，甲骨文跌超9%，其他AI产业链股中，CoreWeave跌超10%、Coherent跌9.5%。\n\n美就业报告削弱明年加息预期，美债价格跳涨、美元转跌，2年期美债收益率盘中跳水10个基点；美元指数全周仍连涨六周。\n\n密码安全担忧持续发酵，周五，比特币两年多来首次盘中跌破5万美元、一度较日高跌超10%；周末，比特币一度跌破4.5万美元、创近三年新低。\n\n原油两连跌，美油一度跌超3%、全周勉强扭转四周连跌。美就业报告后，黄金盘中转涨、期金抹平超3%跌幅。\n\n欧美股市：标普500指数收跌1.47%，报7297.07点，全周累跌0.01%；道指收跌0.77%，报50760.79点，全周累跌0.03%；纳指收跌2.37%，报24186.78点，全周累涨0.24%。 欧洲STOXX 600指数收跌0.01%，报656.60点，全周累涨1.98%。\n\nA股：上证指数收跌1.24%，报3618.69点。深证成指收跌3.03%，报10701.06点。创业板指收跌4.48%，报2354.09点。\n\n美债：到债市尾盘，美国10年期基准国债收益率约为5.01%，日内降约8个基点，全周累计升约8个基点；2年期美债收益率约为4.80%，日内降约8个基点，全周累计升约10个基点。\n\n商品：WTI 1月原油期货收跌1.43%，报83.15美元/桶，全周累计涨0.08%。布伦特2月原油期货收跌1.41%，报91.63美元/桶，全周累计涨0.87%。COMEX 12月黄金期货收涨0.34%，报3756.4美元/盎司，全周累计涨3.21%。COMEX 12月白银期货收涨0.53%，报45.683美元/盎司，全周累计涨5.83%。COMEX 12月期铜收跌0.71%，报5.578美元/磅，全周累计涨1.11%。\n\n要闻详情\n中国\n\n事关“老鼠仓”，证监会公开征求意见。证监会拟出台“老鼠仓”行政处罚实施规则，进一步明确利用未公开信息交易违法行为的认定与处罚标准，强化对证券、基金等金融机构从业人员及相关监管人员的监管，严厉打击利用职务便利获取非公开信息并进行证券交易或泄露信息牟利的行为。\n\n证监会：违规占用资金较峰值减少98%，分红、收购等四项监管工作新纳入公司治理专项行动。证监会披露上市公司治理专项行动阶段性成果，今年以来累计督促37家公司大股东归还占用资金超196亿元，违规占用资金较峰值减少98%，成功止付追索高管薪酬超1亿元，495家上市公司完成董秘更换或兼职整改。证监会明确传递“占用不还必退市”信号，并将加强上市公司分红监管、收购监管、推动长期未更换会计师事务所的公司开展审计轮换、加强信披低级错误监管等四项工作新纳入专项行动，持续强化资本市场全链条监管。\n\n特斯拉FSD在中国大陆正式推送：首批适配10款车型。特斯拉FSD相关辅助驾驶功能时隔多次推迟后，开始向中国大陆车主分批推送，首批覆盖搭载HW 4.0硬件的10款车型，相关套件售价6.4万元。国内版本以FSD V14为基线，北美已迭代至V15，后续车型覆盖及功能升级仍待推进。\n\n字节Seed：未来国产算力可能会为大规模训练提供关键支撑。字节跳动大模型后训练相关负责人朱文佳日期表示，国产卡未来会为大规模训练提供关键支撑；字节很早就在国产卡上完整跑通了预训练；2025年开源的Seed-OSS的预训练工作就是在国产卡上完成的，并积累了大量经验；后面也会用国产卡训练更大的模型。\n\n全球减重药迎来超级周期，中国企业已抢占产能高地。礼来率先在华推出口服小分子GLP-1药物orforglipron，抢占先机。汇丰前海证券认为口服剂型因生物利用度低，原料药用量是注射剂数十倍，推动GLP-1原料药需求暴涨。而跨国药企自建产能需四至五年，中国生产外包服务商（CDMO）凭借扩产速度、规模与成本优势占据中期供应链高地，药明康德、凯莱英等龙头企业有望持续受益。\n\n海外\n\n美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低。美国11月非农就业人数意外减少6000人，低于所有市场预期，9月和10月就业数据合计下修7.8万人；与此同时，失业率意外降至4%，平均时薪同比增速放缓至3.0%，劳动力市场呈现分化信号。就业数据疲软推动美债收益率和美元走低，市场重新评估美联储后续利率路径。\n\n非农负增长未改下周加息预判、但华尔街下调明年押注！“新美联储通讯社”：就业令人困惑，通胀仍是焦点。非农就业报告后，期货市场抹去下周50基点加息押注，明年加息预期从三次降至两次。“新美联储通讯社”：失业率比非农增量更值得关注，就业加速叙事暂歇。Jefferies：单月就业数据太嘈杂，不足以改变长期抗通胀策略。高盛：就业市场整体仍稳固，通胀和增长令联储难以停止加息。就业市场低招聘低裁员格局仍在，市场人士认为非农加剧美联储政策分歧，就业疲软或令明年加息放缓。\n\n美国12月密歇根消费者信心指数创10个月新高，通胀预期降温，民主党选民情绪改善最明显。密歇根大学初步调查显示，12月消费者信心指数从11月的51.5升至55.7，显著高于市场53.2的预期中值。消费者对未来一年的通胀预期由3.7%降至3.5%，为2月以来最低；对五至十年的长期通胀预期由3.3%降至3.2%，与2024年以来的最低水平持平，但消费者对高物价和利率上升的担忧仍未消退。\n\n伊朗拒绝“非战非和” ，特朗普考虑恢复对伊大规模打击，美民众不愿战事扩大。美国近期接连发布的民调显示，美国人对美军信心已跌至新低，超半数美国人认为防止中东战事扩大极其或非常重要。\n\n报道称美军F-16战机在霍尔木兹海峡附近坠毁，飞行员被无人艇救起。伊朗称，俘获参与搜救机上飞行员的无人艇。美军证实F-16飞行员因遭友机错误瞄准紧急弹射。\n\n伊朗外长：伊方从未离开谈判桌。阿拉格齐表示，如果美方展现谈判诚意，或伊方认为谈判符合自身利益，伊方愿意进行谈判。\n\n伊朗外长：若美国满足伊方要求，霍尔木兹海峡将立即开放。阿拉格齐周日晚表示，伊朗已经提出一项完全合理的方案，目前正在等待美国的回应。该方案涵盖了伊朗和美国的诉求，如果美国满足了伊朗的要求，霍尔木兹海峡将立即开放，旨在达成最终协议的谈判也将随之启动。\n\n艾森科特宣布成功组建以色列政府并将提交议会批准。以色列总统发言人6日晚发布消息，获以总统授权组阁的正直党领导人艾森科特当晚正式通知以总统赫尔佐格，他已成功组建政府，并将提交议会批准。\n\n英伟达股价大跌、几乎抹平黄仁勋复职以来涨幅，公司官宣10-Q季报延迟，承认财务内控“存在重大缺陷”。英伟达推迟提交季度10-Q，承认财务报告内控存在重大缺陷，作废2026年全部内控签字，包括普华永道的审计意见。董事会正调查黄仁勋与Megaspeed前高管的关系及出口管制违规，并新增相关地区出货审查。文件将于12月9日前提交\n\n特朗普再挺黄仁勋：没发现任何犯罪，希望听证到此为止，没他英伟达“不复存在”。特朗普称黄仁勋遭遇“最严厉质询”，希望他尽快回归工作；他个人支持黄仁勋继续任英伟达CEO、虽说继续任职“主要取决于参议员”。特朗普连续第二天将黄仁勋比作棒球界传奇Babe Ruth，称没他就没有英伟达。谈到美商务部长两周后将出席国会听证，特朗普说，卢特尼克本人“没什么可隐瞒”，质疑闭门听证传票必要性。\n特朗普首席经济",
+   "published_at": "2026-12-07T07:03:20+08:00",
+   "fetched_at": "2026-12-07T08:10:01.051193+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "wallstreetcn",
+     "name": "华尔街见闻",
+     "level": "A",
+     "url": "https://wallstreetcn.com/articles/3787457",
+     "title": "华尔街见闻早餐FM-Radio | 2026年12月7日",
+     "published_at": "2026-12-07T07:03:20+08:00"
+    },
+    {
+     "id": "wallstreetcn",
+     "name": "华尔街见闻",
+     "level": "A",
+     "url": "https://wallstreetcn.com/articles/3787411",
+     "title": "华尔街见闻早餐FM-Radio | 2026年12月5日",
+     "published_at": "2026-12-05T07:14:51+08:00"
+    }
+   ],
+   "source_count": 2,
+   "tracks_hint": [
+    "MAC-GLOBAL",
+    "MAC-MP"
+   ],
+   "track_id": "MAC-GLOBAL",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.8,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 82,
+   "importance_level": "critical",
+   "event_type": "政策与监管",
+   "score_detail": {
+    "source": 20,
+    "event": 25,
+    "breadth": 20,
+    "density": 7,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "中国证监会拟立新规严打“老鼠仓”，特斯拉FSD在中国大陆正式推送，美国11月非农就业人数不增反降0.6万。",
+   "ai_summary_raw": "中国证监会拟立新规严打“老鼠仓”，特斯拉FSD在中国大陆正式推送，美国11月非农就业人数不增反降0.6万。",
+   "summary_method": "llm",
+   "audit": {
+    "pass": true,
+    "issues": []
+   },
+   "week_key": "2026-W50"
+  },
+  {
+   "id": "91b77730f7fe",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Does Tesla have to dispose of its Shanghai assembly amid merger talks with SpaceX?",
+   "url": "https://www.scmp.com/business/china-evs/article/3376966/does-tesla-have-dispose-its-shanghai-assembly-amid-merger-talks-spacex",
+   "summary": "Speculation about the fate of Tesla’s Shanghai Gigafactory has resurfaced amid a potential merger between the carmaker and SpaceX as Elon Musk consolidates his business empire.\nIndustry officials and analysts said chances were slim that the world’s richest man would close down or sell the assembly given its important role in production, and all signs were showing that Tesla remained adamant in propelling its China business ahead of an official roll-out of its Full Self-Driving (FSD) navigation...",
+   "content": "Speculation about the fate of Tesla’s Shanghai Gigafactory has resurfaced amid a potential merger between the carmaker and SpaceX as Elon Musk consolidates his business empire.\nIndustry officials and analysts said chances were slim that the world’s richest man would close down or sell the assembly given its important role in production, and all signs were showing that Tesla remained adamant in propelling its China business ahead of an official roll-out of its Full Self-Driving (FSD) navigation...",
+   "published_at": "2026-12-07T00:00:16+00:00",
+   "fetched_at": "2026-12-07T08:10:02.368189+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/business/china-evs/article/3376966/does-tesla-have-dispose-its-shanghai-assembly-amid-merger-talks-spacex",
+     "title": "Does Tesla have to dispose of its Shanghai assembly amid merger talks with SpaceX?",
+     "published_at": "2026-12-07T00:00:16+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "INV-EXIT",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.75,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "Speculation about the fate of Tesla’s Shanghai Gigafactory has resurfaced amid a potential merger between the carmaker and SpaceX as Elon M…",
+   "ai_summary_raw": "Speculation about the fate of Tesla’s Shanghai Gigafactory has resurfaced amid a potential merger between the carmaker and SpaceX as Elon M…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W50"
+  },
+  {
+   "id": "33ba11edf93c",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Who pays when gig workers crash? Indonesia’s new law leaves a void",
+   "url": "https://www.scmp.com/week-asia/economics/article/3376882/who-pays-when-gig-workers-crash-indonesias-new-law-leaves-void",
+   "summary": "After working Jakarta’s roads until 11pm, ride-hailing driver Dedi, 38, often takes home just 30,000-50,000 rupiah (US$1.60 to US$2.70) a day once fuel, meals and coffee are paid for.\nThat leaves him hard-pressed to cover the 36,800 rupiah for work-accident, death and old-age savings coverage he owes each month to BPJS Ketenagakerjaan, Indonesia’s state-run social insurance scheme for workers.\nHe has skipped payments for months at a time. “I prioritise food and daily working capital,” said Dedi,...",
+   "content": "After working Jakarta’s roads until 11pm, ride-hailing driver Dedi, 38, often takes home just 30,000-50,000 rupiah (US$1.60 to US$2.70) a day once fuel, meals and coffee are paid for.\nThat leaves him hard-pressed to cover the 36,800 rupiah for work-accident, death and old-age savings coverage he owes each month to BPJS Ketenagakerjaan, Indonesia’s state-run social insurance scheme for workers.\nHe has skipped payments for months at a time. “I prioritise food and daily working capital,” said Dedi,...",
+   "published_at": "2026-12-07T00:00:14+00:00",
+   "fetched_at": "2026-12-07T08:10:02.368249+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/week-asia/economics/article/3376882/who-pays-when-gig-workers-crash-indonesias-new-law-leaves-void",
+     "title": "Who pays when gig workers crash? Indonesia’s new law leaves a void",
+     "published_at": "2026-12-07T00:00:14+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "OTHER-1",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "After working Jakarta’s roads until 11pm, ride-hailing driver Dedi, 38, often takes home just 30,000-50,000 rupiah (US$1.",
+   "ai_summary_raw": "After working Jakarta’s roads until 11pm, ride-hailing driver Dedi, 38, often takes home just 30,000-50,000 rupiah (US$1.",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W50"
+  }
+ ]
+}

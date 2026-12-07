@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W48",
- "generated_at": "2026-12-07T01:51:04+08:00",
+ "generated_at": "2026-12-07T08:11:03+08:00",
  "total": 1260,
  "fact_count": 1069,
  "opinion_count": 191,
@@ -10,9 +10,9 @@
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 115,
-   "opinion_count": 13,
-   "score": 3492.4
+   "count": 116,
+   "opinion_count": 11,
+   "score": 3519.8
   },
   {
    "track_id": "LLM",
@@ -38,8 +38,8 @@
    "domain": "tech",
    "is_focus": false,
    "count": 51,
-   "opinion_count": 2,
-   "score": 1443.0
+   "opinion_count": 3,
+   "score": 1441.2
   },
   {
    "track_id": "TEC-CE",
@@ -47,7 +47,7 @@
    "domain": "tech",
    "is_focus": false,
    "count": 53,
-   "opinion_count": 4,
+   "opinion_count": 5,
    "score": 1422.2
   },
   {
@@ -404,7 +404,7 @@
    "count": 9
   }
  ],
- "total_score": 23761.6,
- "other_count": 300,
+ "total_score": 23787.2,
+ "other_count": 299,
  "other_opinion_count": 21
 }
