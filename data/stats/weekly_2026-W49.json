@@ -1,36 +1,36 @@
 {
  "week_key": "2026-W49",
- "generated_at": "2026-12-08T06:49:49+08:00",
+ "generated_at": "2026-12-08T18:59:38+08:00",
  "total": 1202,
- "fact_count": 1038,
- "opinion_count": 164,
+ "fact_count": 1039,
+ "opinion_count": 163,
  "track_activity": [
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 87,
-   "opinion_count": 8,
-   "score": 2825.4
+   "count": 88,
+   "opinion_count": 6,
+   "score": 2850.4
   },
   {
    "track_id": "TEC-AI",
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 87,
-   "opinion_count": 14,
-   "score": 2694.0
+   "count": 86,
+   "opinion_count": 13,
+   "score": 2675.6
   },
   {
    "track_id": "TEC-SEC",
    "name": "网络安全",
    "domain": "tech",
    "is_focus": false,
-   "count": 70,
-   "opinion_count": 10,
-   "score": 2048.8
+   "count": 73,
+   "opinion_count": 9,
+   "score": 2116.6
   },
   {
    "track_id": "MAC-TRADE",
@@ -55,9 +55,9 @@
    "name": "云计算与软件",
    "domain": "tech",
    "is_focus": false,
-   "count": 57,
+   "count": 55,
    "opinion_count": 2,
-   "score": 1491.6
+   "score": 1447.0
   },
   {
    "track_id": "INV-VC",
@@ -82,18 +82,9 @@
    "name": "半导体",
    "domain": "tech",
    "is_focus": true,
-   "count": 38,
+   "count": 37,
    "opinion_count": 4,
-   "score": 1247.0
-  },
-  {
-   "track_id": "MAC-DATA",
-   "name": "增长与景气数据",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 29,
-   "opinion_count": 2,
-   "score": 1174.4
+   "score": 1220.8
   },
   {
    "track_id": "INV-FLOW",
@@ -112,6 +103,15 @@
    "count": 42,
    "opinion_count": 6,
    "score": 1134.6
+  },
+  {
+   "track_id": "MAC-DATA",
+   "name": "增长与景气数据",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 28,
+   "opinion_count": 2,
+   "score": 1134.4
   },
   {
    "track_id": "TEC-AUTO",
@@ -163,9 +163,9 @@
    "name": "大宗商品与能源",
    "domain": "macro",
    "is_focus": false,
-   "count": 13,
+   "count": 12,
    "opinion_count": 4,
-   "score": 416.2
+   "score": 393.0
   },
   {
    "track_id": "TEC-ROBO",
@@ -182,8 +182,17 @@
    "domain": "investment",
    "is_focus": false,
    "count": 10,
-   "opinion_count": 1,
+   "opinion_count": 2,
    "score": 321.4
+  },
+  {
+   "track_id": "INV-FUND",
+   "name": "基金与募资",
+   "domain": "investment",
+   "is_focus": false,
+   "count": 6,
+   "opinion_count": 0,
+   "score": 198.6
   },
   {
    "track_id": "MAC-PROP",
@@ -195,21 +204,12 @@
    "score": 153.8
   },
   {
-   "track_id": "INV-FUND",
-   "name": "基金与募资",
-   "domain": "investment",
-   "is_focus": false,
-   "count": 4,
-   "opinion_count": 0,
-   "score": 135.4
-  },
-  {
    "track_id": "INV-VIEW",
    "name": "赛道投资观点",
    "domain": "investment",
    "is_focus": false,
    "count": 2,
-   "opinion_count": 62,
+   "opinion_count": 64,
    "score": 52.4
   }
  ],
@@ -222,7 +222,7 @@
  "importance_dist": {
   "important": 115,
   "critical": 63,
-  "normal": 223,
+  "normal": 224,
   "low": 637
  },
  "source_dist": {
@@ -404,7 +404,7 @@
    "count": 9
   }
  ],
- "total_score": 24456.8,
- "other_count": 262,
+ "total_score": 24460.4,
+ "other_count": 263,
  "other_opinion_count": 12
 }

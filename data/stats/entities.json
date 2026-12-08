@@ -1,34 +1,54 @@
 [
  {
   "name": "OpenAI",
-  "count": 12
+  "count": 14
  },
  {
   "name": "Nvidia",
-  "count": 10
+  "count": 14
  },
  {
   "name": "Bloomberg",
-  "count": 8
+  "count": 11
+ },
+ {
+  "name": "美联储",
+  "count": 9
  },
  {
   "name": "Anthropic",
-  "count": 6
+  "count": 8
  },
  {
   "name": "Jensen",
+  "count": 8
+ },
+ {
+  "name": "Huang",
+  "count": 7
+ },
+ {
+  "name": "York",
   "count": 6
+ },
+ {
+  "name": "Series",
+  "count": 6
+ },
+ {
+  "name": "Teter",
+  "count": 6
+ },
+ {
+  "name": "SpaceX",
+  "count": 5
  },
  {
   "name": "加息",
   "count": 5
  },
  {
-  "name": "美联储",
-  "count": 5
- },
- {
-  "name": "Series",
+  "name": "黄金",
   "count": 5
  },
  {
@@ -36,11 +56,11 @@
   "count": 5
  },
  {
-  "name": "Huang",
+  "name": "Zhuhai",
   "count": 5
  },
  {
-  "name": "SpaceX",
+  "name": "GPU",
   "count": 4
  },
  {
@@ -48,15 +68,51 @@
   "count": 4
  },
  {
+  "name": "首席",
+  "count": 4
+ },
+ {
+  "name": "目标价",
+  "count": 4
+ },
+ {
   "name": "IPO",
   "count": 4
  },
  {
-  "name": "York",
+  "name": "Wall",
   "count": 4
  },
  {
-  "name": "Teter",
+  "name": "Financial",
+  "count": 4
+ },
+ {
+  "name": "TechCrunch",
+  "count": 4
+ },
+ {
+  "name": "估值",
+  "count": 4
+ },
+ {
+  "name": "DoorDash",
+  "count": 4
+ },
+ {
+  "name": "Transcript",
+  "count": 4
+ },
+ {
+  "name": "芯片",
+  "count": 4
+ },
+ {
+  "name": "Microsoft",
+  "count": 4
+ },
+ {
+  "name": "Amazon",
   "count": 4
  },
  {
@@ -68,11 +124,11 @@
   "count": 3
  },
  {
-  "name": "GPU",
+  "name": "融资",
   "count": 3
  },
  {
-  "name": "首席",
+  "name": "算力",
   "count": 3
  },
  {
@@ -84,79 +140,23 @@
   "count": 3
  },
  {
-  "name": "黄金",
+  "name": "Central",
+  "count": 3
+ },
+ {
+  "name": "Prime",
+  "count": 3
+ },
+ {
+  "name": "Tokyo",
+  "count": 3
+ },
+ {
+  "name": "German",
   "count": 3
  },
  {
   "name": "Amodei",
   "count": 3
- },
- {
-  "name": "Wall",
-  "count": 3
- },
- {
-  "name": "Google",
-  "count": 3
- },
- {
-  "name": "TechCrunch",
-  "count": 3
- },
- {
-  "name": "Cohere",
-  "count": 3
- },
- {
-  "name": "Vance",
-  "count": 3
- },
- {
-  "name": "DeepSeek",
-  "count": 3
- },
- {
-  "name": "DoorDash",
-  "count": 3
- },
- {
-  "name": "Transcript",
-  "count": 3
- },
- {
-  "name": "Microsoft",
-  "count": 3
- },
- {
-  "name": "Zhuhai",
-  "count": 3
- },
- {
-  "name": "Elon",
-  "count": 2
- },
- {
-  "name": "融资",
-  "count": 2
- },
- {
-  "name": "数据中心",
-  "count": 2
- },
- {
-  "name": "云计算",
-  "count": 2
- },
- {
-  "name": "目标价",
-  "count": 2
- },
- {
-  "name": "算力",
-  "count": 2
- },
- {
-  "name": "Nasdaq",
-  "count": 2
  }
 ]

@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W48",
- "generated_at": "2026-12-08T06:49:49+08:00",
+ "generated_at": "2026-12-08T18:59:38+08:00",
  "events": [
   {
    "id": "e66a7c9e6a05",
@@ -59437,7 +59437,7 @@
    "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.\n\nPoster desi",
    "content": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.\n\nPoster design with Gemini 4 Neon\nGemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:\n\nCreate an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design\n\nIt took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance.\n\nMake the kakapo a bit more realistic, especially the face (image search for references)\n\nThen:\n\n[IMAGE] The text here doesn't fit the pill, fix it\n\nAnd:\n\n[IMAGE 2], [IMAGE 3] Also these\n\nHere's the full transcript, exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view.\n\nThe end result is pretty solid:\n\nAI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season.\n\nWhether or not you like the poster, the key thing about it is that everything is editable. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually.\n\nIt's not just SVG\nI have a well documented fondness for SVG generation, but it's not the only game in town.\n\nA model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent.\n\nOne of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code.\n\nBuilding them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code.\n\nIn comparison to image models\nMost AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess.\n\nThey still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system.\n\nThey are also inherently flat. You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want.\n\nUpdate: There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims \"bounding-box layout control\" through structured JSON prompting.\n\nImages created through generated code solve all of those problems",
    "published_at": "2026-11-28T17:45:40+00:00",
-   "fetched_at": "2026-12-08T06:48:02.915638+08:00",
+   "fetched_at": "2026-12-08T18:52:58.406970+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -59454,11 +59454,11 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "LLM",
+   "track_id": "TEC-AI",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "opinion",
-   "classify_confidence": 0.9,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 0,
@@ -67514,7 +67514,7 @@
    "summary": "I. Odysseus asks the oracle:\nShortest route to Ithaca?\nAvoid Cyclops.\nAvoid Sirens.\nPrefer ferries with Wi-Fi.\nThe oracle thinks for three seconds:\nRecalculating...\nThinking...\nWould you like a more scenic route?\nII. \nOdysseus tries again:\nTell me what lies beyond the known world.\nThe oracle offers twelve sources,\nthree maps, two warnings,\nand one confident island\nthat has never existed.\nOdysseus mutters to himself:\nOh Muse, yet again\nthe oracle is hallucinating...\nThe oracle continues:\nLook, I know a special place on Kefalonia,\nand a few tricks to get you back home.\nWould you like me to conti",
    "content": "I. Odysseus asks the oracle:\nShortest route to Ithaca?\nAvoid Cyclops.\nAvoid Sirens.\nPrefer ferries with Wi-Fi.\nThe oracle thinks for three seconds:\nRecalculating...\nThinking...\nWould you like a more scenic route?\nII. \nOdysseus tries again:\nTell me what lies beyond the known world.\nThe oracle offers twelve sources,\nthree maps, two warnings,\nand one confident island\nthat has never existed.\nOdysseus mutters to himself:\nOh Muse, yet again\nthe oracle is hallucinating...\nThe oracle continues:\nLook, I know a special place on Kefalonia,\nand a few tricks to get you back home.\nWould you like me to continue?\nIII. \nSo Odysseus asks his final question:\nIf I can know everything,\nwhy do I still need to go?\nWhat is the worth of knowledge\nthat has never crossed the salt sea?\nThe oracle pauses.\nA cursor blinks.\nNo answer.\nStill polytropos, Odysseus sets out to sea and shouts:\nWho, then, is navigating whom?",
    "published_at": "2026-11-28T14:00:01+00:00",
-   "fetched_at": "2026-12-08T06:48:02.007724+08:00",
+   "fetched_at": "2026-12-08T18:52:56.968925+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -67537,7 +67537,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "opinion",
-   "classify_confidence": 0.7,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 0,
@@ -67563,7 +67563,7 @@
    "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.\n\nAt one point Lenny asked me if I think we will continue to need experienced engineers, and I said:\n\nThere are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics ",
    "content": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.\n\nAt one point Lenny asked me if I think we will continue to need experienced engineers, and I said:\n\nThere are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...]\n\nBut the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well.\n\nAnd on fears of AI takeover (at 1:04:49:\n\nThe one thing I don't think agents have is agency. That I still think is a uniquely human trait, where you think about your position in the world and what you want to change about the world, and why you want to change it, and you go and you get things going, you make things happen.\n\nAnd human agency is also the reason I'm not so scared about terrifying AI takeovers, because humans adapt. As a species, we are very, very good at adapting to what is going on.\n\nIf AI stuff gets super scary, I think I trust human beings, both the ones who are directly involved in labs and just general society, to react to that in a way that counteracts the bad things that are happening.\n\nThat's a very optimistic take on all of this. But I do think it's important to remember that stuff does not just happen to people, people happen to everything else.\n\nWe covered a whole lot of ground in the episode. Here's the YouTube version:\n\n \n\nHere's a Claude-assisted index of other interesting topics we covered:\n\n7:17 AI mania\n11:00 The game that got fun overnight\n14:33 Maybe robots don't need world models\n17:15 Finding the beep in the box\n22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love\n28:14 The default moat is gone\n34:18 Deep Blue: it doesn't get easier, you just get faster\n37:10 The job is management now\n40:26 Has any career been upended this quickly?\n42:19 Mathematicians are having it worse\n44:33 OpenAI accidentally hacking Hugging Face\n49:25 The million fridges problem\n52:59 The Challenger disaster that didn't happen: prompt injection\n57:58 Predictions for 2027: speed\n1:01:09 Recursive self-improvement is already happening\n1:04:49 Agents don't have agency\n1:06:32 Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe)\n1:08:19 Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead)\n1:10:08 Prediction check: kākāpō will have an outstanding breeding season (spectacular)\n\n \n Tags: youtube, ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection",
    "published_at": "2026-11-29T23:58:09+00:00",
-   "fetched_at": "2026-12-08T06:48:02.915200+08:00",
+   "fetched_at": "2026-12-08T18:52:58.406617+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -67584,7 +67584,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "opinion",
-   "classify_confidence": 0.8,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 0,
@@ -67666,7 +67666,7 @@
    "summary": "Release: sqlite-utils 4.2.2\n\n A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\n\n \n \n Tags: sqlite-utils, sqlite",
    "content": "Release: sqlite-utils 4.2.2\n\n A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\n\n \n \n Tags: sqlite-utils, sqlite",
    "published_at": "2026-11-29T22:28:22+00:00",
-   "fetched_at": "2026-12-08T06:48:02.915271+08:00",
+   "fetched_at": "2026-12-08T18:52:58.406659+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -67687,7 +67687,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 25,
@@ -68486,7 +68486,7 @@
    "summary": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I reached into the bowels of our web analytics software and pulled out the top 25 percent of our most-read articles. The big winners were radio, retrocomputing, and hi-fi audio projects. We had a nice chart and everything. But I can’t do that anymore. Now I need your help.\nIn the four years since that article, the rise of AI assistants has eviscerated the web traffic of many publicati",
    "content": "It’s time to give you all another peek behind the curtain here at IEEE Spectrum. Back in 2022, I published a roundup of the most popular Hands On projects from the previous five years. This was pretty easy to do: I reached into the bowels of our web analytics software and pulled out the top 25 percent of our most-read articles. The big winners were radio, retrocomputing, and hi-fi audio projects. We had a nice chart and everything. But I can’t do that anymore. Now I need your help.\nIn the four years since that article, the rise of AI assistants has eviscerated the web traffic of many publications, Spectrum included. Although we’re not doing as badly as some, what would generally be considered a high-performing article today has numbers equivalent to a bottom-ranking article from a few years ago. That makes drawing comparisons and determining trends difficult. And knowing what you all like is a major ingredient in how I choose the projects for Hands On. (Although sometimes the “rule of cool” does prevail over the data.)\n \nI’ve been turning to alternate signals of interest, including seeing what pops on social media (please check out the “Packrat Mondays” series on YouTube or Instagram!), and the projects people email us about. One of my favorite things about this job is hearing from readers when an article sparks a question, inspiration, reminiscence, or even a complaint. So here’s my ask: More, please! Below are my 10 personal favorites from the last four years in ascending order. Drop me a line if you agree, disagree, or want to say something else entirely. Tell me what kinds of projects you want to see in Hands On at cass.s@ieee.org!\n10: The One That Was the Most Personal\nThe collision of a broken vintage hi-fi from my wife’s childhood with the passing of my engineer father turned a repair job into a reflection on family legacies: Turn a Vintage Hi-Fi Into a Modern Entertainment Center.\n\n9: The One That Was the Most Bonkers\nThe joy of a homebrew project is that you can follow your whims wherever they take you. And in this case they led Linus Akesson to turn a bunch of old floppy disks and couple of Commodore 64 home computers into a working bitpop musical instrument: Two C64s Plus a Pile of Floppy Disks Equals One Accordion.\n\n8: The One That Led to the Most Arguments\nInspired by Spectrum’s coverage of cryptography, I dived into my stash and pulled out an old receipt printer. Adding a microcontroller and a circuit that generates random bytes from electronic noise produced a machine that creates one-time pads. Used correctly, one-time pads are a physically limited but unbreakable form of encryption. But when I posted a video about my Pad-O-Matic, a war broke out on Instagram between those convinced that quantum computers would prevail and those who understood the math: Build a Perfect Cryptographic Machine.\n\n7. The One That Frankensteined Two Old-School Technologies\nOne day, this column will be edited by someone with fond reminisces of early Tumblr and bopping in front of an Xbox Kinect. But for now, you’re stuck with me, someone who grew up with teletext information services and enjoys ham radio. So I merged these two interests and created a way to send teletext pages over the amateur airwaves. This prompted interest from other hams, and now that the codebase has been cleaned up for public consumption, I’ll be doing a round of real-world testing this winter: Reviving Teletext for Ham Radio.\n\n6. The One That Was Most Prescient\nBack in 2023, when programmers were just getting into the swing of prompting large language models to write chunks of code for them, Jose Antonio Garcia Peiro was looking to the future. “Could we take the next step and take the human programmer out of the loop? Could a working program be written and deployed on demand with just the touch of a button?” he wrote. Presaging today’s agentic AI, he built a handheld gaming device based around a Raspberry Pi Pico. Press just one button and the device connected ",
    "published_at": "2026-11-29T14:00:01+00:00",
-   "fetched_at": "2026-12-08T06:48:02.007613+08:00",
+   "fetched_at": "2026-12-08T18:52:56.968836+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -68505,11 +68505,11 @@
     "TEC-BCI",
     "TEC-QUANT"
    ],
-   "track_id": "TEC-CE",
+   "track_id": "OTHER-1",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.7,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 34,
