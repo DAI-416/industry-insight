@@ -1,22 +1,38 @@
 [
  {
   "name": "OpenAI",
-  "count": 14
+  "count": 20
  },
  {
   "name": "Nvidia",
-  "count": 14
+  "count": 19
  },
  {
   "name": "Bloomberg",
-  "count": 11
- },
- {
-  "name": "美联储",
-  "count": 9
+  "count": 16
  },
  {
   "name": "Anthropic",
+  "count": 14
+ },
+ {
+  "name": "York",
+  "count": 12
+ },
+ {
+  "name": "美联储",
+  "count": 11
+ },
+ {
+  "name": "Microsoft",
+  "count": 9
+ },
+ {
+  "name": "加息",
+  "count": 8
+ },
+ {
+  "name": "Series",
   "count": 8
  },
  {
@@ -24,15 +40,35 @@
   "count": 8
  },
  {
+  "name": "Zhuhai",
+  "count": 8
+ },
+ {
+  "name": "SpaceX",
+  "count": 7
+ },
+ {
+  "name": "Google",
+  "count": 7
+ },
+ {
+  "name": "Trump",
+  "count": 7
+ },
+ {
   "name": "Huang",
   "count": 7
  },
  {
-  "name": "York",
+  "name": "GPU",
   "count": 6
  },
  {
-  "name": "Series",
+  "name": "黄金",
+  "count": 6
+ },
+ {
+  "name": "TechCrunch",
   "count": 6
  },
  {
@@ -40,31 +76,63 @@
   "count": 6
  },
  {
-  "name": "SpaceX",
-  "count": 5
+  "name": "Megaspeed",
+  "count": 6
  },
  {
-  "name": "加息",
-  "count": 5
+  "name": "Sources",
+  "count": 6
  },
  {
-  "name": "黄金",
+  "name": "融资",
   "count": 5
- },
- {
-  "name": "Trump",
-  "count": 5
- },
- {
-  "name": "Zhuhai",
-  "count": 5
- },
- {
-  "name": "GPU",
-  "count": 4
  },
  {
   "name": "Dario",
+  "count": 5
+ },
+ {
+  "name": "算力",
+  "count": 5
+ },
+ {
+  "name": "Prime",
+  "count": 5
+ },
+ {
+  "name": "IPO",
+  "count": 5
+ },
+ {
+  "name": "Financial",
+  "count": 5
+ },
+ {
+  "name": "Department",
+  "count": 5
+ },
+ {
+  "name": "Liang",
+  "count": 5
+ },
+ {
+  "name": "Nano",
+  "count": 5
+ },
+ {
+  "name": "Transcript",
+  "count": 5
+ },
+ {
+  "name": "GPT",
+  "count": 5
+ },
+ {
+  "name": "Claude",
+  "count": 5
+ },
+ {
+  "name": "Tesla",
   "count": 4
  },
  {
@@ -76,7 +144,7 @@
   "count": 4
  },
  {
-  "name": "IPO",
+  "name": "Amodei",
   "count": 4
  },
  {
@@ -84,79 +152,11 @@
   "count": 4
  },
  {
-  "name": "Financial",
+  "name": "White",
   "count": 4
  },
  {
-  "name": "TechCrunch",
+  "name": "Jacky",
   "count": 4
- },
- {
-  "name": "估值",
-  "count": 4
- },
- {
-  "name": "DoorDash",
-  "count": 4
- },
- {
-  "name": "Transcript",
-  "count": 4
- },
- {
-  "name": "芯片",
-  "count": 4
- },
- {
-  "name": "Microsoft",
-  "count": 4
- },
- {
-  "name": "Amazon",
-  "count": 4
- },
- {
-  "name": "Tesla",
-  "count": 3
- },
- {
-  "name": "MiniMax",
-  "count": 3
- },
- {
-  "name": "融资",
-  "count": 3
- },
- {
-  "name": "算力",
-  "count": 3
- },
- {
-  "name": "Energy",
-  "count": 3
- },
- {
-  "name": "Solution",
-  "count": 3
- },
- {
-  "name": "Central",
-  "count": 3
- },
- {
-  "name": "Prime",
-  "count": 3
- },
- {
-  "name": "Tokyo",
-  "count": 3
- },
- {
-  "name": "German",
-  "count": 3
- },
- {
-  "name": "Amodei",
-  "count": 3
  }
 ]
