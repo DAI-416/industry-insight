@@ -1,18 +1,26 @@
 [
  {
   "name": "Nvidia",
-  "count": 21
+  "count": 30
  },
  {
   "name": "OpenAI",
-  "count": 20
+  "count": 29
  },
  {
   "name": "Bloomberg",
-  "count": 20
+  "count": 26
  },
  {
   "name": "Anthropic",
+  "count": 21
+ },
+ {
+  "name": "Google",
+  "count": 17
+ },
+ {
+  "name": "York",
   "count": 16
  },
  {
@@ -20,19 +28,55 @@
   "count": 14
  },
  {
-  "name": "York",
-  "count": 14
- },
- {
   "name": "芯片",
   "count": 12
+ },
+ {
+  "name": "GPT",
+  "count": 12
+ },
+ {
+  "name": "Jensen",
+  "count": 11
+ },
+ {
+  "name": "Huang",
+  "count": 11
+ },
+ {
+  "name": "ChatGPT",
+  "count": 11
+ },
+ {
+  "name": "Series",
+  "count": 10
+ },
+ {
+  "name": "Trump",
+  "count": 10
+ },
+ {
+  "name": "Liang",
+  "count": 10
+ },
+ {
+  "name": "Zhuhai",
+  "count": 10
+ },
+ {
+  "name": "Jacky",
+  "count": 9
+ },
+ {
+  "name": "TechCrunch",
+  "count": 9
  },
  {
   "name": "Microsoft",
   "count": 9
  },
  {
-  "name": "Zhuhai",
+  "name": "Sources",
   "count": 9
  },
  {
@@ -40,23 +84,11 @@
   "count": 8
  },
  {
-  "name": "Series",
+  "name": "Megaspeed",
   "count": 8
  },
  {
-  "name": "Trump",
-  "count": 8
- },
- {
-  "name": "Liang",
-  "count": 8
- },
- {
-  "name": "Jensen",
-  "count": 8
- },
- {
-  "name": "Sources",
+  "name": "Claude",
   "count": 8
  },
  {
@@ -72,15 +104,19 @@
   "count": 7
  },
  {
-  "name": "Google",
+  "name": "House",
   "count": 7
  },
  {
-  "name": "Jacky",
+  "name": "CNBC",
   "count": 7
  },
  {
-  "name": "Huang",
+  "name": "Apple",
+  "count": 7
+ },
+ {
+  "name": "Gemini",
   "count": 7
  },
  {
@@ -88,19 +124,31 @@
   "count": 6
  },
  {
+  "name": "Prime",
+  "count": 6
+ },
+ {
   "name": "Financial",
   "count": 6
  },
  {
-  "name": "TechCrunch",
+  "name": "Department",
   "count": 6
  },
  {
-  "name": "Megaspeed",
+  "name": "Donald",
+  "count": 6
+ },
+ {
+  "name": "Nano",
   "count": 6
  },
  {
   "name": "Teter",
+  "count": 6
+ },
+ {
+  "name": "Amazon",
   "count": 6
  },
  {
@@ -110,53 +158,5 @@
  {
   "name": "网络安全",
   "count": 6
- },
- {
-  "name": "Claude",
-  "count": 6
- },
- {
-  "name": "Tesla",
-  "count": 5
- },
- {
-  "name": "融资",
-  "count": 5
- },
- {
-  "name": "Dario",
-  "count": 5
- },
- {
-  "name": "首席",
-  "count": 5
- },
- {
-  "name": "目标价",
-  "count": 5
- },
- {
-  "name": "Prime",
-  "count": 5
- },
- {
-  "name": "IPO",
-  "count": 5
- },
- {
-  "name": "Wall",
-  "count": 5
- },
- {
-  "name": "CPI",
-  "count": 5
- },
- {
-  "name": "Department",
-  "count": 5
- },
- {
-  "name": "White",
-  "count": 5
  }
 ]

@@ -1,36 +1,36 @@
 {
  "week_key": "2026-W49",
- "generated_at": "2026-12-09T19:16:03+08:00",
+ "generated_at": "2026-12-10T10:57:27+08:00",
  "total": 1202,
- "fact_count": 1035,
- "opinion_count": 167,
+ "fact_count": 1040,
+ "opinion_count": 162,
  "track_activity": [
   {
    "track_id": "TEC-AI",
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 87,
+   "count": 88,
    "opinion_count": 14,
-   "score": 2675.4
+   "score": 2719.0
   },
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 80,
-   "opinion_count": 9,
-   "score": 2637.2
+   "count": 82,
+   "opinion_count": 6,
+   "score": 2689.6
   },
   {
    "track_id": "TEC-SEC",
    "name": "网络安全",
    "domain": "tech",
    "is_focus": false,
-   "count": 73,
-   "opinion_count": 10,
-   "score": 2118.4
+   "count": 74,
+   "opinion_count": 9,
+   "score": 2137.4
   },
   {
    "track_id": "MAC-TRADE",
@@ -46,9 +46,9 @@
    "name": "云计算与软件",
    "domain": "tech",
    "is_focus": false,
-   "count": 61,
+   "count": 59,
    "opinion_count": 2,
-   "score": 1574.2
+   "score": 1515.8
   },
   {
    "track_id": "TEC-COMPUTE",
@@ -173,7 +173,7 @@
    "domain": "tech",
    "is_focus": true,
    "count": 9,
-   "opinion_count": 1,
+   "opinion_count": 0,
    "score": 349.2
   },
   {
@@ -214,16 +214,16 @@
   }
  ],
  "market_dist": {
-  "M-A": 78,
-  "M-GL": 956,
-  "M-CN": 63,
+  "M-A": 77,
+  "M-GL": 955,
+  "M-CN": 65,
   "M-HK": 105
  },
  "importance_dist": {
   "important": 115,
   "critical": 63,
-  "normal": 212,
-  "low": 645
+  "normal": 215,
+  "low": 647
  },
  "source_dist": {
   "华尔街见闻": 324,
@@ -388,11 +388,11 @@
    "count": 10
   },
   {
-   "name": "智能体",
+   "name": "Agent",
    "count": 9
   },
   {
-   "name": "Agent",
+   "name": "智能体",
    "count": 9
   },
   {
@@ -404,7 +404,7 @@
    "count": 9
   }
  ],
- "total_score": 24327.8,
- "other_count": 262,
+ "total_score": 24384.4,
+ "other_count": 265,
  "other_opinion_count": 11
 }
