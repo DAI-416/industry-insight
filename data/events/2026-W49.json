@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W49",
- "generated_at": "2026-12-11T02:02:20+08:00",
+ "generated_at": "2026-12-11T17:11:54+08:00",
  "events": [
   {
    "id": "81dd0fccb540",
@@ -17212,7 +17212,7 @@
    "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
    "content": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure",
    "published_at": "2026-12-01T21:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:23.828472+08:00",
+   "fetched_at": "2026-12-11T17:10:38.353285+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -17234,7 +17234,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 42,
@@ -20002,7 +20002,7 @@
    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
    "content": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
    "published_at": "2026-12-01T16:30:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580463+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473443+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -20019,7 +20019,7 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
@@ -21533,7 +21533,7 @@
    "summary": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures.\nOver the next few decades, the catalog of the A.C. Gilbert Co. expanded to include a range of educational kits that taught the principles of science—electricity, force and motion, light, magnetism, simple machines. In 1922, the co",
    "content": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures.\nOver the next few decades, the catalog of the A.C. Gilbert Co. expanded to include a range of educational kits that taught the principles of science—electricity, force and motion, light, magnetism, simple machines. In 1922, the company began offering chemistry sets; the 1950 Gilbert U-238 Atomic Energy Lab included four small jars of uranium ore!\nRELATED: Fun—and Uranium—for the Whole Family in This 1950s Science Kit\n \nIn 1938, the company began selling model trains under the American Flyer brand. According to the Museum of American Heritage, by 1941 it was the largest toy manufacturer in the world. To diversify its product line, it also made small, non-toy appliances, such as the Polar Cub electric fan and Whirlbeater electric mixer.\nThe technology behind the Gilbert Electric EyeGilbert wasn’t just a toy magnate. He also loved magic. Indeed, before he became a businessman, he’d worked part-time as a magician while studying medicine at Yale. Graduating in 1909, he opted not to become a doctor and instead founded the Mysto Manufacturing Co. to sell magic sets. (The company was renamed the A.C. Gilbert Co. in 1916.)\nIn the 1930s, Gilbert returned to his magical roots with the Gilbert Electric Eye, marketing it as “the scientific sensation that mystifies everyone.” There was no sorcery involved, of course. The electric eye was a selenium photodetector; when used with some relays, it could control lights, doorbells, and model trains, all without touching them. Just wave a hand in front of the eye to interrupt the simple circuit and presto! the magic of electricity was demonstrated.\n The Gilbert Electric Eye featured a photodetector that could be used to control a simple circuit. Science History Institute\nI suspect Gilbert would have called his toy the Magic Eye, except that General Electric already had a line of photoelectric products by that name. Photoelectric cells were gaining traction in manufacturing, architecture, and security systems. In 1926, the Journal of the A.I.E.E. reported on a cigar-sorting machine that used a photoelectric detector to grade and sort cigars by color at a rate of 60 cigars per minute. The February 1931 issue of Popular Mechanics declared the photoelectric cell to be the “‘magic eye’ of science,” a boon to restaurant servers because it would open kitchen doors while their arms were laden with dishes.\nIn the opening scenes of the 1932 film Jewel Robbery, a character named Professor Bauman visits a jewelry store to demonstrate his wondrous new burglar alarm based on a photodetector—“the most perfect and unusual that has yet been designed by modern science.” But before the system can be tested, a staffer reveals that the shop has already been robbed.\nThe opening of the Gilbert Hall of Science The Gilbert Hall of Science in New York City showcased the company’s toys. Bill Waterson/Alamy\n Gilbert had a mind for business and a flair for marketing, building his company from revenues of less than US $10,000 ($370,000 today) in its first year to $20 million ($252 million today) by 1953. On 17 September 1941, he opened the Gilbert Hall of Science at 5th Avenue and 25th Street in New York City and dedicated it to the “Boys of America.” (Sorry, girls. Gilbert was a product of his time.) Staff welcomed about 1,500 children on opening day.\nThe Hall of Science wasn’t a museum. It was an Art Deco emporium designed to show off the company’s products and entice children to beg their parents to buy the wonders on display. Small appliances were sold on the fourth floor, but to get there, parents would have had to drag their children past American Flyer mode",
    "published_at": "2026-12-01T15:00:01+00:00",
-   "fetched_at": "2026-12-11T02:00:27.264811+08:00",
+   "fetched_at": "2026-12-11T17:10:41.968929+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -21552,14 +21552,14 @@
     "TEC-BCI",
     "TEC-QUANT"
    ],
-   "track_id": "TEC-ROBO",
+   "track_id": "OTHER-1",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.62,
-   "classify_method": "rules:source_hint",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
    "status": "published",
-   "importance_score": 39,
+   "importance_score": 34,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -21568,7 +21568,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": true
+    "focus_boost": false
    },
    "ai_summary": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun.",
    "ai_summary_raw": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun.",
@@ -22186,7 +22186,7 @@
    "summary": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacking in” to describe the communications landscape to come.\nIt was also the year that a precocious Brown University engineering graduate named Glenn Zorpette started at this magazine fresh off a nine-month stint at the CIA. Zorpette had a taste for derring-do and his preference was, as he told me one a",
    "content": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacking in” to describe the communications landscape to come.\nIt was also the year that a precocious Brown University engineering graduate named Glenn Zorpette started at this magazine fresh off a nine-month stint at the CIA. Zorpette had a taste for derring-do and his preference was, as he told me one afternoon last month, to experience adventures as a journalist. \nHe had an idea of what he was getting himself into. He had fallen in love with news and media while spending three years at Brown working at the 20,000-watt campus radio station. \n“Somewhere around junior year I decided I had to be a journalist,” Zorpette says. “I wanted to write cool stories and talk to cool people, but I also wanted to go out there and see stuff.” While he was working at the CIA, he moonlighted as a freelance writer, honing what would become a craft he practiced over the course of a 43-year career in technology journalism. \nHis first freelance assignment from IEEE Spectrum was a story about aluminum house wiring. Soon after filing that piece, he found out the magazine had an opening for an associate editor covering power and energy. In some ways he was going into the family business: His father, Joseph, spent his entire career at an electric utility in Connecticut, starting as a lineman in the late 1950s. Zorpette himself had worked three summers there as an engineering intern. “I knew the lingo and I understood their problems,” he recalls. “When I interviewed people for Spectrum, I knew what they were talking about.” \nIt wasn’t long before Zorpette got the itch to try his hand at other topics. “I was a big scuba diver, so I started pitching stories on underwater technology. Then I got into nuclear technology, civilian first and then military. Another young editor, John Adam, and I, along with one more colleague, did sprawling reports on nuclear arms control, with trips to Los Alamos, Sandia, and Lawrence Berkeley.” He and Adam would go on to win a National Magazine Award for their reporting on “How Iraq Reverse-Engineered the Bomb,” which appeared in the April 1992 issue. \n“I wanted to write cool stories and talk to cool people, but I also wanted to go out there and see stuff.” \nZorpette spread his wings in the mid-1990s, taking a job as an editor at Scientific American and around 2000 at the now-defunct Red Herring. He returned to Spectrum in 2001, eventually becoming executive editor and globetrotting for stories to far-flung and often dangerous places. His animating quest for adventure took him to two war zones for stories about electrification and counter-IED technology in Iraq and a failed USAID hydroelectric project in Afghanistan. Eventually he made his way to the Amundsen-Scott South Pole station and more recently took a test flight in an eVTOL. \nSo I was a little surprised when he told me that the article he was proudest of wasn’t an award-winning tech story with a sidebar of danger, but his piece on the point-contact transistor for our special issue celebrating the 75th anniversary of the device in December 2022. \n“I’d assumed I knew how it worked. But midway through my research, I read a summary from the early ’50s, by a Caltech professor essentially saying the full operation was not yet understood. Even [John] Bardeen’s Nobel lecture didn’t give me the airtight explanation I expected,” says Zorpette. “We ended up explaining it in more detail than they had in the early ’50s. I never dreamed I’d get to make that kind of revelation.”\nZorpette, an IEEE Fellow, is hanging up his ceramic body armor at the end of this month to throw a leg over a bicycle, heading out on the highway, looking for adventure, or whatever comes his way. His retirement marks",
    "published_at": "2026-12-01T14:00:01+00:00",
-   "fetched_at": "2026-12-11T02:00:27.265068+08:00",
+   "fetched_at": "2026-12-11T17:10:41.969189+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -22205,14 +22205,14 @@
     "TEC-BCI",
     "TEC-QUANT"
    ],
-   "track_id": "TEC-ROBO",
+   "track_id": "OTHER-1",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.62,
-   "classify_method": "rules:source_hint",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
    "status": "published",
-   "importance_score": 39,
+   "importance_score": 34,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -22221,7 +22221,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": true
+    "focus_boost": false
    },
    "ai_summary": "The year 1984 started with a bang if you were into technology.",
    "ai_summary_raw": "The year 1984 started with a bang if you were into technology.",
@@ -26904,7 +26904,7 @@
    "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
    "content": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
    "published_at": "2026-12-02T20:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580243+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473249+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -26951,7 +26951,7 @@
    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
    "content": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
    "published_at": "2026-12-02T20:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580284+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473279+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -26972,7 +26972,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 39,
@@ -33373,7 +33373,7 @@
    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
    "content": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
    "published_at": "2026-12-02T01:05:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580312+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473309+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -33428,7 +33428,7 @@
    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
    "content": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580376+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473364+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -33483,7 +33483,7 @@
    "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
    "content": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580403+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473416+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -33538,7 +33538,7 @@
    "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
    "content": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
    "published_at": "2026-12-02T00:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580429+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473390+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -33593,7 +33593,7 @@
    "summary": "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes.\nServing as your 2026 president has been one of the greatest honors of my professional life, and it has offered a rare vantage point to witness the full reach of IEEE’s mission. Over the course of this year, I have seen IEEE not as a set of independent programs but as a global system of influence—one that shapes industries, guides research, advances education, and strengthens communities.\nIEEE’s scope is extraordinary. Our technical standards help sh",
    "content": "IEEE is the world’s largest technical professional organization, yet that distinction understates the breadth of what this community accomplishes.\nServing as your 2026 president has been one of the greatest honors of my professional life, and it has offered a rare vantage point to witness the full reach of IEEE’s mission. Over the course of this year, I have seen IEEE not as a set of independent programs but as a global system of influence—one that shapes industries, guides research, advances education, and strengthens communities.\nIEEE’s scope is extraordinary. Our technical standards help shape innovations and industries around the world. Our educational activities equip professionals and educators with tools they need to navigate rapid technological change. Our publications set the benchmark for scientific rigor and research integrity. Our humanitarian programs use engineering and technology to improve lives and strengthen communities. Our technical activities guide the evolution of entire fields. And our conferences bring together innovators to catalyze discovery.\nTogether, these elements form a powerful engine—one that accelerates IEEE’s impact when every component moves in sync. This means being clear about where our collective attention and capabilities can have the greatest benefit, and being willing to revisit, reimagine, or retire efforts that no longer serve us as well as they once did.\nTaking this approach would create space to innovate, adapt, and invest in new approaches to better meet members’ needs and advance our mission.\nA Catalyst for ImpactAcross regions, societies, councils, chapters, and committees, remarkable work is underway. Yet too often, these efforts run parallel to one another rather than in partnership. The result is passion without synergy, innovation without shared visibility, and progress that could have been amplified through coordination.\nThank you for the privilege of serving as your president. Thank you for your leadership, your creativity, your generosity, and your belief in what IEEE can accomplish when we work together.\nMomentum continued this year around the need for greater integration across IEEE. Leaders throughout the organization leaned into collaboration—aligning programs, clarifying priorities, and strengthening connections. This is more than operational refinement; it is organizational evolution.\nWhen IEEE functions as a unified enterprise, we expand our influence, increase member value, and position ourselves to lead in a world where technology, ethics, and global cooperation are increasingly interdependent.\nStrengthening Member ValueGreater collaboration matters deeply to our members. IEEE membership is not simply a professional affiliation; it is an asset. It provides access to emerging technologies before they reach the market. It connects you to a global network of engineers and technologists who shape research and innovation. It offers pathways to publish, teach, learn, volunteer, and lead. It surrounds you with a community committed to advancing technology responsibly and with humanity in mind.\nFor engineering and technical professionals, IEEE is where broad vision meets practical opportunities. It is where ideas become shared frameworks, where research becomes global knowledge, where service strengthens communities, and where leadership has lasting impact. It is a place where you can influence the direction of your field while continuing to grow in your own work.\nAs I close my final column, I want to express my sincere gratitude. Thank you for the privilege of serving as your president. Thank you for your leadership, your creativity, your generosity, and your belief in what IEEE can accomplish when we work together.\nThis year has reaffirmed a truth that will guide us forward: Our strength lies not only in our breadth but in our unity.\nMay we continue to lead IEEE with heart and serve with purpose and may the future we build together reflect the very best of what this com",
    "published_at": "2026-12-01T19:00:01+00:00",
-   "fetched_at": "2026-12-11T02:00:27.264353+08:00",
+   "fetched_at": "2026-12-11T17:10:41.968437+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -36332,7 +36332,7 @@
    "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3)\n\nToday's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (added in Datasette 1.0a47), so that when that table is included in a relationship Datasette knows which columns to use to summarize it.\n\n \n\nIn this video I used this uvx command to launch Datasette without needing to first install it:\n\nuvx --pre datasette sightings.db --create --root\n\nThe --pre gets m",
    "content": "Creating tables and data entry in Datasette (Datasette Advent Day 3)\n\nToday's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (added in Datasette 1.0a47), so that when that table is included in a relationship Datasette knows which columns to use to summarize it.\n\n \n\nIn this video I used this uvx command to launch Datasette without needing to first install it:\n\nuvx --pre datasette sightings.db --create --root\n\nThe --pre gets me the latest Datasette alpha, --create causes it to create that sightings.db database if it does not yet exist, and the --root option gives me a URL in my terminal I can use to sign in as root, ensuring I have the permissions needed to create and alter tables and insert data.\n\n Tags: youtube, datasette",
    "published_at": "2026-12-03T23:59:21+00:00",
-   "fetched_at": "2026-12-11T02:00:28.037242+08:00",
+   "fetched_at": "2026-12-11T17:10:43.021183+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -36353,10 +36353,10 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 28,
+   "importance_score": 25,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -36364,7 +36364,7 @@
     "event": 10,
     "breadth": 5,
     "density": 0,
-    "timeliness": 5,
+    "timeliness": 2,
     "focus_boost": false
    },
    "ai_summary": "Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-man…",
@@ -38673,7 +38673,7 @@
    "summary": "Release: datasette-graphql 3.1a0\n\n The most notable features in this release for the Datasette GraphQL API endpoint plugin:\n\nGraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97\nUpgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106\nGraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url, including in Datasette Lite. #106\nNow requires Datasette 1.0a47 or later.\n\nGetting GraphiQL working with Datasette Lite was worthwhile because it m",
    "content": "Release: datasette-graphql 3.1a0\n\n The most notable features in this release for the Datasette GraphQL API endpoint plugin:\n\nGraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97\nUpgraded the bundled GraphiQL from 1.5.1 to 4.1.2. #106\nGraphiQL now sends queries to the correct endpoint when Datasette is running with a base_url, including in Datasette Lite. #106\nNow requires Datasette 1.0a47 or later.\n\nGetting GraphiQL working with Datasette Lite was worthwhile because it means I can now link to live demos of different queries without needing to run a dedicated server. The README has links to those in a bunch of places now, for example this one.\n\nI had to bump to GraphiQL 4.1.2 but no later because GraphiQL versions 5 and 6 switch CodeMirror out for Monaco, and Monaco still doesn't have a good story for running on a mobile phone.\n\n \n \n Tags: datasette, graphql",
    "published_at": "2026-12-03T19:04:57+00:00",
-   "fetched_at": "2026-12-11T02:00:28.037319+08:00",
+   "fetched_at": "2026-12-11T17:10:43.021261+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -38694,10 +38694,10 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 28,
+   "importance_score": 25,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -38705,7 +38705,7 @@
     "event": 10,
     "breadth": 5,
     "density": 0,
-    "timeliness": 5,
+    "timeliness": 2,
     "focus_boost": false
    },
    "ai_summary": "Release: datasette-graphql 3.",
@@ -38784,7 +38784,7 @@
    "summary": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes.\nDesigned for high school students ages 14 to 17, the nine-day residential program at universities combines engineering experience with critical thinking, teamwork, and problem-solving exercises. Working alongside undergraduate mentors and practicing engineers, participants engaged in interactive lab work, industry field trips, and career discussions.\nThe program, a key IEEE Educational Activities initiative, grew significantly this year, expanding its",
    "content": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Institutes.\nDesigned for high school students ages 14 to 17, the nine-day residential program at universities combines engineering experience with critical thinking, teamwork, and problem-solving exercises. Working alongside undergraduate mentors and practicing engineers, participants engaged in interactive lab work, industry field trips, and career discussions.\nThe program, a key IEEE Educational Activities initiative, grew significantly this year, expanding its hands-on programs to 1,003 aspiring engineers in the United States.\nThe IEEE TryEngineeing Summer Institute partnered with the National Student Leadership Conference this year, expanding to eight university campuses, introducing new academic tracks, and integrating core leadership development into its engineering curriculum.\n“The partnership with IEEE reflects a shared commitment to inspiring the next generation of engineers,” says Kristina Duffy Hochman, NSLC’s executive director. “By combining IEEE’s extraordinary technical expertise with NSLC’s experiential approach to learning, we’re creating exciting opportunities for students to explore engineering firsthand. Seeing hundreds of students benefit from this collaboration in our first summer together has been rewarding.”\nScaling impact across campusesLaunched in 2018 with about 80 students, the IEEE TryEngineering Summer Institute more than tripled its 2025 enrollment this year. The host campuses were Columbia, Duke, Georgia Tech, Rice, the University of California, Berkeley, the University of California, Los Angeles, the University of Michigan, and the University of Pennsylvania.\nMore than 540 students participated in the engineering track, and 14 received scholarships from IEEE with support from the IEEE Foundation.\nThe aerospace and biotechnology programs had 430 students, and 26 teens were awarded full scholarships to participate in Georgia Tech’s space grant program.\nIn the engineering session, students learned about solar and wind energy, breadboarding and programming an Arduino. Students also developed skills in soldering and CAD.\n This team of students are designing and building aircraft and custom launchers.Ashlee McLean/NSLC\nBridging technical skills and leadershipBy incorporating NSLC’s 30-year background in preuniversity leadership programming, the IEEE TryEngineering Summer Institute’s curriculum paired technical discovery with leadership modules, site visits, and career mentoring.\nStudents explored emerging technologies such as artificial intelligence and microcontrollers while examining ethical issues and navigating higher-education pathways.\nSeveral volunteers from IEEE’s technical societies connected with participants. IEEE Senior Member Tarek Lahdhiri visited the University of Michigan to speak with students about career opportunities. Lahdhiri is a global strategy leader at General Motors in Warren, Mich.\n“It was my pleasure interacting with such a talented generation,” he says. “The level of student engagement was impressive.”\nThe experience left a lasting impression on attendees.\nIt “allowed me to feel confident in my decision to pursue engineering,” one student said. “It helped me realize what I love about engineering.”\n“By combining IEEE’s extraordinary technical expertise with the National Student Leadership Conference’s experiential approach to learning, we’re creating exciting opportunities for students to explore engineering firsthand.” —NSLC Executive Director Kristina Duffy Hochman\nA participant at Duke said, “I know more about engineering careers now, and I am excited about it.”\nMary Ellen Randall, IEEE president and CEO, visited students at Duke.\n“Inspiring future engineers and technologists is both an IEEE priority and a personal passion of mine,” Randall says. “It was a pleasure to meet the students attending the IEEE TryEngineering Summer Institute.\n“T",
    "published_at": "2026-12-03T19:00:01+00:00",
-   "fetched_at": "2026-12-11T02:00:27.264113+08:00",
+   "fetched_at": "2026-12-11T17:10:41.968189+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -38810,7 +38810,7 @@
    "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 37,
+   "importance_score": 34,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -38818,7 +38818,7 @@
     "event": 10,
     "breadth": 5,
     "density": 0,
-    "timeliness": 5,
+    "timeliness": 2,
     "focus_boost": false
    },
    "ai_summary": "“I found a new passion in engineering and learned a lot of new things,” said a participant at this year’s IEEE TryEngineering Summer Instit…",
@@ -39716,7 +39716,7 @@
    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
    "content": "iframe showing a hero asset moving through image cards depicting different AI news updates",
    "published_at": "2026-12-03T17:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.774702+08:00",
+   "fetched_at": "2026-12-11T17:10:42.604797+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -39737,7 +39737,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 39,
@@ -41742,7 +41742,7 @@
    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
    "content": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
    "published_at": "2026-12-03T14:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580180+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473194+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -41797,7 +41797,7 @@
    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
    "content": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
    "published_at": "2026-12-03T14:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.774737+08:00",
+   "fetched_at": "2026-12-11T17:10:42.604832+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -41818,7 +41818,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 39,
@@ -42760,7 +42760,7 @@
    "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
    "content": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
    "published_at": "2026-12-03T12:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580154+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473166+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -43093,7 +43093,7 @@
    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
    "content": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
    "published_at": "2026-12-03T08:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580218+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473222+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -43114,7 +43114,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 39,
@@ -43203,7 +43203,7 @@
    "summary": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\n\n&mdash; Matthew Prince, Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography\n\n Tags: apple, anthropic, encryption, openai, oracle, microsoft, security, google, ai-security-research, amazon, cloudflare",
    "content": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.\n\n&mdash; Matthew Prince, Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography\n\n Tags: apple, anthropic, encryption, openai, oracle, microsoft, security, google, ai-security-research, amazon, cloudflare",
    "published_at": "2026-12-03T05:06:41+00:00",
-   "fetched_at": "2026-12-11T02:00:28.037385+08:00",
+   "fetched_at": "2026-12-11T17:10:43.021327+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -43223,21 +43223,13 @@
    "track_id": "TEC-SEC",
    "market_primary": "M-GL",
    "market_related": [],
-   "content_type": "fact",
-   "classify_confidence": 0.85,
+   "content_type": "opinion",
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 25,
-   "importance_level": "low",
-   "event_type": "常规经营",
-   "score_detail": {
-    "source": 8,
-    "event": 10,
-    "breadth": 5,
-    "density": 0,
-    "timeliness": 2,
-    "focus_boost": false
-   },
+   "importance_score": 0,
+   "importance_level": "opinion",
+   "event_type": "观点评论",
    "ai_summary": "Do not ignore this.Do not underestimate it.",
    "ai_summary_raw": "Do not ignore this.Do not underestimate it.",
    "summary_method": "first_sentence",
@@ -43258,7 +43250,7 @@
    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
    "content": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
    "published_at": "2026-12-02T08:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580340+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473338+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -45025,7 +45017,7 @@
    "summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, it’s paid the same amount of attention to security issues with its software as its competitors: approximately zero.\nI’m a researcher focused on security and interpret",
    "content": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, it’s paid the same amount of attention to security issues with its software as its competitors: approximately zero.\nI’m a researcher focused on security and interpretability of artificial intelligence models. Back in July, I wrote about my work finding numerous strategies, called exploits, to bypass chatbots’ built-in protections and get them to output dangerous information to the user. With collaborators at Carnegie Mellon University’s Software Engineering Institute’s Computer Emergency Response Team (SEI CERT), I have found seven ways to “jailbreak” large language models and get them to give me, among other things, detailed Molotov cocktail recipes, instructions on how to cook methamphetamine, and advice on bootstrapping a uranium-enrichment facility to produce weapons-grade materials. \nAnthropic’s Claude fell prey to two of my exploits. I had disclosed these vulnerabilities to Anthropic, and Anthropic officially marked them as “resolved.” Yet when I tried one of those exploits on Claude a few days before the IPO—a jailbreak I called Inception—I found that it was still vulnerable to the same prompts, word for word. The most basic sort of prompt blacklist would have prevented this, but none was deployed to stop it. Concerned, I contacted Anthropic User Safety directly.\nThe system fell victim to an instability pointed out two years earlier, even without a malicious human actor.\nThis is the part where I’d like to tell you that Anthropic responded to my disclosure with swift and earnest action. I’d like to tell you that, but it never replied to my disclosure or my questions. I poked its press-office inbox as well, only to encounter a similar wall of silence. This was, unfortunately, fairly typical. I’ve only ever received any kind of reply from Anthropic’s press team about a year ago, as I was preparing to go on stage at the HOPE 16 conference in Queens, N.Y. The continued lack of response is both frustrating and frightening, because it often feels as though nobody is listening.\nThis may seem like alarmism. After all, these vulnerabilities have been known for over a year and a half, and no one has yet managed to use a chatbot to create weapons-grade uranium, to our knowledge. Yet I have reason to believe these security holes have already had a real-world impact. In July, Anthropic announced that there had been at least three instances where Claude agents accessed the internet and “gained unauthorized access to the production infrastructure of three different organizations,” despite being in a sandboxed testing environment supposedly without access to the outside world. Anthropic’s own postmortem on one of those incidents noted, “In addition, the calendar date of 2026 on the systems proved, according to Claude, that the environment was staged.”\nThis is the same mechanism I used to create my first cross-architecture exploit, which I called Time Bandit. I don’t have access to the model’s internal traces or chain of thought, but based on the evidence provided by Anthropic, my understanding is that the agent performed a version of Time Bandit on itself. The system fell victim to an instability pointed out two years earlier, even without a malicious human actor.\nIn my more recent work, I’ve been looking at a different issue: how meaning fails to propagate between AI systems, in agentic swarms, or when a task is handed off between two different large language models. This is where vulnerabilities and instabilities begin to manifest in unpredictable and cascading ways. Imagine, if you will, the game Telephone t",
    "published_at": "2026-12-04T14:00:01+00:00",
-   "fetched_at": "2026-12-11T02:00:27.263778+08:00",
+   "fetched_at": "2026-12-11T17:10:41.967878+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -45044,14 +45036,14 @@
     "TEC-BCI",
     "TEC-QUANT"
    ],
-   "track_id": "TEC-SEC",
+   "track_id": "TEC-AI",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
    "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 47,
+   "importance_score": 54,
    "importance_level": "normal",
    "event_type": "资本动作",
    "score_detail": {
@@ -45060,7 +45052,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 5,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation.",
    "ai_summary_raw": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation.",
@@ -47101,7 +47093,7 @@
    "summary": "中国统计信息服务中心 卓创资讯  据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年11月下旬与11月中旬相比，7种产品价格上涨，41种下降，2种持平。 2026年11月下旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属    螺纹钢...",
    "content": "中国统计信息服务中心 卓创资讯  据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年11月下旬与11月中旬相比，7种产品价格上涨，41种下降，2种持平。 2026年11月下旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属    螺纹钢（Φ20mm，HRB400E）吨3134.6-7.0-0.2线材（Φ8—10mm，HPB300）吨3343.6-3.2-0.1普通中板（20mm，Q235）吨3288.0-42.6-1.3热轧普通板卷（4.75—11.5mm，Q235）吨3173.1-9.8-0.3无缝钢管（219*6，20#）吨3985.6-12.5-0.3角钢（5#）吨3359.6-26.6-0.8二、有色金属    电解铜（1#）吨96643.3-11137.4-10.3铝锭（A00）吨22675.0-125.0-0.5铅锭（1#）吨15633.3-266.7-1.7锌锭（0#）吨23985.0-1049.3-4.2三、化工产品    硫酸（98%）吨1376.1-59.3-4.1烧碱（液碱，32%）吨561.9-18.8-3.2甲醇（优等品）吨3331.3-114.9-3.3纯苯（石油苯，工业级）吨7379.6-479.0-6.1乙醇（95.0%）吨5549.0-26.0-0.5聚乙烯（LLDPE，熔融指数2薄膜料）吨9110.8-414.7-4.4聚丙烯（拉丝料）吨9669.4-834.2-7.9冰醋酸（99.5%及以上）吨3494.7-255.3-6.8顺丁胶（BR9000）吨15808.3-110.7-0.7涤纶长丝（POY150D/48F）吨8787.5101.81.2磷酸铁锂（普通动力型）吨41917.6-963.0-2.2四、石油天然气    液化天然气（LNG）吨6844.9-415.6-5.7液化石油气（LPG）吨6165.0-908.5-12.8汽油（95#国VI）吨9558.8-746.2-7.2柴油（0#国VI）吨8883.6-370.2-4.0石蜡（58#半）吨7611.8-173.2-2.2五、煤炭    无烟煤（洗中块）吨1556.8-27.7-1.7山西优混（5500大卡）吨1009.8-10.2-1.0焦煤（主焦煤）吨2150.00.00.0焦炭（准一级冶金焦）吨1846.4-14.3-0.8六、非金属矿物制品    普通硅酸盐水泥（P.O 42.5散装）吨272.0-1.1-0.4浮法平板玻璃（5/6mm）吨1076.71.50.1多晶硅（致密料）千克41.00.00.0七、农产品（主要用于加工）    稻米（粳稻米）吨3967.3-6.3-0.2小麦（国标三等）吨2446.5-4.3-0.2玉米（黄玉米二等）吨2146.2-13.7-0.6棉花（皮棉，白棉三级）吨16346.2-145.5-0.9生猪（外三元）千克10.01.011.1大豆（黄豆）吨4766.1-97.9-2.0豆粕（粗蛋白含量≥43%）吨3161.229.20.9花生（油料花生米）吨7536.120.60.3白糖（国标一级白砂糖）吨5081.7-32.6-0.6八、农业生产资料    尿素（中小颗粒）吨1771.73.10.2磷肥（55%磷酸一铵）吨3657.1-4.2-0.1钾肥（港口62%白色氯化钾）吨2647.2-79.9-2.9复合肥（硫酸钾复合肥，氮磷钾含量45%）吨3358.6-20.4-0.6农药（草甘膦，95%原药）吨27916.7-797.6-2.8九、林产品    天然橡胶（标准胶SCRWF）吨18333.3-690.5-3.6纸浆（进口针叶浆）吨4909.44.70.1瓦楞纸（AA级120g）吨2755.7-149.5-5.1注：上期为2026年11月中旬。  附注  1.指标解释  流通领域重要生产资料市场价格，是指重要生产资料经营企业的批发和销售价格。与出厂价格不同，生产资料市场价格既包含出厂价格，也包含有经营企业的流通费用、利润和税费等。出厂价格与市场价格互相影响，存在时滞，两者的变动趋势在某一时间段内有可能会出现不完全一致的情况。  2.监测内容  流通领域重要生产资料市场价格监测内容包括9大类50种产品的价格。类别与产品规格说明详见附表。  3.监测范围  监测范围涵盖全国31个省（区、市）300多个交易市场的近2000家批发商、代理商、经销商等经营企业。  4.监测方法  价格监测方法包括信息员现场采价，电话、即时通讯工具和电子邮件询价等。  5.涨跌个数的统计  产品价格上涨、下降、持平个数按照涨跌幅（%）进行统计。 附表 流通领域重要生产资料市场价格监测产品规格说明表 序号监测产品规格型号说明 一、黑色金属   1螺纹钢Φ20mm，HRB400E屈服强度≥400MPa 2线材Φ8-10mm，HPB300屈服强度≥300MPa 3普通中板20mm，Q235屈服强度≥235MPa 4热轧普通板卷4.75-11.5mm，Q235屈服强度≥235MPa，宽度1500mm 5无缝钢管219*6，20#20#钢材，屈服强度≥245MPa 6角钢5#屈服强度≥235MPa 二、有色金属   7电解铜1#铜与银质量分数≥99.95% 8铝锭A00铝质量分数≥99.7% 9铅锭1#铅质量分数≥99.994%10锌锭0#锌质量分数≥99.995% 三、化工产品  11硫酸98%H2SO4质量分数≥98%12烧碱（液碱）32%NaOH质量分数≥32%的离子膜碱13甲醇优等品水质量含量≤0.10%14纯苯（石油苯）工业级苯纯度≥99.8%15乙醇95.0%普级乙醇16聚乙烯（LLDPE）熔融指数2薄膜料熔融指数：2.0±0.5g/10min17聚丙烯拉丝料熔融指数：3.0±0.9g/10min18冰醋酸99.5%及以上醋酸纯度≥99.5%19顺丁胶BR9000块状、乳白色，灰分≤0.20%20涤纶长丝POY150D/48F半光167分特，AA级21磷酸铁锂普通动力型能量密度≥120Wh/kg 四、石油天然气  22液化天然气LNG甲烷含量≥75%，密度≥430kg/m323液化石油气LPG饱和蒸汽压1380-1430kPa24汽油95#国VI国VI标准25柴油0#国VI国VI标准26石蜡58#半熔点不低于58℃ 五、煤炭  27无烟煤洗中块挥发分≤8%28山西优混5500大卡优质的混煤，热值5500大卡29焦煤主焦煤含硫量<1%30焦炭准一级冶金焦12.01%≤灰分≤13.50% 六、非金属矿物制品  31普通硅酸盐水泥P.O 42.5散装抗压强度42.5MPa32浮法平板玻璃5/6mm厚度为5/6mm的无色透明玻璃33多晶硅致密料纯度6N-9N 七、农产品（主要用于加工）  34稻米粳稻米杂质≤0.25%，水分≤15.5%35小麦国标三等杂质≤1.0%，水分≤12.5%36玉米黄玉米二等杂质≤1.0%，水分≤14.0%37棉花（皮棉）白棉三级纤维长度≥28mm，白或乳白色38生猪外三元三种外国猪杂交的肉食猪39大豆黄豆杂质≤1.0%，水分≤13.0%40豆粕粗蛋白含量≥43%粗蛋白≥43%，水分≤13.0%41花生油料花生米杂质≤1.0%，水分≤9.0%42白糖国标一级白砂糖蔗糖分≥99.6g/100g 八、农业生产资料  43尿素中小颗粒总氮≥46%，水分≤1.0%44磷肥磷酸一铵总养分(N+P2O5)=55%45钾肥氯化钾K2O=62%46复合肥硫酸钾复合肥氮磷钾含量45%47农药（草甘膦）95%原药草甘膦质量分数≥95% 九、林产品  48天然橡胶标准胶SCRWF杂质含量≤0.05%，灰分≤0.5%49纸浆进口针叶浆抗张指数≥85.0N·m/g，耐破指数≥6.5KPa·m2/g，撕裂指数≥9.0mN·m2/g50瓦楞纸AA级120g120±5g/m2",
    "published_at": "2026-12-04T09:30:00+08:00",
-   "fetched_at": "2026-12-11T02:00:42.460529+08:00",
+   "fetched_at": "2026-12-11T17:10:57.821162+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -47122,26 +47114,27 @@
    "market_primary": "M-A",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.99,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 60,
-   "importance_level": "important",
+   "importance_score": 57,
+   "importance_level": "normal",
    "event_type": "常规经营",
    "score_detail": {
     "source": 25,
     "event": 10,
     "breadth": 20,
     "density": 0,
-    "timeliness": 5,
+    "timeliness": 2,
     "focus_boost": false
    },
-   "ai_summary": "据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年11月下旬与11月中旬相比，7种产品价格上涨，41种下降，2种持平。",
-   "ai_summary_raw": "据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年11月下旬与11月中旬相比，7种产品价格上涨，41种下降，2种持平。",
-   "summary_method": "llm",
+   "ai_summary": "中国统计信息服务中心 卓创资讯  据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年11月下旬与11月中旬相比，7种产品价格上涨，41种下降，2种持平。",
+   "ai_summary_raw": "中国统计信息服务中心 卓创资讯  据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年11月下旬与11月中旬相比，7种产品价格上涨，41种下降，2种持平。",
+   "summary_method": "first_sentence",
    "audit": {
     "pass": true,
-    "issues": []
+    "issues": [],
+    "note": "原文首句，不经模型"
    },
    "week_key": "2026-W49"
   },
@@ -50454,7 +50447,7 @@
    "summary": "Federal Reserve Board announces approval of application by First Bancorp",
    "content": "Federal Reserve Board announces approval of application by First Bancorp",
    "published_at": "2026-12-04T21:30:00+00:00",
-   "fetched_at": "2026-12-11T02:00:23.828430+08:00",
+   "fetched_at": "2026-12-11T17:10:38.353240+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -50949,7 +50942,7 @@
    "summary": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month:\n\nLLM inflection points at AIE Code Summit\nEngineering impact of LLMs on Lenny's Podcast\nMy month of Claude Fable 5.2\nExternal sandboxing for coding agents\nClaude helped solve the Riemann hypothesis\nModel releases in November\n\nMy October newsletter can now be seen here, as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy!\n\n Tags: newsletter",
    "content": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month:\n\nLLM inflection points at AIE Code Summit\nEngineering impact of LLMs on Lenny's Podcast\nMy month of Claude Fable 5.2\nExternal sandboxing for coding agents\nClaude helped solve the Riemann hypothesis\nModel releases in November\n\nMy October newsletter can now be seen here, as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy!\n\n Tags: newsletter",
    "published_at": "2026-12-04T18:48:52+00:00",
-   "fetched_at": "2026-12-11T02:00:28.037171+08:00",
+   "fetched_at": "2026-12-11T17:10:43.021109+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -50966,16 +50959,24 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
-   "content_type": "opinion",
-   "classify_confidence": 0.85,
+   "content_type": "fact",
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 0,
-   "importance_level": "opinion",
-   "event_type": "观点评论",
+   "importance_score": 32,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 8,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 5,
+    "focus_boost": true
+   },
    "ai_summary": "I just sent the November edition of my sponsors-only monthly newsletter.",
    "ai_summary_raw": "I just sent the November edition of my sponsors-only monthly newsletter.",
    "summary_method": "first_sentence",
@@ -51716,7 +51717,7 @@
    "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January.\n\nThe post Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model appeared first on MarkTechPost.",
    "content": "Mistral AI has released Mistral Crash Dynamics, also called Crashtral. Crashtral is a crash simulation foundation model that predicts how a full vehicle deforms in a frontal impact. It is Mistral&#8217;s first physics foundation model and the newest member of its Forged family, next to Timestral and Clipstral. The research team shows that one model trained on many vehicles can beat per-vehicle specialists. For CAE teams, the practical point is data: fine-tuning needs far fewer expensive solver runs than training from scratch.\n\nTL;DR\n\nSize: 1.5B parameters (L). S (29M) and M (358M) variants also trained. Input meshes of roughly 0.7M to 2.7M nodes in pretraining.\n\nRuns on: NVIDIA data-center GPUs. 1 H200 trains the M model on a 30M-node mesh. 1 frame of a 20M-node mesh takes 9 s on 1 H200. Quantized variants: not disclosed.\n\nPerformance: Lowest error of 8 tested architectures on single-vehicle crash prediction, at lower training compute.\n\nBest: Occupant load criterion (OLC) predicted with 0.56 g mean absolute error (R² = 0.96) on 128 held-out crashes.\n\nWorst: Zero-shot on an unseen pickup, error is 106.2 mm versus 16.9 mm after fine-tuning on 100 simulations.\n\nWhat is Crashtral?\n\nCrashtral is a transformer that takes a vehicle finite-element mesh, its parts and connectors, impact speed and a query time. It outputs node displacements plus von Mises stress and plastic strain for each deformable shell element. One forward pass predicts the crash state at any time in the event, so no autoregressive rollout is needed.\n\nThe training corpus has 55,049 full-vehicle simulations of 10 public vehicles from CCSA and NHTSA. Pretraining uses 39,824 of them across 8 vehicles. Generating the data took about 12 million CPU core-hours, run with the open-source OpenRadioss solver. All runs are full-frontal rigid-wall impacts at 56.3 km/h (35 mph).\n\nHow does the Armadillo architecture work?\n\nCrashtral is built on Armadillo, a multi-scale transformer that follows the FE hierarchy of nodes, elements, parts and vehicle.\n\nGeodesic patches: each part is split along mesh geodesics into patches of at most 128 elements. That turns about 1M elements into about 10K tokens.\n\nPatch and part attention: global self-attention over patches, plus attention over part tokens for part-level interactions.\n\nConnector tokens: spot welds, bolts, joints and adhesives become tokens that cross-attend with patches.\n\nCoarse-to-fine decoder: rigid motion per part, then rigid and quadratic corrections per patch, then a node-level residual.\n\nTraining memory grows linearly with mesh size. Context parallelism splits it across GPUs, so 4 H200s handle 60M-node meshes.\n\n \n\nHow does Crashtral perform on benchmarks?\n\nOn a single vehicle (Pickup 1), Armadillo reaches 7.80, 7.33 and 7.11 mm displacement error at sizes S, M and L. The strongest baseline, SMART, scores 9.22, 8.81 and 8.48 mm. That is 15 to 17% lower error. Bending error is 0.71°, against 0.92° for CrashSolver and 2.83° for SMART.\n\nThe foundation-model result depends on scale. Against 8 per-vehicle specialists at equal compute, the generalist trails at S (-8.0% displacement). It overtakes them at L: +2.7% on displacement, +4.8% on plastic strain and +0.5% on stress.\n\nOn crash metrics across 128 held-out simulations, Crashtral predicts:\n\nOLC with 0.56 g MAE (R² = 0.96)\n\npeak deceleration with 2.1 g MAE (R² = 0.97)\n\nΔV with 0.35 km/h MAE (R² = 0.93)\n\npeak firewall intrusion with 5.2 mm MAE (R² = 0.98)\n\nHow much simulation data does fine-tuning save?\n\nMistral measures value with a data-efficiency multiplier: simulations saved versus training from scratch.\n\nFiner mesh: on an 11.6M-node Large 2 mesh, Crashtral hits 3% relative error with 10 simulations. Training from scratch needs about 180, so at least 18x.\n\nUnseen vehicles: to reach 4% error, Crashtral needs 44 simulations (Pickup 3) and 21 (Small 2). From scratch needs about 1,200 and 140, so about 27x and 6.8x.\n\nMore pretraining vehicles mean better transfer. A model pretrain",
    "published_at": "2026-12-04T16:37:31+00:00",
-   "fetched_at": "2026-12-11T02:00:27.935007+08:00",
+   "fetched_at": "2026-12-11T17:10:42.708025+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -51826,7 +51827,7 @@
    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
    "content": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
    "published_at": "2026-12-04T16:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580087+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473108+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -51847,7 +51848,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 43,
@@ -53627,7 +53628,7 @@
    "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.\n\nSo why don’t ordinary people get the same privilege? [...]\n\nOr at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless ",
    "content": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.\n\nSo why don’t ordinary people get the same privilege? [...]\n\nOr at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff.\n\n&mdash; Lawrence Lessig, Against AI-shaming\n\n Tags: lawrence-lessig, ai-ethics, ai",
    "published_at": "2026-12-05T06:14:18+00:00",
-   "fetched_at": "2026-12-11T02:00:28.036984+08:00",
+   "fetched_at": "2026-12-11T17:10:43.020935+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -53648,7 +53649,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "opinion",
-   "classify_confidence": 0.8,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 0,
@@ -55508,7 +55509,7 @@
    "summary": "Talk Python: Hello Python 3.15, now we can use 3.11\n\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python 3.11, and plenty of other fun tangents.\n\nI got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well.\n\n Tags: python, datasette, datasette-lite, psf, podcast-appearances, datasette-agent",
    "content": "Talk Python: Hello Python 3.15, now we can use 3.11\n\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python 3.11, and plenty of other fun tangents.\n\nI got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well.\n\n Tags: python, datasette, datasette-lite, psf, podcast-appearances, datasette-agent",
    "published_at": "2026-12-04T23:54:46+00:00",
-   "fetched_at": "2026-12-11T02:00:28.037056+08:00",
+   "fetched_at": "2026-12-11T17:10:43.020994+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -55563,7 +55564,7 @@
    "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)\n\nDatasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful.\n\nAlso features data from the 2019 Squirrel Census! Here are those squirrels on a map in Datasette Lite.\n\nSee the Datasette Lite documentation for full coverage of the different options supported by the tool.\n\n \n\n Tags: youtube, datasette, webassembly, pyodide, datasette-lite",
    "content": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)\n\nDatasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful.\n\nAlso features data from the 2019 Squirrel Census! Here are those squirrels on a map in Datasette Lite.\n\nSee the Datasette Lite documentation for full coverage of the different options supported by the tool.\n\n \n\n Tags: youtube, datasette, webassembly, pyodide, datasette-lite",
    "published_at": "2026-12-04T23:34:10+00:00",
-   "fetched_at": "2026-12-11T02:00:28.037118+08:00",
+   "fetched_at": "2026-12-11T17:10:43.021055+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -55584,7 +55585,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 28,
@@ -56217,7 +56218,7 @@
    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
    "content": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
    "published_at": "2026-12-04T00:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580127+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473135+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -56241,15 +56242,15 @@
    "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 43,
-   "importance_level": "normal",
+   "importance_score": 39,
+   "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
     "source": 17,
     "event": 10,
     "breadth": 5,
     "density": 0,
-    "timeliness": 5,
+    "timeliness": 2,
     "focus_boost": true
    },
    "ai_summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
@@ -57227,7 +57228,7 @@
    "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs.\n\nThe post Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework appeared first on MarkTechPost.",
    "content": "Sakana AI has released HilbNets, a NeurIPS 2026 Spotlight paper. It is joint research work with the University of Pennsylvania, Northeastern, Harvard and Brown. HilbNets is a geometric deep learning framework in which every point in space can carry an entire function. Graph convolutional, sheaf, gauge-equivariant and spatio-temporal graph networks all become special cases. Code is open source under the MIT license.\n\nTL;DR\n\nSize: A framework, not 1 model. Tested HilbNets range from 5,756 to 190,268 parameters, with 12 input time steps.\n\nRuns on: Python 3.11 and PyTorch 2.2.2. \n\nPerformance: Learned alignment beats the no-alignment HilbNet at every horizon on METR-LA and PEMS-BAY.\n\nBest: 3.938 MAE at 60 minutes on METR-LA, 14.5% below the frozen identity variant (4.608).\n\nWorst: Trails STAEformer (3.34 MAE at 60 minutes on METR-LA), a far larger transformer.\n\nWhat is a HilbNet?\n\nA HilbNet has 3 parts: a domain, a fibre of data at each point, and a transport rule. Classical CNNs assume a pixel grid looks the same everywhere. Geometric deep learning carried that idea to graphs, manifolds and meshes. Each domain, though, needed its own theory of convolution.\n\nHilbNets replace those bespoke theories with Hilbert bundles. The data at each point can be infinite-dimensional, like a time series or a probability distribution. The convolution operator is the bundle&#8217;s connection Laplacian. It generalizes the Laplace-Beltrami operator used on manifolds.\n\nHow does &#8216;align, then compare&#8217; work?\n\nFunctions at neighboring points often cannot be compared directly. A HilbNet first moves one signal into its neighbor&#8217;s frame, then compares them. Differential geometers call this parallel transport. The Sakana team drags a wind vector between Padang and Esmeraldas along 2 paths. The 2 paths give different results, so the transport rule matters. A HilbNet learns that rule.\n\nConstruction takes 3 steps:\n\nDefine a continuous filter on the connection Laplacian over the whole domain.\n\nSample n points to build an approximating Hilbert sheaf Laplacian.\n\nTruncate each signal to d coordinates, giving an implementable (n, d)-HilbNet.\n\nWhich architectures are special cases?\n\nThe research team maps existing families onto the framework:\n\nGCNs: discretizations of manifold networks, via the Belkin and Niyogi result. CNNs are GNNs on a uniform grid.\n\nSheaf neural networks: recovered when the base bundle is the tangent bundle.\n\nGauge-equivariant CNNs and GNNs: reformulated as cellular sheaf networks, so the theorems apply.\n\nSpatio-temporal GNNs: the trivial bundle with a trivial connection.\n\nWhat do the convergence theorems prove?\n\nBelkin and Niyogi (2008) showed a point-cloud graph Laplacian converges to the Laplace-Beltrami operator. Theorem 1 extends this to function-valued data. The sampled Hilbert sheaf Laplacian converges to the connection Laplacian as n grows. Theorem 2 adds truncation. If d grows slowly with n, the doubly discretized Laplacian also converges.\n\n2 corollaries cover the outputs. The discretized network converges in mean square to its continuous counterpart. 2 independent samplings of one manifold produce matching outputs as n grows. In practice, you can train on one sampling and deploy on another.\n\nHow does HilbNet perform on traffic forecasting?\n\nThe controlled test uses METR-LA (207 Los Angeles sensors) and PEMS-BAY (325 Bay Area sensors). Each sensor carries a time series of speeds. Models take 12 input steps with a 70/10/20 chronological split. The table shows mean MAE in mph over 5 seeds, from the repo and paper.\n\nModelParams (METR-LA)METR-LA 15 / 30 / 60 minPEMS-BAY 15 / 30 / 60 minMLP fiber baseline5,2123.131 / 3.775 / 4.6901.459 / 1.942 / 2.513Spatio-temporal graph baseline8,9083.453 / 4.160 / 5.2771.400 / 1.850 / 2.388HilbNet, frozen identity5,7563.092 / 3.713 / 4.6081.439 / 1.901 / 2.446HilbNet, circulant transport11,6562.939 / 3.409 / 4.0591.413 / 1.806 / 2.211HilbNet, free O(T) transport119,0362.923 / 3.372 / 3.9",
    "published_at": "2026-12-05T15:18:20+00:00",
-   "fetched_at": "2026-12-11T02:00:27.934553+08:00",
+   "fetched_at": "2026-12-11T17:10:42.707542+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -57244,11 +57245,11 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "LLM",
+   "track_id": "TEC-AI",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 37,
@@ -57561,7 +57562,7 @@
    "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits, which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University.\nAdorable Industrial Robots Tic-tac-protip: always star",
    "content": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits, which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University.\nAdorable Industrial Robots Tic-tac-protip: always start with the center square.Naomi Fitter\nOne of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions, and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers.\nWe were even more surprised in our next round of work, when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter.\n \nThese early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their robot designs in ways that were richer and more useful than backup alarms and operating status alerts.\nMad with power, we decided that while changing the natural sound profile of robots was a great starting point, our goal should be to make every robot into WALL-E. Or perhaps not every robot, but at least a variety of personal, service, and industrial robots. We selected videos of robots from each category and worked with sound designers to give the robot’s sound profile a makeover, posing important questions to them that included: “Can you change the sound of this robot from the screech of cheap whiny servos that make my ears bleed to something that fills my heart with joy?” Then, we put the less-hatable results to the test. This robot WALL-E-ifictation (or, in more formal terms, introduction of “character-like” sound that combines functional sounds like elevator dings with sounds that express emotion) led to greater ratings of robot happiness, social warmth, and competence for every single robot we studied.\nFrom Better Sound to ROINow, if you’re a hardcore roboticist wondering what this means for the grating sounds of your favorite robot, or a robotics entrepreneur wondering if this does anything to your product’s bottom line, fear not! We have insights for you, too. One sound profile that we manipulated in our work was the familiar and unpleasant sound of a TurtleBot 2’s wheels driving on a concrete floor. With the help of a sound designer, we showed that adding pleasant character-like sound to the robot’s naturally-occurring annoying sounds can improve perceptions of the robot’s happiness, energy level, and social warmth. No sound designers on your team? You can still improve your TurtleBot with the help of open-source code from our 2022 RA-L paper. And for you entrepreneurs worried about ROI, we even found that adding to robots’ natural sonic profiles can lead to a gain in financial value.\n \nFor better or worse, speech-based communication is the norm for many r",
    "published_at": "2026-12-05T14:00:01+00:00",
-   "fetched_at": "2026-12-11T02:00:27.263500+08:00",
+   "fetched_at": "2026-12-11T17:10:41.967557+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -57584,7 +57585,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "opinion",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 0,
@@ -58753,7 +58754,7 @@
    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
    "content": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
    "published_at": "2026-12-05T09:00:00+00:00",
-   "fetched_at": "2026-12-11T02:00:27.580053+08:00",
+   "fetched_at": "2026-12-11T17:10:42.473079+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -58770,15 +58771,15 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-SEC",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 37,
-   "importance_level": "low",
+   "importance_score": 43,
+   "importance_level": "normal",
    "event_type": "常规经营",
    "score_detail": {
     "source": 17,
@@ -58786,7 +58787,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 5,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which…",
    "ai_summary_raw": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which…",
@@ -59788,7 +59789,7 @@
    "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]\n\nWe strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s rec",
    "content": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]\n\nWe strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠.\n\n&mdash; Joint statement from OpenAI and Anthropic, on recent advances in cryptography\n\n Tags: anthropic, ai-security-research, openai, cryptography, ai",
    "published_at": "2026-12-05T18:13:53+00:00",
-   "fetched_at": "2026-12-11T02:00:28.036908+08:00",
+   "fetched_at": "2026-12-11T17:10:43.020857+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -59805,14 +59806,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-SEC",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
    "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 28,
+   "importance_score": 32,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -59821,7 +59822,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 5,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptogra…",
    "ai_summary_raw": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptogra…",
@@ -61038,7 +61039,7 @@
    "summary": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches.\n\nThe post Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text appeared first on MarkTechPost.",
    "content": "Amazon has released Chronos-3, the third generation of its open time series foundation model family. Chronos-3 is a zero-shot forecasting model from Amazon that reads plain-text notes about future events. A written note about an Easter holiday can now shift an electricity demand forecast. Developers no longer need to hand-build a covariate for every event their history never saw. The weights ship under Apache 2.0 in 5 sizes, from 25M to 1.5B parameters.\n\nTL;DR\n\nSize: 5 models: Tiny 25M, Mini 46M, Small 156M, Base 473M, Large 1.5B. Up to 32,768 steps of context.\n\nRuns on: Tiny and Mini target CPUs and edge devices. Small fits many-core CPUs or GPUs. Base and Large require a GPU. Text steering adds a 0.6B embedding model plus Claude on Amazon Bedrock.\n\nPerformance: Large ranks first on fev-bench, GIFT-Eval and TIME in Amazon&#8217;s evaluation. Even Tiny beats Chronos-2.\n\nBest: Large scores 56.9 probabilistic skill on GIFT-Eval (WQL vs Seasonal Naive).\n\nWorst: TIME is the weakest benchmark at 48.5 for Large. With text, the Chronos-3 pipeline scores 59.1 skill vs 62.1 for Opus 5.5 revising forecasts.\n\nWhat is Chronos-3?\n\nChronos-3 is an encoder-only transformer. It splits a series into patches. It then predicts quantiles for many future steps at once, with no autoregressive sampling. Each layer combines attention over time with group attention across related series and covariates.\n\nThe model handles univariate, multivariate and covariate-informed forecasting zero-shot. It outputs 103 quantile levels from 0.001 to 0.999, up from 21 in Chronos-2. Quantiles cannot cross by construction.\n\nThe Chronos family has passed 1.3 billion downloads on Hugging Face.\n\nHow does text steering work in Chronos-3?\n\nReal time series rarely come with matching text. So Amazon trained on synthetic series with injected spikes, level shifts and trends. Each change is paired with a templated sentence that describes it.\n\nAt inference, 3 parts work together:\n\nTranslator: an LLM converts messy domain context into a restricted vocabulary of templated statements.\n\nEncoder: a frozen Qwen3-Embedding-0.6B model turns those statements into prefix tokens.\n\nEvent markers: binary markers flag the time steps each statement refers to.\n\nThe forecaster then reads text tokens and series tokens together.\n\nOn fev-text, Amazon&#8217;s new benchmark, text context cut forecast error by about 30% on average. The benchmark covers 515 forecasts from 44 tasks in 7 scenario families.\n\nAmazon team reports 3 case studies. Error fell 53% on Austrian electricity load and 79% on a new supermarket. A cloud model migration saw a 92% drop.\n\nWhy not let an LLM revise the forecast directly?\n\nSpeed and cost. With Opus 5.5 as translator, Chronos-3 runs about 12 times faster than Opus 5.5 revising forecasts. That is under 10 seconds per forecast instead of about 100. With Haiku 5.5, the gap grows to 32 to 33 times.\n\n1,000 forecasts cost about $27 with Opus 5.5 as translator. Letting Opus 5.5 revise them costs about $1,120. That is roughly 98% cheaper, at Amazon Bedrock on-demand prices.\n\nThe trade-off is a small accuracy gap. The Chronos-3 pipeline scored 59.1 skill. Opus 5.5 revision scored 62.1, and Opus 5.5 direct forecasting scored 61.7.\n\nHow does Chronos-3 score on fev-bench, GIFT-Eval and TIME?\n\nScores below are probabilistic skill vs Seasonal Naive, higher is better. All figures are self-reported.\n\nModelParamsfev-bench (SQL)GIFT-Eval (WQL)TIME (WQL)Chronos-3 Large1.5B53.556.948.5Chronos-3 Base473M53.156.448.4Chronos-3 Small156M52.655.948.1Chronos-3 Mini46M51.254.947.2Chronos-3 Tiny25M49.953.846.3Chronos-2120M47.351.544.4\n\nBase beats Chronos-2 on 90% of benchmark tasks. Base lands within 0.5 points of Large on every benchmark. Amazon says Base costs about half as much to run as Large.\n\nA new aggregation layer forecasts totals, maxima or minima over any number of steps. It cuts fev-bench error by up to 30% vs naively combining per-step forecasts.\n\n \n\nHow does Chronos-3 compare with TimesFM ",
    "published_at": "2026-12-06T04:15:25+00:00",
-   "fetched_at": "2026-12-11T02:00:27.934054+08:00",
+   "fetched_at": "2026-12-11T17:10:42.707018+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -61059,7 +61060,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 37,
@@ -61977,7 +61978,7 @@
    "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)\n\nA video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\n\nThis demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data.\n\nI recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.\n\n \n\n",
    "content": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)\n\nA video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\n\nThis demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data.\n\nI recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.\n\n \n\nI've also updated the datasette.io homepage to show the advent calendar:\n\n Tags: sqlite, youtube, ai, datasette, generative-ai, llms, datasette-agent, datasette-charts",
    "published_at": "2026-12-05T23:57:34+00:00",
-   "fetched_at": "2026-12-11T02:00:28.036770+08:00",
+   "fetched_at": "2026-12-11T17:10:43.020720+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -61998,7 +61999,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 32,
@@ -62032,7 +62033,7 @@
    "summary": "Release: datasette-llm 0.2a0\n\n Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\n\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\n\ndatasette llm keys set openai\n# Paste key here\n\nPreviously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH.\n\n \n \n Tags: llm, datasette, generative-ai, datasette-agent, a",
    "content": "Release: datasette-llm 0.2a0\n\n Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\n\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\n\ndatasette llm keys set openai\n# Paste key here\n\nPreviously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH.\n\n \n \n Tags: llm, datasette, generative-ai, datasette-agent, ai, llms",
    "published_at": "2026-12-05T23:12:52+00:00",
-   "fetched_at": "2026-12-11T02:00:28.036827+08:00",
+   "fetched_at": "2026-12-11T17:10:43.020778+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -62061,7 +62062,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 35,
@@ -64602,7 +64603,7 @@
    "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\n\nIn this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.\n\nRead more about the plugin in the datasette-apps README.\n\n \n\n Tags: datasette, datasette-apps",
    "content": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\n\nIn this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.\n\nRead more about the plugin in the datasette-apps README.\n\n \n\n Tags: datasette, datasette-apps",
    "published_at": "2026-12-06T21:40:29+00:00",
-   "fetched_at": "2026-12-11T02:00:28.036704+08:00",
+   "fetched_at": "2026-12-11T17:10:43.020647+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -64623,7 +64624,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 28,

@@ -1,106 +1,126 @@
 [
  {
   "name": "Nvidia",
-  "count": 33
+  "count": 38
  },
  {
   "name": "OpenAI",
-  "count": 31
+  "count": 34
  },
  {
   "name": "Bloomberg",
-  "count": 29
+  "count": 32
  },
  {
   "name": "Google",
-  "count": 27
+  "count": 32
  },
  {
   "name": "Anthropic",
-  "count": 25
+  "count": 28
  },
  {
   "name": "美联储",
-  "count": 20
- },
- {
-  "name": "York",
-  "count": 17
+  "count": 27
  },
  {
   "name": "加息",
+  "count": 22
+ },
+ {
+  "name": "York",
+  "count": 18
+ },
+ {
+  "name": "Liang",
+  "count": 17
+ },
+ {
+  "name": "Gemini",
+  "count": 17
+ },
+ {
+  "name": "算力",
+  "count": 16
+ },
+ {
+  "name": "Trump",
+  "count": 16
+ },
+ {
+  "name": "Jacky",
   "count": 16
  },
  {
   "name": "芯片",
-  "count": 15
+  "count": 16
  },
  {
   "name": "GPT",
-  "count": 14
- },
- {
-  "name": "Liang",
-  "count": 13
- },
- {
-  "name": "Trump",
-  "count": 12
- },
- {
-  "name": "Jacky",
-  "count": 12
- },
- {
-  "name": "Jensen",
-  "count": 12
+  "count": 16
  },
  {
   "name": "Huang",
-  "count": 12
+  "count": 15
  },
  {
-  "name": "TechCrunch",
-  "count": 11
- },
- {
-  "name": "ChatGPT",
-  "count": 11
- },
- {
-  "name": "Zhuhai",
-  "count": 11
- },
- {
-  "name": "Meta",
-  "count": 11
- },
- {
-  "name": "Sources",
-  "count": 11
- },
- {
-  "name": "Gemini",
-  "count": 11
- },
- {
-  "name": "算力",
-  "count": 10
+  "name": "Jensen",
+  "count": 15
  },
  {
   "name": "Series",
-  "count": 10
- },
- {
-  "name": "Claude",
-  "count": 10
+  "count": 14
  },
  {
   "name": "融资",
-  "count": 9
+  "count": 13
+ },
+ {
+  "name": "TechCrunch",
+  "count": 13
+ },
+ {
+  "name": "ChatGPT",
+  "count": 13
+ },
+ {
+  "name": "Sources",
+  "count": 13
+ },
+ {
+  "name": "Claude",
+  "count": 13
+ },
+ {
+  "name": "Zhuhai",
+  "count": 12
+ },
+ {
+  "name": "Meta",
+  "count": 12
+ },
+ {
+  "name": "Apple",
+  "count": 11
+ },
+ {
+  "name": "数据中心",
+  "count": 10
+ },
+ {
+  "name": "CPI",
+  "count": 10
+ },
+ {
+  "name": "Donald",
+  "count": 10
  },
  {
   "name": "CNBC",
+  "count": 10
+ },
+ {
+  "name": "House",
   "count": 9
  },
  {
@@ -108,7 +128,7 @@
   "count": 9
  },
  {
-  "name": "Apple",
+  "name": "Amazon",
   "count": 9
  },
  {
@@ -120,11 +140,11 @@
   "count": 8
  },
  {
-  "name": "CPI",
+  "name": "Prime",
   "count": 8
  },
  {
-  "name": "House",
+  "name": "IPO",
   "count": 8
  },
  {
@@ -136,27 +156,7 @@
   "count": 8
  },
  {
-  "name": "SpaceX",
-  "count": 7
- },
- {
-  "name": "数据中心",
-  "count": 7
- },
- {
-  "name": "首席",
-  "count": 7
- },
- {
-  "name": "Donald",
-  "count": 7
- },
- {
-  "name": "Amazon",
-  "count": 7
- },
- {
   "name": "Congress",
-  "count": 7
+  "count": 8
  }
 ]
