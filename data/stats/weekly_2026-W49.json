@@ -1,36 +1,36 @@
 {
  "week_key": "2026-W49",
- "generated_at": "2026-12-11T17:11:55+08:00",
+ "generated_at": "2026-12-12T10:26:24+08:00",
  "total": 1202,
  "fact_count": 1036,
  "opinion_count": 166,
  "track_activity": [
+  {
+   "track_id": "TEC-AI",
+   "name": "AI 应用与智能体",
+   "domain": "tech",
+   "is_focus": true,
+   "count": 90,
+   "opinion_count": 14,
+   "score": 2743.8
+  },
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
    "count": 84,
-   "opinion_count": 6,
-   "score": 2737.2
-  },
-  {
-   "track_id": "TEC-AI",
-   "name": "AI 应用与智能体",
-   "domain": "tech",
-   "is_focus": true,
-   "count": 88,
-   "opinion_count": 14,
-   "score": 2705.8
+   "opinion_count": 7,
+   "score": 2735.4
   },
   {
    "track_id": "TEC-SEC",
    "name": "网络安全",
    "domain": "tech",
    "is_focus": false,
-   "count": 71,
+   "count": 70,
    "opinion_count": 10,
-   "score": 2069.6
+   "score": 2045.2
   },
   {
    "track_id": "MAC-TRADE",
@@ -42,15 +42,6 @@
    "score": 1775.8
   },
   {
-   "track_id": "TEC-CLOUD",
-   "name": "云计算与软件",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 59,
-   "opinion_count": 2,
-   "score": 1512.2
-  },
-  {
    "track_id": "TEC-COMPUTE",
    "name": "算力与基础设施",
    "domain": "tech",
@@ -58,6 +49,15 @@
    "count": 48,
    "opinion_count": 5,
    "score": 1503.6
+  },
+  {
+   "track_id": "TEC-CLOUD",
+   "name": "云计算与软件",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 57,
+   "opinion_count": 2,
+   "score": 1464.6
   },
   {
    "track_id": "INV-VC",
@@ -123,22 +123,22 @@
    "score": 917.0
   },
   {
+   "track_id": "INV-EXIT",
+   "name": "退出与并购",
+   "domain": "investment",
+   "is_focus": false,
+   "count": 21,
+   "opinion_count": 0,
+   "score": 745.2
+  },
+  {
    "track_id": "MAC-MP",
    "name": "货币政策与利率",
    "domain": "macro",
    "is_focus": false,
    "count": 17,
    "opinion_count": 6,
-   "score": 744.2
-  },
-  {
-   "track_id": "INV-EXIT",
-   "name": "退出与并购",
-   "domain": "investment",
-   "is_focus": false,
-   "count": 20,
-   "opinion_count": 0,
-   "score": 714.8
+   "score": 742.4
   },
   {
    "track_id": "MAC-FX",
@@ -209,7 +209,7 @@
    "domain": "investment",
    "is_focus": false,
    "count": 2,
-   "opinion_count": 65,
+   "opinion_count": 64,
    "score": 52.4
   }
  ],
@@ -388,11 +388,11 @@
    "count": 10
   },
   {
-   "name": "Agent",
+   "name": "智能体",
    "count": 9
   },
   {
-   "name": "智能体",
+   "name": "Agent",
    "count": 9
   },
   {
@@ -404,7 +404,7 @@
    "count": 9
   }
  ],
- "total_score": 24345.6,
+ "total_score": 24338.4,
  "other_count": 262,
  "other_opinion_count": 12
 }
