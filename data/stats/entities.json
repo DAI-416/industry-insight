@@ -1,1 +1,162 @@
-[]
+[
+ {
+  "name": "Gemini",
+  "count": 7
+ },
+ {
+  "name": "Google",
+  "count": 6
+ },
+ {
+  "name": "Apple",
+  "count": 6
+ },
+ {
+  "name": "Trump",
+  "count": 6
+ },
+ {
+  "name": "Miami",
+  "count": 6
+ },
+ {
+  "name": "Meta",
+  "count": 5
+ },
+ {
+  "name": "Siri",
+  "count": 5
+ },
+ {
+  "name": "DeepSeek",
+  "count": 4
+ },
+ {
+  "name": "Donald",
+  "count": 4
+ },
+ {
+  "name": "Prime",
+  "count": 4
+ },
+ {
+  "name": "Jinping",
+  "count": 4
+ },
+ {
+  "name": "加息",
+  "count": 3
+ },
+ {
+  "name": "GPU",
+  "count": 3
+ },
+ {
+  "name": "York",
+  "count": 3
+ },
+ {
+  "name": "Jacky",
+  "count": 3
+ },
+ {
+  "name": "Liang",
+  "count": 3
+ },
+ {
+  "name": "退出",
+  "count": 3
+ },
+ {
+  "name": "Muse",
+  "count": 3
+ },
+ {
+  "name": "Anthropic",
+  "count": 3
+ },
+ {
+  "name": "首席",
+  "count": 3
+ },
+ {
+  "name": "GPT",
+  "count": 3
+ },
+ {
+  "name": "黄金",
+  "count": 2
+ },
+ {
+  "name": "算力",
+  "count": 2
+ },
+ {
+  "name": "美联储",
+  "count": 2
+ },
+ {
+  "name": "融资",
+  "count": 2
+ },
+ {
+  "name": "OpenAI",
+  "count": 2
+ },
+ {
+  "name": "补贴",
+  "count": 2
+ },
+ {
+  "name": "Nations",
+  "count": 2
+ },
+ {
+  "name": "Nvidia",
+  "count": 2
+ },
+ {
+  "name": "AI-powered",
+  "count": 2
+ },
+ {
+  "name": "Citadel",
+  "count": 2
+ },
+ {
+  "name": "Safari",
+  "count": 2
+ },
+ {
+  "name": "Reuters",
+  "count": 2
+ },
+ {
+  "name": "WhatsApp",
+  "count": 2
+ },
+ {
+  "name": "Recap",
+  "count": 2
+ },
+ {
+  "name": "Rewind",
+  "count": 2
+ },
+ {
+  "name": "Android",
+  "count": 2
+ },
+ {
+  "name": "Digital",
+  "count": 2
+ },
+ {
+  "name": "Abner",
+  "count": 2
+ },
+ {
+  "name": "Jiecai",
+  "count": 2
+ }
+]

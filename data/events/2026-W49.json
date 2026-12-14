@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W49",
- "generated_at": "2026-12-14T08:50:11+08:00",
+ "generated_at": "2026-12-15T03:01:44+08:00",
  "events": [
   {
    "id": "81dd0fccb540",
@@ -50455,7 +50455,7 @@
    "summary": "Federal Reserve Board announces approval of application by First Bancorp",
    "content": "Federal Reserve Board announces approval of application by First Bancorp",
    "published_at": "2026-12-04T21:30:00+00:00",
-   "fetched_at": "2026-12-14T08:49:06.376357+08:00",
+   "fetched_at": "2026-12-15T03:00:07.114540+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -50474,10 +50474,10 @@
     "MAC-GLOBAL"
    ],
    "track_id": "MAC-MP",
-   "market_primary": "M-CN",
+   "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 42,
@@ -57570,7 +57570,7 @@
    "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits, which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University.\nAdorable Industrial Robots Tic-tac-protip: always star",
    "content": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that signal feelings like happiness or sadness). These beep boops, tones, and melodies can be cute and endearing, but they also have practical benefits, which we’re exploring at my Social Haptics, Assistive Robotics, and Embodiment (SHARE) Lab at Oregon State University.\nAdorable Industrial Robots Tic-tac-protip: always start with the center square.Naomi Fitter\nOne of the first robots in my lab was a low-cost robotic arm that could play tic-tac-toe against human opponents in order to explore social responses to robots during mischievous gameplay. For this type of minimalist robot form, we were reluctant to equip the system with verbal speech during game interactions, and began designing experiments to test other types of sound-based robot communication. We expected changes to the robot’s natural sound profile to alter aspects of the robot such as apparent social warmth, but were surprised to find positive impacts on robot competence and comfort ratings in input from human onlookers.\nWe were even more surprised in our next round of work, when we accidentally created what might be the world’s most adorable industrial robot. We changed the sound profile of a UR5e robot to make it higher- and higher-pitched in several rounds of work. With growing astonishment, we somehow never found the cap on these accidental enhancements to robot cuteness, which we measured through users rating the robot’s energy, happiness, and warmth. We were certain at some point the influence of higher pitch would transition from endearing to annoying, but it seemed to just keep getting cuter.\n \nThese early results led us to wonder why more roboticists weren’t thinking about nonverbal robot sound and incorporating it into their robot designs in ways that were richer and more useful than backup alarms and operating status alerts.\nMad with power, we decided that while changing the natural sound profile of robots was a great starting point, our goal should be to make every robot into WALL-E. Or perhaps not every robot, but at least a variety of personal, service, and industrial robots. We selected videos of robots from each category and worked with sound designers to give the robot’s sound profile a makeover, posing important questions to them that included: “Can you change the sound of this robot from the screech of cheap whiny servos that make my ears bleed to something that fills my heart with joy?” Then, we put the less-hatable results to the test. This robot WALL-E-ifictation (or, in more formal terms, introduction of “character-like” sound that combines functional sounds like elevator dings with sounds that express emotion) led to greater ratings of robot happiness, social warmth, and competence for every single robot we studied.\nFrom Better Sound to ROINow, if you’re a hardcore roboticist wondering what this means for the grating sounds of your favorite robot, or a robotics entrepreneur wondering if this does anything to your product’s bottom line, fear not! We have insights for you, too. One sound profile that we manipulated in our work was the familiar and unpleasant sound of a TurtleBot 2’s wheels driving on a concrete floor. With the help of a sound designer, we showed that adding pleasant character-like sound to the robot’s naturally-occurring annoying sounds can improve perceptions of the robot’s happiness, energy level, and social warmth. No sound designers on your team? You can still improve your TurtleBot with the help of open-source code from our 2022 RA-L paper. And for you entrepreneurs worried about ROI, we even found that adding to robots’ natural sonic profiles can lead to a gain in financial value.\n \nFor better or worse, speech-based communication is the norm for many r",
    "published_at": "2026-12-05T14:00:01+00:00",
-   "fetched_at": "2026-12-14T08:49:09.718515+08:00",
+   "fetched_at": "2026-12-15T03:00:10.970853+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -58762,7 +58762,7 @@
    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
    "content": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
    "published_at": "2026-12-05T09:00:00+00:00",
-   "fetched_at": "2026-12-14T08:49:10.181298+08:00",
+   "fetched_at": "2026-12-15T03:00:10.879773+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -58779,14 +58779,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "LLM",
+   "track_id": "TEC-SEC",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 39,
+   "importance_score": 34,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -58795,7 +58795,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": true
+    "focus_boost": false
    },
    "ai_summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which…",
    "ai_summary_raw": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which…",
@@ -59797,7 +59797,7 @@
    "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]\n\nWe strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s rec",
    "content": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]\n\nWe strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠.\n\n&mdash; Joint statement from OpenAI and Anthropic, on recent advances in cryptography\n\n Tags: anthropic, ai-security-research, openai, cryptography, ai",
    "published_at": "2026-12-05T18:13:53+00:00",
-   "fetched_at": "2026-12-14T08:49:10.543017+08:00",
+   "fetched_at": "2026-12-15T03:00:11.493041+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -59814,14 +59814,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "LLM",
+   "track_id": "TEC-SEC",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
    "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 29,
+   "importance_score": 25,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -59830,7 +59830,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": true
+    "focus_boost": false
    },
    "ai_summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptogra…",
    "ai_summary_raw": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptogra…",
@@ -61986,7 +61986,7 @@
    "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)\n\nA video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\n\nThis demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data.\n\nI recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.\n\n \n\n",
    "content": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)\n\nA video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\n\nThis demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data.\n\nI recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.\n\n \n\nI've also updated the datasette.io homepage to show the advent calendar:\n\n Tags: sqlite, youtube, ai, datasette, generative-ai, llms, datasette-agent, datasette-charts",
    "published_at": "2026-12-05T23:57:34+00:00",
-   "fetched_at": "2026-12-14T08:49:10.542876+08:00",
+   "fetched_at": "2026-12-15T03:00:11.492908+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -62041,7 +62041,7 @@
    "summary": "Release: datasette-llm 0.2a0\n\n Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\n\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\n\ndatasette llm keys set openai\n# Paste key here\n\nPreviously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH.\n\n \n \n Tags: llm, datasette, generative-ai, datasette-agent, a",
    "content": "Release: datasette-llm 0.2a0\n\n Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\n\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\n\ndatasette llm keys set openai\n# Paste key here\n\nPreviously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH.\n\n \n \n Tags: llm, datasette, generative-ai, datasette-agent, ai, llms",
    "published_at": "2026-12-05T23:12:52+00:00",
-   "fetched_at": "2026-12-14T08:49:10.542939+08:00",
+   "fetched_at": "2026-12-15T03:00:11.492965+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -62066,14 +62066,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-CLOUD",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
    "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 32,
+   "importance_score": 37,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -62082,7 +62082,7 @@
     "breadth": 5,
     "density": 7,
     "timeliness": 2,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "Release: datasette-llm 0.",
    "ai_summary_raw": "Release: datasette-llm 0.",
@@ -64611,7 +64611,7 @@
    "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\n\nIn this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.\n\nRead more about the plugin in the datasette-apps README.\n\n \n\n Tags: datasette, datasette-apps",
    "content": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\n\nIn this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.\n\nRead more about the plugin in the datasette-apps README.\n\n \n\n Tags: datasette, datasette-apps",
    "published_at": "2026-12-06T21:40:29+00:00",
-   "fetched_at": "2026-12-14T08:49:10.542783+08:00",
+   "fetched_at": "2026-12-15T03:00:11.492841+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
