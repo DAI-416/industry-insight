@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W49",
- "generated_at": "2026-12-15T03:01:44+08:00",
+ "generated_at": "2026-12-15T23:32:07+08:00",
  "total": 1202,
  "fact_count": 1037,
  "opinion_count": 165,
@@ -10,9 +10,9 @@
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 87,
+   "count": 88,
    "opinion_count": 6,
-   "score": 2819.4
+   "score": 2840.8
   },
   {
    "track_id": "TEC-AI",
@@ -55,9 +55,9 @@
    "name": "云计算与软件",
    "domain": "tech",
    "is_focus": false,
-   "count": 57,
+   "count": 56,
    "opinion_count": 2,
-   "score": 1462.8
+   "score": 1443.8
   },
   {
    "track_id": "INV-VC",
@@ -388,11 +388,11 @@
    "count": 10
   },
   {
-   "name": "Agent",
+   "name": "智能体",
    "count": 9
   },
   {
-   "name": "智能体",
+   "name": "Agent",
    "count": 9
   },
   {
@@ -404,7 +404,7 @@
    "count": 9
   }
  ],
- "total_score": 24355.0,
+ "total_score": 24357.4,
  "other_count": 262,
  "other_opinion_count": 12
 }

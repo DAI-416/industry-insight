@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W49",
- "generated_at": "2026-12-15T03:01:44+08:00",
+ "generated_at": "2026-12-15T23:32:07+08:00",
  "events": [
   {
    "id": "81dd0fccb540",
@@ -64611,7 +64611,7 @@
    "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\n\nIn this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.\n\nRead more about the plugin in the datasette-apps README.\n\n \n\n Tags: datasette, datasette-apps",
    "content": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\n\nIn this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.\n\nRead more about the plugin in the datasette-apps README.\n\n \n\n Tags: datasette, datasette-apps",
    "published_at": "2026-12-06T21:40:29+00:00",
-   "fetched_at": "2026-12-15T03:00:11.492841+08:00",
+   "fetched_at": "2026-12-15T23:23:34.982567+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -64628,14 +64628,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-CLOUD",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.9,
-   "classify_method": "llm",
+   "classify_confidence": 0.62,
+   "classify_method": "rules:source_hint",
    "status": "published",
-   "importance_score": 25,
+   "importance_score": 29,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -64644,7 +64644,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run …",
    "ai_summary_raw": "Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run …",
