@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W50",
- "generated_at": "2026-12-15T23:32:07+08:00",
+ "generated_at": "2026-12-16T16:33:06+08:00",
  "total": 1309,
  "fact_count": 1124,
  "opinion_count": 185,
@@ -10,18 +10,18 @@
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 103,
-   "opinion_count": 12,
-   "score": 3188.2
+   "count": 99,
+   "opinion_count": 10,
+   "score": 3082.2
   },
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 81,
+   "count": 86,
    "opinion_count": 10,
-   "score": 2551.2
+   "score": 2691.2
   },
   {
    "track_id": "MAC-TRADE",
@@ -46,9 +46,9 @@
    "name": "网络安全",
    "domain": "tech",
    "is_focus": false,
-   "count": 65,
+   "count": 66,
    "opinion_count": 3,
-   "score": 1932.2
+   "score": 1949.4
   },
   {
    "track_id": "TEC-COMPUTE",
@@ -64,9 +64,9 @@
    "name": "一级市场投融资",
    "domain": "investment",
    "is_focus": false,
-   "count": 54,
+   "count": 52,
    "opinion_count": 0,
-   "score": 1476.0
+   "score": 1425.4
   },
   {
    "track_id": "TEC-CLOUD",
@@ -74,8 +74,8 @@
    "domain": "tech",
    "is_focus": false,
    "count": 52,
-   "opinion_count": 1,
-   "score": 1384.0
+   "opinion_count": 0,
+   "score": 1379.8
   },
   {
    "track_id": "MAC-MP",
@@ -91,9 +91,9 @@
    "name": "消费电子与智能硬件",
    "domain": "tech",
    "is_focus": false,
-   "count": 44,
+   "count": 45,
    "opinion_count": 5,
-   "score": 1184.0
+   "score": 1203.0
   },
   {
    "track_id": "INV-EXIT",
@@ -146,7 +146,7 @@
    "domain": "investment",
    "is_focus": false,
    "count": 21,
-   "opinion_count": 5,
+   "opinion_count": 6,
    "score": 669.0
   },
   {
@@ -165,16 +165,16 @@
    "is_focus": false,
    "count": 16,
    "opinion_count": 2,
-   "score": 556.0
+   "score": 552.4
   },
   {
    "track_id": "TEC-ROBO",
    "name": "人形机器人与具身智能",
    "domain": "tech",
    "is_focus": true,
-   "count": 10,
+   "count": 9,
    "opinion_count": 3,
-   "score": 340.0
+   "score": 312.6
   },
   {
    "track_id": "MAC-FX",
@@ -209,7 +209,7 @@
    "domain": "investment",
    "is_focus": false,
    "count": 1,
-   "opinion_count": 52,
+   "opinion_count": 54,
    "score": 23.2
   }
  ],
@@ -312,11 +312,11 @@
    "count": 18
   },
   {
-   "name": "Huang",
+   "name": "Jensen",
    "count": 18
   },
   {
-   "name": "Jensen",
+   "name": "Huang",
    "count": 18
   },
   {
@@ -404,7 +404,7 @@
    "count": 11
   }
  ],
- "total_score": 26376.4,
+ "total_score": 26360.8,
  "other_count": 271,
  "other_opinion_count": 24
 }
