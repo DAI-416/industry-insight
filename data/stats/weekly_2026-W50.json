@@ -1,8 +1,8 @@
 {
  "week_key": "2026-W50",
- "generated_at": "2026-12-18T01:56:10+08:00",
- "total": 1309,
- "fact_count": 1123,
+ "generated_at": "2026-12-18T06:01:47+08:00",
+ "total": 1310,
+ "fact_count": 1124,
  "opinion_count": 186,
  "track_activity": [
   {
@@ -11,8 +11,8 @@
    "domain": "tech",
    "is_focus": true,
    "count": 100,
-   "opinion_count": 12,
-   "score": 3076.0
+   "opinion_count": 10,
+   "score": 3084.4
   },
   {
    "track_id": "LLM",
@@ -20,8 +20,8 @@
    "domain": "tech",
    "is_focus": true,
    "count": 83,
-   "opinion_count": 10,
-   "score": 2604.8
+   "opinion_count": 11,
+   "score": 2608.4
   },
   {
    "track_id": "MAC-TRADE",
@@ -46,9 +46,9 @@
    "name": "网络安全",
    "domain": "tech",
    "is_focus": false,
-   "count": 65,
-   "opinion_count": 3,
-   "score": 1930.4
+   "count": 66,
+   "opinion_count": 4,
+   "score": 1954.8
   },
   {
    "track_id": "TEC-COMPUTE",
@@ -73,9 +73,9 @@
    "name": "云计算与软件",
    "domain": "tech",
    "is_focus": false,
-   "count": 51,
+   "count": 52,
    "opinion_count": 0,
-   "score": 1353.6
+   "score": 1372.6
   },
   {
    "track_id": "MAC-MP",
@@ -118,18 +118,18 @@
    "name": "自动驾驶与智能车",
    "domain": "tech",
    "is_focus": false,
-   "count": 25,
+   "count": 24,
    "opinion_count": 4,
-   "score": 837.4
+   "score": 813.0
   },
   {
    "track_id": "MAC-FP",
    "name": "财政与产业政策",
    "domain": "macro",
    "is_focus": false,
-   "count": 25,
+   "count": 26,
    "opinion_count": 0,
-   "score": 751.0
+   "score": 777.2
   },
   {
    "track_id": "TEC-SEMI",
@@ -145,9 +145,9 @@
    "name": "投资政策与监管",
    "domain": "investment",
    "is_focus": false,
-   "count": 22,
+   "count": 21,
    "opinion_count": 5,
-   "score": 693.4
+   "score": 669.0
   },
   {
    "track_id": "MAC-CMD",
@@ -163,9 +163,9 @@
    "name": "增长与景气数据",
    "domain": "macro",
    "is_focus": false,
-   "count": 17,
+   "count": 16,
    "opinion_count": 2,
-   "score": 578.6
+   "score": 552.4
   },
   {
    "track_id": "TEC-ROBO",
@@ -209,12 +209,12 @@
    "domain": "investment",
    "is_focus": false,
    "count": 1,
-   "opinion_count": 53,
+   "opinion_count": 54,
    "score": 23.2
   }
  ],
  "market_dist": {
-  "M-GL": 1014,
+  "M-GL": 1015,
   "M-A": 79,
   "M-HK": 136,
   "M-CN": 80
@@ -222,13 +222,13 @@
  "importance_dist": {
   "normal": 190,
   "critical": 68,
-  "low": 759,
+  "low": 760,
   "important": 106
  },
  "source_dist": {
   "华尔街见闻": 311,
   "南华早报": 501,
-  "Simon Willison": 25,
+  "Simon Willison": 26,
   "Techmeme": 174,
   "TechCrunch": 106,
   "The Decoder": 48,
@@ -404,7 +404,7 @@
    "count": 11
   }
  ],
- "total_score": 26289.0,
- "other_count": 271,
- "other_opinion_count": 25
+ "total_score": 26295.6,
+ "other_count": 272,
+ "other_opinion_count": 24
 }

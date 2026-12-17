@@ -1,42 +1,50 @@
 [
  {
   "name": "Trump",
-  "count": 45
+  "count": 47
  },
  {
   "name": "Google",
-  "count": 33
+  "count": 35
+ },
+ {
+  "name": "Nvidia",
+  "count": 31
  },
  {
   "name": "OpenAI",
-  "count": 29
+  "count": 30
  },
  {
   "name": "Miami",
   "count": 29
  },
  {
-  "name": "Nvidia",
-  "count": 26
+  "name": "Meta",
+  "count": 23
+ },
+ {
+  "name": "Donald",
+  "count": 23
  },
  {
   "name": "芯片",
   "count": 22
  },
  {
-  "name": "Donald",
-  "count": 22
- },
- {
-  "name": "Meta",
-  "count": 20
+  "name": "Anthropic",
+  "count": 21
  },
  {
   "name": "Bloomberg",
-  "count": 20
+  "count": 21
  },
  {
   "name": "Gemini",
+  "count": 19
+ },
+ {
+  "name": "GPT",
   "count": 19
  },
  {
@@ -44,15 +52,15 @@
   "count": 19
  },
  {
-  "name": "Anthropic",
-  "count": 18
- },
- {
-  "name": "GPT",
+  "name": "Claude",
   "count": 17
  },
  {
   "name": "Apple",
+  "count": 16
+ },
+ {
+  "name": "Muse",
   "count": 15
  },
  {
@@ -60,19 +68,23 @@
   "count": 15
  },
  {
+  "name": "Lutnick",
+  "count": 15
+ },
+ {
+  "name": "加息",
+  "count": 13
+ },
+ {
   "name": "美联储",
   "count": 13
  },
  {
-  "name": "加息",
-  "count": 12
+  "name": "Sources",
+  "count": 13
  },
  {
   "name": "York",
-  "count": 12
- },
- {
-  "name": "Muse",
   "count": 12
  },
  {
@@ -80,27 +92,39 @@
   "count": 12
  },
  {
-  "name": "Claude",
-  "count": 11
+  "name": "Huang",
+  "count": 12
  },
  {
-  "name": "Sources",
-  "count": 11
+  "name": "Commerce",
+  "count": 12
+ },
+ {
+  "name": "Howard",
+  "count": 12
  },
  {
   "name": "融资",
-  "count": 10
+  "count": 11
  },
  {
   "name": "Model",
   "count": 10
  },
  {
-  "name": "Lutnick",
+  "name": "上市",
+  "count": 10
+ },
+ {
+  "name": "Information",
   "count": 10
  },
  {
   "name": "黄金",
+  "count": 9
+ },
+ {
+  "name": "算力",
   "count": 9
  },
  {
@@ -112,23 +136,15 @@
   "count": 9
  },
  {
-  "name": "上市",
+  "name": "Jensen",
   "count": 9
  },
  {
-  "name": "Huang",
+  "name": "Secretary",
   "count": 9
  },
  {
-  "name": "Commerce",
-  "count": 9
- },
- {
-  "name": "Howard",
-  "count": 9
- },
- {
-  "name": "算力",
+  "name": "Microsoft",
   "count": 8
  },
  {
@@ -140,23 +156,7 @@
   "count": 8
  },
  {
-  "name": "Information",
+  "name": "CNBC",
   "count": 8
- },
- {
-  "name": "Brazil",
-  "count": 7
- },
- {
-  "name": "Liang",
-  "count": 7
- },
- {
-  "name": "Jacky",
-  "count": 7
- },
- {
-  "name": "Microsoft",
-  "count": 7
  }
 ]
