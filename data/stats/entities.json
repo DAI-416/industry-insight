@@ -1,7 +1,7 @@
 [
  {
   "name": "Trump",
-  "count": 47
+  "count": 50
  },
  {
   "name": "Google",
@@ -9,7 +9,7 @@
  },
  {
   "name": "Nvidia",
-  "count": 31
+  "count": 32
  },
  {
   "name": "OpenAI",
@@ -17,27 +17,27 @@
  },
  {
   "name": "Miami",
-  "count": 29
- },
- {
-  "name": "Meta",
-  "count": 23
- },
- {
-  "name": "Donald",
-  "count": 23
+  "count": 30
  },
  {
   "name": "芯片",
-  "count": 22
+  "count": 25
  },
  {
-  "name": "Anthropic",
-  "count": 21
+  "name": "Donald",
+  "count": 25
+ },
+ {
+  "name": "Meta",
+  "count": 24
  },
  {
   "name": "Bloomberg",
-  "count": 21
+  "count": 23
+ },
+ {
+  "name": "Anthropic",
+  "count": 22
  },
  {
   "name": "Gemini",
@@ -53,11 +53,23 @@
  },
  {
   "name": "Claude",
-  "count": 17
+  "count": 18
+ },
+ {
+  "name": "美联储",
+  "count": 16
  },
  {
   "name": "Apple",
   "count": 16
+ },
+ {
+  "name": "Lutnick",
+  "count": 16
+ },
+ {
+  "name": "加息",
+  "count": 15
  },
  {
   "name": "Muse",
@@ -68,28 +80,24 @@
   "count": 15
  },
  {
-  "name": "Lutnick",
-  "count": 15
- },
- {
-  "name": "加息",
-  "count": 13
- },
- {
-  "name": "美联储",
-  "count": 13
- },
- {
-  "name": "Sources",
-  "count": 13
+  "name": "融资",
+  "count": 14
  },
  {
   "name": "York",
-  "count": 12
+  "count": 14
  },
  {
   "name": "Reuters",
-  "count": 12
+  "count": 14
+ },
+ {
+  "name": "Sources",
+  "count": 14
+ },
+ {
+  "name": "Howard",
+  "count": 13
  },
  {
   "name": "Huang",
@@ -100,19 +108,23 @@
   "count": 12
  },
  {
-  "name": "Howard",
-  "count": 12
- },
- {
-  "name": "融资",
+  "name": "黄金",
   "count": 11
  },
  {
-  "name": "Model",
+  "name": "算力",
+  "count": 11
+ },
+ {
+  "name": "数据中心",
+  "count": 11
+ },
+ {
+  "name": "Australia",
   "count": 10
  },
  {
-  "name": "上市",
+  "name": "Model",
   "count": 10
  },
  {
@@ -120,19 +132,19 @@
   "count": 10
  },
  {
-  "name": "黄金",
+  "name": "Liang",
   "count": 9
  },
  {
-  "name": "算力",
+  "name": "Jacky",
   "count": 9
  },
  {
-  "name": "数据中心",
+  "name": "Wall",
   "count": 9
  },
  {
-  "name": "Australia",
+  "name": "上市",
   "count": 9
  },
  {
@@ -140,23 +152,11 @@
   "count": 9
  },
  {
-  "name": "Secretary",
+  "name": "Congress",
   "count": 9
  },
  {
-  "name": "Microsoft",
-  "count": 8
- },
- {
-  "name": "ChatGPT",
-  "count": 8
- },
- {
-  "name": "Financial",
-  "count": 8
- },
- {
-  "name": "CNBC",
-  "count": 8
+  "name": "Secretary",
+  "count": 9
  }
 ]
