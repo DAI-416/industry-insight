@@ -1,42 +1,54 @@
 [
  {
   "name": "Trump",
-  "count": 52
+  "count": 54
  },
  {
   "name": "Google",
-  "count": 37
- },
- {
-  "name": "Nvidia",
-  "count": 32
- },
- {
-  "name": "Miami",
-  "count": 32
+  "count": 41
  },
  {
   "name": "OpenAI",
-  "count": 31
+  "count": 38
+ },
+ {
+  "name": "Nvidia",
+  "count": 34
+ },
+ {
+  "name": "Miami",
+  "count": 33
+ },
+ {
+  "name": "Bloomberg",
+  "count": 30
+ },
+ {
+  "name": "GPT",
+  "count": 28
  },
  {
   "name": "芯片",
-  "count": 28
+  "count": 27
  },
  {
   "name": "Donald",
   "count": 26
  },
  {
-  "name": "Bloomberg",
-  "count": 26
+  "name": "Anthropic",
+  "count": 25
  },
  {
   "name": "Meta",
   "count": 25
  },
  {
-  "name": "Anthropic",
+  "name": "Gemini",
+  "count": 23
+ },
+ {
+  "name": "Claude",
   "count": 22
  },
  {
@@ -44,39 +56,35 @@
   "count": 21
  },
  {
-  "name": "Claude",
+  "name": "美联储",
   "count": 20
  },
  {
-  "name": "Gemini",
-  "count": 19
- },
- {
-  "name": "美联储",
-  "count": 19
- },
- {
-  "name": "GPT",
-  "count": 19
- },
- {
   "name": "加息",
-  "count": 18
+  "count": 19
  },
  {
   "name": "Muse",
-  "count": 16
+  "count": 17
+ },
+ {
+  "name": "ChatGPT",
+  "count": 17
+ },
+ {
+  "name": "Reuters",
+  "count": 17
+ },
+ {
+  "name": "Prime",
+  "count": 17
  },
  {
   "name": "Apple",
   "count": 16
  },
  {
-  "name": "Reuters",
-  "count": 16
- },
- {
-  "name": "Prime",
+  "name": "Sources",
   "count": 16
  },
  {
@@ -84,11 +92,11 @@
   "count": 16
  },
  {
-  "name": "Sources",
+  "name": "York",
   "count": 15
  },
  {
-  "name": "York",
+  "name": "融资",
   "count": 14
  },
  {
@@ -96,27 +104,39 @@
   "count": 13
  },
  {
+  "name": "Huang",
+  "count": 13
+ },
+ {
+  "name": "Commerce",
+  "count": 13
+ },
+ {
   "name": "Howard",
   "count": 13
  },
  {
-  "name": "融资",
-  "count": 12
- },
- {
-  "name": "Huang",
-  "count": 12
- },
- {
-  "name": "Commerce",
-  "count": 12
- },
- {
   "name": "黄金",
-  "count": 11
+  "count": 12
  },
  {
   "name": "数据中心",
+  "count": 11
+ },
+ {
+  "name": "Model",
+  "count": 11
+ },
+ {
+  "name": "上市",
+  "count": 11
+ },
+ {
+  "name": "Jacky",
+  "count": 10
+ },
+ {
+  "name": "Liang",
   "count": 10
  },
  {
@@ -124,15 +144,11 @@
   "count": 10
  },
  {
-  "name": "Model",
-  "count": 10
- },
- {
-  "name": "上市",
-  "count": 10
- },
- {
   "name": "Information",
+  "count": 10
+ },
+ {
+  "name": "Releases",
   "count": 10
  },
  {
@@ -140,23 +156,7 @@
   "count": 9
  },
  {
-  "name": "Liang",
-  "count": 9
- },
- {
-  "name": "Jacky",
-  "count": 9
- },
- {
-  "name": "Android",
-  "count": 9
- },
- {
-  "name": "Wall",
-  "count": 9
- },
- {
-  "name": "Jensen",
+  "name": "Microsoft",
   "count": 9
  }
 ]
