@@ -1,7 +1,7 @@
 [
  {
   "name": "Trump",
-  "count": 56
+  "count": 57
  },
  {
   "name": "OpenAI",
@@ -53,18 +53,18 @@
  },
  {
   "name": "美联储",
-  "count": 25
+  "count": 23
  },
  {
   "name": "加息",
-  "count": 21
- },
- {
-  "name": "Muse",
-  "count": 21
+  "count": 22
  },
  {
   "name": "Jinping",
+  "count": 22
+ },
+ {
+  "name": "Muse",
   "count": 21
  },
  {
@@ -120,6 +120,14 @@
   "count": 13
  },
  {
+  "name": "Wall",
+  "count": 13
+ },
+ {
+  "name": "Model",
+  "count": 13
+ },
+ {
   "name": "Commerce",
   "count": 13
  },
@@ -132,11 +140,7 @@
   "count": 12
  },
  {
-  "name": "Wall",
-  "count": 12
- },
- {
-  "name": "Model",
+  "name": "Amazon",
   "count": 12
  },
  {
@@ -153,10 +157,6 @@
  },
  {
   "name": "Jensen",
-  "count": 11
- },
- {
-  "name": "Congress",
   "count": 11
  }
 ]
