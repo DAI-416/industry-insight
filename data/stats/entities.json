@@ -1,19 +1,19 @@
 [
  {
   "name": "Trump",
-  "count": 54
+  "count": 55
  },
  {
   "name": "Google",
-  "count": 41
+  "count": 44
  },
  {
   "name": "OpenAI",
-  "count": 38
+  "count": 43
  },
  {
   "name": "Nvidia",
-  "count": 34
+  "count": 35
  },
  {
   "name": "Miami",
@@ -21,90 +21,86 @@
  },
  {
   "name": "Bloomberg",
-  "count": 30
+  "count": 32
  },
  {
   "name": "GPT",
-  "count": 28
+  "count": 31
  },
  {
   "name": "芯片",
   "count": 27
  },
  {
-  "name": "Donald",
-  "count": 26
- },
- {
   "name": "Anthropic",
-  "count": 25
+  "count": 27
  },
  {
   "name": "Meta",
-  "count": 25
+  "count": 27
+ },
+ {
+  "name": "Donald",
+  "count": 27
  },
  {
   "name": "Gemini",
-  "count": 23
+  "count": 24
  },
  {
   "name": "Claude",
   "count": 22
  },
  {
-  "name": "Jinping",
+  "name": "加息",
   "count": 21
  },
  {
   "name": "美联储",
-  "count": 20
+  "count": 21
  },
  {
-  "name": "加息",
-  "count": 19
+  "name": "Jinping",
+  "count": 21
  },
  {
   "name": "Muse",
-  "count": 17
+  "count": 19
+ },
+ {
+  "name": "York",
+  "count": 18
  },
  {
   "name": "ChatGPT",
-  "count": 17
+  "count": 18
  },
  {
   "name": "Reuters",
-  "count": 17
+  "count": 18
  },
  {
   "name": "Prime",
-  "count": 17
+  "count": 18
  },
  {
   "name": "Apple",
-  "count": 16
+  "count": 17
  },
  {
   "name": "Sources",
-  "count": 16
+  "count": 17
  },
  {
   "name": "Lutnick",
   "count": 16
  },
  {
-  "name": "York",
+  "name": "Huang",
   "count": 15
  },
  {
-  "name": "融资",
-  "count": 14
- },
- {
   "name": "算力",
-  "count": 13
- },
- {
-  "name": "Huang",
   "count": 13
  },
  {
@@ -116,11 +112,23 @@
   "count": 13
  },
  {
-  "name": "黄金",
+  "name": "融资",
   "count": 12
  },
  {
-  "name": "数据中心",
+  "name": "Liang",
+  "count": 12
+ },
+ {
+  "name": "Jacky",
+  "count": 12
+ },
+ {
+  "name": "黄金",
+  "count": 11
+ },
+ {
+  "name": "Wall",
   "count": 11
  },
  {
@@ -132,31 +140,23 @@
   "count": 11
  },
  {
-  "name": "Jacky",
+  "name": "CNBC",
+  "count": 11
+ },
+ {
+  "name": "Jensen",
+  "count": 11
+ },
+ {
+  "name": "Congress",
+  "count": 11
+ },
+ {
+  "name": "Release",
+  "count": 11
+ },
+ {
+  "name": "数据中心",
   "count": 10
- },
- {
-  "name": "Liang",
-  "count": 10
- },
- {
-  "name": "Australia",
-  "count": 10
- },
- {
-  "name": "Information",
-  "count": 10
- },
- {
-  "name": "Releases",
-  "count": 10
- },
- {
-  "name": "Agent",
-  "count": 9
- },
- {
-  "name": "Microsoft",
-  "count": 9
  }
 ]
