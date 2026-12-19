@@ -5,7 +5,7 @@
  },
  {
   "name": "OpenAI",
-  "count": 48
+  "count": 49
  },
  {
   "name": "Google",
@@ -16,16 +16,16 @@
   "count": 35
  },
  {
+  "name": "Anthropic",
+  "count": 34
+ },
+ {
   "name": "GPT",
   "count": 33
  },
  {
   "name": "Miami",
   "count": 33
- },
- {
-  "name": "Anthropic",
-  "count": 32
  },
  {
   "name": "Bloomberg",
@@ -44,16 +44,16 @@
   "count": 28
  },
  {
+  "name": "Claude",
+  "count": 26
+ },
+ {
   "name": "Gemini",
   "count": 25
  },
  {
-  "name": "Claude",
-  "count": 25
- },
- {
   "name": "美联储",
-  "count": 24
+  "count": 25
  },
  {
   "name": "加息",
@@ -104,6 +104,10 @@
   "count": 15
  },
  {
+  "name": "Financial",
+  "count": 14
+ },
+ {
   "name": "算力",
   "count": 13
  },
@@ -113,10 +117,6 @@
  },
  {
   "name": "Jacky",
-  "count": 13
- },
- {
-  "name": "Financial",
   "count": 13
  },
  {
@@ -144,6 +144,10 @@
   "count": 12
  },
  {
+  "name": "Releases",
+  "count": 12
+ },
+ {
   "name": "数据中心",
   "count": 11
  },
@@ -153,10 +157,6 @@
  },
  {
   "name": "Congress",
-  "count": 11
- },
- {
-  "name": "Release",
   "count": 11
  }
 ]
