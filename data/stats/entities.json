@@ -5,22 +5,26 @@
  },
  {
   "name": "OpenAI",
-  "count": 46
+  "count": 48
  },
  {
   "name": "Google",
-  "count": 44
+  "count": 45
  },
  {
   "name": "Nvidia",
   "count": 35
  },
  {
+  "name": "GPT",
+  "count": 33
+ },
+ {
   "name": "Miami",
   "count": 33
  },
  {
-  "name": "GPT",
+  "name": "Anthropic",
   "count": 32
  },
  {
@@ -28,12 +32,8 @@
   "count": 32
  },
  {
-  "name": "Anthropic",
-  "count": 29
- },
- {
   "name": "Meta",
-  "count": 29
+  "count": 30
  },
  {
   "name": "芯片",
@@ -48,15 +48,19 @@
   "count": 25
  },
  {
-  "name": "美联储",
+  "name": "Claude",
   "count": 25
  },
  {
-  "name": "Claude",
+  "name": "美联储",
   "count": 24
  },
  {
   "name": "加息",
+  "count": 21
+ },
+ {
+  "name": "Muse",
   "count": 21
  },
  {
@@ -65,10 +69,6 @@
  },
  {
   "name": "York",
-  "count": 20
- },
- {
-  "name": "Muse",
   "count": 20
  },
  {
@@ -108,11 +108,11 @@
   "count": 13
  },
  {
-  "name": "Jacky",
+  "name": "Liang",
   "count": 13
  },
  {
-  "name": "Liang",
+  "name": "Jacky",
   "count": 13
  },
  {
@@ -128,6 +128,10 @@
   "count": 13
  },
  {
+  "name": "黄金",
+  "count": 12
+ },
+ {
   "name": "Wall",
   "count": 12
  },
@@ -136,11 +140,11 @@
   "count": 12
  },
  {
-  "name": "黄金",
-  "count": 11
+  "name": "CNBC",
+  "count": 12
  },
  {
-  "name": "CNBC",
+  "name": "数据中心",
   "count": 11
  },
  {
@@ -153,10 +157,6 @@
  },
  {
   "name": "Release",
-  "count": 11
- },
- {
-  "name": "Releases",
   "count": 11
  }
 ]
