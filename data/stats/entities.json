@@ -1,7 +1,7 @@
 [
  {
   "name": "Trump",
-  "count": 57
+  "count": 58
  },
  {
   "name": "OpenAI",
@@ -12,12 +12,12 @@
   "count": 45
  },
  {
-  "name": "Nvidia",
+  "name": "Anthropic",
   "count": 35
  },
  {
-  "name": "Anthropic",
-  "count": 34
+  "name": "Nvidia",
+  "count": 35
  },
  {
   "name": "GPT",
@@ -45,7 +45,7 @@
  },
  {
   "name": "Claude",
-  "count": 26
+  "count": 27
  },
  {
   "name": "Gemini",
@@ -53,11 +53,11 @@
  },
  {
   "name": "美联储",
-  "count": 23
+  "count": 25
  },
  {
   "name": "加息",
-  "count": 22
+  "count": 23
  },
  {
   "name": "Jinping",
@@ -76,12 +76,12 @@
   "count": 19
  },
  {
-  "name": "Sources",
+  "name": "Reuters",
   "count": 19
  },
  {
-  "name": "Reuters",
-  "count": 18
+  "name": "Sources",
+  "count": 19
  },
  {
   "name": "Prime",
@@ -96,7 +96,7 @@
   "count": 16
  },
  {
-  "name": "融资",
+  "name": "Financial",
   "count": 15
  },
  {
@@ -104,7 +104,7 @@
   "count": 15
  },
  {
-  "name": "Financial",
+  "name": "融资",
   "count": 14
  },
  {
