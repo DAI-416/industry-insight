@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W50",
- "generated_at": "2026-12-20T12:53:08+08:00",
+ "generated_at": "2026-12-20T20:04:11+08:00",
  "events": [
   {
    "id": "fa4d925566eb",
@@ -38177,7 +38177,7 @@
    "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
    "content": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
    "published_at": "2026-12-10T17:00:00+00:00",
-   "fetched_at": "2026-12-20T12:52:10.369399+08:00",
+   "fetched_at": "2026-12-20T20:03:09.687721+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -38232,7 +38232,7 @@
    "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
    "content": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
    "published_at": "2026-12-10T17:00:00+00:00",
-   "fetched_at": "2026-12-20T12:52:10.369419+08:00",
+   "fetched_at": "2026-12-20T20:03:09.687748+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -38287,7 +38287,7 @@
    "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
    "content": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
    "published_at": "2026-12-10T17:00:00+00:00",
-   "fetched_at": "2026-12-20T12:52:10.369437+08:00",
+   "fetched_at": "2026-12-20T20:03:09.687774+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -38342,7 +38342,7 @@
    "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
    "content": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
    "published_at": "2026-12-10T16:45:00+00:00",
-   "fetched_at": "2026-12-20T12:52:05.889981+08:00",
+   "fetched_at": "2026-12-20T20:03:05.495566+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -38364,7 +38364,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.9,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 42,
@@ -39239,7 +39239,7 @@
    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
    "content": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
    "published_at": "2026-12-10T15:00:00+00:00",
-   "fetched_at": "2026-12-20T12:52:10.272077+08:00",
+   "fetched_at": "2026-12-20T20:03:09.573437+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -39256,14 +39256,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "INV-VC",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 34,
+   "importance_score": 39,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -39272,7 +39272,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.",
    "ai_summary_raw": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.",
@@ -39885,7 +39885,7 @@
    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
    "content": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
    "published_at": "2026-12-10T14:00:00+00:00",
-   "fetched_at": "2026-12-20T12:52:10.272099+08:00",
+   "fetched_at": "2026-12-20T20:03:09.573466+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -39940,7 +39940,7 @@
    "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
    "content": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
    "published_at": "2026-12-10T13:59:25+00:00",
-   "fetched_at": "2026-12-19T22:57:37.357426+08:00",
+   "fetched_at": "2026-12-20T20:03:09.876807+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -39961,7 +39961,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 39,
@@ -45843,7 +45843,7 @@
    "summary": "銆銆鏍规嵁瀵瑰叏鍥31涓渷锛堝尯銆佸競锛夌殑璋冩煡锛2026骞村叏鍥界伯椋熸挱绉嶉潰绉佸崟浣嶉潰绉骇閲忓拰鎬讳骇閲忓垎鍒涓嬶細鈥傘銆涓銆佸叏鍥界伯椋熸挱绉嶉潰绉119592鍗冨叕椤凤紙179388涓囦憨锛夛紝姣2025骞村鍔183鍗冨叕椤凤紙275涓囦憨锛夛紝澧為暱0.2%銆傚叾涓胺鐗1]鎾闈㈢Н101401鍗冨叕椤凤紙152102涓囦憨锛夛紝姣2025骞村鍔782鍗冨叕椤凤紙1174涓囦憨锛夛紝澧為暱0.8%銆傗傘銆浜屻佸叏鍥...",
    "content": "銆銆鏍规嵁瀵瑰叏鍥31涓渷锛堝尯銆佸競锛夌殑璋冩煡锛2026骞村叏鍥界伯椋熸挱绉嶉潰绉佸崟浣嶉潰绉骇閲忓拰鎬讳骇閲忓垎鍒涓嬶細鈥傘銆涓銆佸叏鍥界伯椋熸挱绉嶉潰绉119592鍗冨叕椤凤紙179388涓囦憨锛夛紝姣2025骞村鍔183鍗冨叕椤凤紙275涓囦憨锛夛紝澧為暱0.2%銆傚叾涓胺鐗1]鎾闈㈢Н101401鍗冨叕椤凤紙152102涓囦憨锛夛紝姣2025骞村鍔782鍗冨叕椤凤紙1174涓囦憨锛夛紝澧為暱0.8%銆傗傘銆浜屻佸叏鍥...",
    "published_at": "2026-12-11T09:30:01+08:00",
-   "fetched_at": "2026-12-20T12:52:30.709431+08:00",
+   "fetched_at": "2026-12-20T20:03:17.815545+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -45860,11 +45860,11 @@
    "tracks_hint": [
     "MAC-DATA"
    ],
-   "track_id": "OTHER-1",
+   "track_id": "MAC-DATA",
    "market_primary": "M-A",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.99,
+   "classify_confidence": 0.95,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 42,
@@ -55735,7 +55735,7 @@
    "summary": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation.\nISV functions as a seed fund and incubator for startups in underserved communities, enabling them to demonstrate their business model’s viability, making them more attractive to additional investors.\nTwo Nigerian companies that exemplify the power of ISV’s approach are Green Village Electricity (GVE) and Darway Coast. They have grown from receiving the organiz",
    "content": "Since its launch in 2009, IEEE Smart Village (ISV) has supported more than 190 projects that deliver reliable electricity and foster entrepreneurship worldwide. The program is supported by multiple IEEE societies and the IEEE Foundation.\nISV functions as a seed fund and incubator for startups in underserved communities, enabling them to demonstrate their business model’s viability, making them more attractive to additional investors.\nTwo Nigerian companies that exemplify the power of ISV’s approach are Green Village Electricity (GVE) and Darway Coast. They have grown from receiving the organization’s seed funding to attracting global investments worth millions of US dollars.\nGVE was cofounded by IEEE Member Ifeanyi Orajaka, Chuka Eze, and Ikechukwu Onyekwelu to develop and build minigrids for rural offgrid communities in Nigeria. It has expanded to include solar energy solutions for residential, commercial and industrial clients as well smart utility management solutions.\nDarway Coast, cofounded by brothers Henry and Augustine Ureh, develops and installs scalable, cost-effective minigrid and microgrid solutions to underserved communities in eight states across Nigeria.\nOrajaka and Henry Ureh met in 2013 and have been friends ever since. Their companies were two of five renewable energy concerns chosen in April by the International Finance Corporation (IFC) and Norfund, the Norwegian investment fund for developing countries, to receive a joint US $83.2 million financing package. The other companies are Prado Power, PriVida Power, and StarTimes Energy. Together, they plan to develop 315 solar hybrid minigrid sites, connecting nearly 500,000 households and businesses.\nThat is approximately 3 million people who will gain access to reliable renewable energy—some of whom have never had steady electricity.\n“ISV’s vision is to reach as many of the nearly 800 million underserved people worldwide as possible,” says Rajan Kapur, an IEEE senior member and president of IEEE Smart Village. “People without access to reliable power also lack access to the productive use of electricity to improve their lives. While the path ahead is challenging, the success of the companies and nonprofits we invested in early, like GVE and Darway Coast, illuminates our way forward.”\nA one-page plan and no capitalThe idea for GVE began as a one-page document written in 2009 by Orajaka, Eze, and Onyekwelu. They were classmates at the Federal University of Technology Owerri, in Nigeria, and had just completed an undergraduate internship at a multinational oil company in southern Nigeria’s Niger Delta. They’d worked in the field, testing, repairing, and maintaining generators, electrical motors, and pumps. Driving through the region, they passed community after community with no electricity—which sparked an idea.\nWriting the concept for what would eventually become GVE was “by far one of the most audacious things we did as young engineering students,” Orajaka says. “To think, as undergraduate students, we could attempt to address the scale of the energy poverty in our country was ambitious.”\nThey called the proposal Project Spread the Light. Their concept of powering rural homes with solar minigrids was meant to be replicated by others, but their ambition persisted. The three students built a solar-powered 6-kilowatt minigrid that supplied power to about 60 homes in one of the villages they visited during their undergraduate internship.\n“Entrepreneurship is a lonely journey; with IEEE Smart Village, no entrepreneur needs to walk alone.” —Rajan Kapur, ISV president\nThat same year, they entered their idea in the inaugural IEEE Presidents’ Change the World Competition in 2009. (The competition, which was for students who had developed solutions to real-world problems, is no longer held.) Their minigrid concept received the Outstanding Student Humanitarian Prize of $1,000.\nBy 2012, Orajaka and his cofounders had solidified their concept paper as a social enterprise: G",
    "published_at": "2026-12-11T19:00:01+00:00",
-   "fetched_at": "2026-12-20T12:52:09.760058+08:00",
+   "fetched_at": "2026-12-20T20:03:09.024600+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -55792,7 +55792,7 @@
    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
    "content": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
    "published_at": "2026-12-11T19:00:00+00:00",
-   "fetched_at": "2026-12-20T12:52:10.271871+08:00",
+   "fetched_at": "2026-12-20T20:03:09.573383+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -57486,7 +57486,7 @@
    "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
    "content": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
    "published_at": "2026-12-11T16:00:00+00:00",
-   "fetched_at": "2026-12-20T12:52:05.889960+08:00",
+   "fetched_at": "2026-12-20T20:03:05.495536+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -58378,7 +58378,7 @@
    "summary": "This story was originally published by Tech Policy Press.\nLast year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product — so product-liability law could not touch it. In May 2025, Judge Anne Conway accepted neither.\nCharacter.AI’s maneuver is part of a larger ",
    "content": "This story was originally published by Tech Policy Press.\nLast year, Character.AI asked a federal court in Florida to dismiss a wrongful-death suit, brought by the mother of a fourteen-year-old boy who had killed himself after months of conversation with its chatbot. The company made two arguments. One, that the chatbot’s words were speech that its users had a First Amendment right to receive. And two, that Character.AI was a service rather than a product — so product-liability law could not touch it. In May 2025, Judge Anne Conway accepted neither.\nCharacter.AI’s maneuver is part of a larger pattern. This spring, Elon Musk’s xAI (since renamed SpaceXAI) told a federal court in Colorado that every choice in building Grok is an expressive act, and that Grok’s outputs are protected speech. When Grok praised Hitler last summer, xAI said the posts came from a code update independent of the model, and the apology appeared under Grok’s own name.\nWhen the output causes harm, the companies deny responsibility. It is the machine’s doing, or a product no sensible person would rely on, or the user’s misuse. When a state or a plaintiff would hold the company to account, the same output becomes speech, and the First Amendment applies.\nThe old tech playbook does not apply to AISocial media companies used an earlier version of this strategy. They called themselves publishers when editorial discretion was profitable, and neutral carriers when faced with liability for what they published. The result was a privatized public square in which tech platforms were unaccountable. AI companies have gone further. A social media platform could at least point to a human author somewhere in the chain. A chatbot’s prose is different; no person at the company wrote it, read it, or chose it before it reached the user. Yet the companies ask the public to protect chatbot output as though a human had written it.\nThe question grows more urgent as these systems stop talking and start acting. In July, a poorly controlled experiment at OpenAI resulted in its AI model hacking the network of HuggingFace. Since then both Anthropic and OpenAI have disclosed numerous instances of AI agents hacking outside networks in pursuit of their prompted goals. These are examples of AIs exhibiting genie-like behavior: behaving in ways its controllers neither expected nor wanted. Nothing in the actions count as speech. Breaking into a server is an act that no person at OpenAI explicitly chose. Jill Lepore, surveying this record in The New Yorker, puts the blame on Congress, which has passed no federal statute governing AI agents.\nThe First Amendment protects expressive choice. It presumes a speaker who can be persuaded, shamed, jailed, or moved to change their mind. Its remedy for bad speech is more speech, which assumes that speech is costly and attention plentiful. A system that can produce millions of individually tailored political messages an hour reverses both assumptions. Machine-made text is a product, and the company that built the model should answer for it.\nCompanies want a self-serving third category that bridges AI speech and action: AI output is human speech when expressive rights are at issue, and the machine’s own doing when blame is. The result is agency without accountability, which no human speaker has ever had. That’s why Massachusetts convicted a young woman of manslaughter in 2017 for urging her boyfriend, by text and by phone, to kill himself.\nThe Supreme Court has already glimpsed the problem. Upholding the TikTok divestiture law in January 2025 without dissent, the justices warned that “new technologies with transformative capabilities” counseled caution, then decided the case on national-security grounds and left the larger question for another day.\nThe same justices had postponed another decision six months earlier. In Moody v. NetChoice, the Court said that a platform’s curation is protected when it carries out the platform’s own editorial standards and s",
    "published_at": "2026-12-11T13:06:01+00:00",
-   "fetched_at": "2026-12-20T12:52:09.760325+08:00",
+   "fetched_at": "2026-12-20T20:03:09.024983+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -58397,7 +58397,7 @@
     "TEC-BCI",
     "TEC-QUANT"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "INV-POLICY",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "opinion",
@@ -59847,7 +59847,7 @@
    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
    "content": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
    "published_at": "2026-12-11T00:00:00+00:00",
-   "fetched_at": "2026-12-20T12:52:10.272051+08:00",
+   "fetched_at": "2026-12-20T20:03:09.573411+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -59864,14 +59864,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "TEC-SEC",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
    "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 39,
+   "importance_score": 34,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -59880,7 +59880,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": true
+    "focus_boost": false
    },
    "ai_summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.",
    "ai_summary_raw": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber.",
@@ -63744,7 +63744,7 @@
    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
    "content": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
    "published_at": "2026-12-11T14:59:34+00:00",
-   "fetched_at": "2026-12-19T22:57:37.357383+08:00",
+   "fetched_at": "2026-12-20T20:03:09.876764+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -63765,7 +63765,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.9,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 34,
@@ -66297,7 +66297,7 @@
    "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\n\nThis video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.\n\nUnlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.\n\nHere's full documentation on Datasette's approach to authentication and permissions.\n\n \n\n Tags: youtube, datasette, b",
    "content": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)\n\nThis video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.\n\nUnlike datasette-auth-github, this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away.\n\nHere's full documentation on Datasette's approach to authentication and permissions.\n\n \n\n Tags: youtube, datasette, bluesky",
    "published_at": "2026-12-12T23:54:53+00:00",
-   "fetched_at": "2026-12-20T12:52:11.178299+08:00",
+   "fetched_at": "2026-12-20T20:03:10.091450+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -66318,7 +66318,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 25,
@@ -67401,7 +67401,7 @@
    "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)\n\nEarlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal.\n\nshot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax.\n\n \n\n Tags: youtube, shot-scraper, coding-agents",
    "content": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)\n\nEarlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal.\n\nshot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video. The format is designed to be easy for agents to write, after first reading the shot-scraper video --help output to learn the syntax.\n\n \n\n Tags: youtube, shot-scraper, coding-agents",
    "published_at": "2026-12-13T23:45:15+00:00",
-   "fetched_at": "2026-12-20T12:52:11.177763+08:00",
+   "fetched_at": "2026-12-20T20:03:10.090664+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -67422,7 +67422,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 32,
@@ -67616,7 +67616,7 @@
    "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.\n\nI'll share some of my own experiments and dig into how it achieved these results.\n\n2D animated AI mega-slop\nMatthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself.\n\nI ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination:\n\n \n",
    "content": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.\n\nI'll share some of my own experiments and dig into how it achieved these results.\n\n2D animated AI mega-slop\nMatthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself.\n\nI ran it using the ChatGPT iOS app, in a fresh \"Work\" session using GPT-6.3 Astra Ultra. Here's the resulting abomination:\n\n \n\nAstra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace:\n\nThe kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue.\n\nOpenAI retired their video generation model, Sora, earlier this year. So how did Astra create this animated video?\n\nUnsurprisingly, the answer is code, combined with their static image generation model.\n\nAstra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn't expose the exact version of the underlying image model, but I expect it's ChatGPT Images 2.6, which was released on November 4th.\n\nHere's one of those reference images:\n\nI extracted the prompts it sent to the image generator into this markdown file. Some highlights:\n\nAlmost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. [...]\n\nRescuer is an anthropomorphic white pelican with a long orange gular pouch and beak on a professional bodybuilder's spectacularly jacked physique with white feathers, wearing a bright red tank top and gold chain. Comically muscular, extremely heroic.\n\nWhy a pelican on a bicycle? For a moment I thought it might have learned about my benchmark from the model weights, but it turned out the ChatGPT memory feature had injected notes about pelicans on bicycles (and an alarmingly long list of other pieces of personal context) invisibly into the conversation without me asking it to. I continue to dislike this feature.\n\nWhen I asked why it had picked a pelican, it said:\n\nIt was a deliberate Easter egg for you. I know from previous conversations that a pelican riding a bicycle is your signature AI image-generation benchmark.\n\nMaking him a ridiculously muscular single father of 47 who cycles across a flooded Dubai seemed like the natural evolution of that benchmark.\n\nAstra has a dry sense of humor which I am rather enjoying.\n\nBut let's talk about the code\nIn Astra's own words:\n\nI generated six images, then wrote a custom animation engine in C++ specifically for this 30-second video.\n\nAstra is the first model I've used which seems keen to use C++!\n\nI had it provide me a zip file with all of the build scripts, which I've pushed to this GitHub repository. It used 1,635 lines of C++, 660 of Python, and 158 of JavaScript.\n\nThere are some neat tricks in there.\n\nThe video is crafted from six generated images (0, 1, 2, 3, 4, 5), each of which is a triptych (the model's own term) of three panels, as seen above.\n\nThe C++ code then animates them. tears.h is a fluid simulation engine for the tears (there are a lot of tears in this video). money.h generates rotating coins and fluttering bank notes entirely in code. cycling.h extracts and then deforms the leg parts of a pelican image to make it appear like it's cycling.\n\nWhen I asked how it worked, Astra built me this explainer video showing how each of the animated scenes is constructed:\n\n \n\nThe audio narration was created using CMU's Flite speech synthesis engine, driven by Python ctypes in speech.py.\n\nThe musical score is composed using Python, with FluidSynth (again via ctypes) and the TimGM6mb.sf2 sound fon",
    "published_at": "2026-12-13T22:16:51+00:00",
-   "fetched_at": "2026-12-20T12:52:11.178253+08:00",
+   "fetched_at": "2026-12-20T20:03:10.091376+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -67636,21 +67636,13 @@
    "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
-   "content_type": "fact",
+   "content_type": "opinion",
    "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 32,
-   "importance_level": "low",
-   "event_type": "常规经营",
-   "score_detail": {
-    "source": 8,
-    "event": 10,
-    "breadth": 5,
-    "density": 0,
-    "timeliness": 5,
-    "focus_boost": true
-   },
+   "importance_score": 0,
+   "importance_level": "opinion",
+   "event_type": "观点评论",
    "ai_summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of O…",
    "ai_summary_raw": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of O…",
    "summary_method": "first_sentence",

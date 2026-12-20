@@ -5,19 +5,19 @@
  },
  {
   "name": "OpenAI",
-  "count": 49
+  "count": 51
  },
  {
   "name": "Google",
-  "count": 45
+  "count": 46
  },
  {
   "name": "Anthropic",
-  "count": 35
+  "count": 36
  },
  {
   "name": "Nvidia",
-  "count": 35
+  "count": 36
  },
  {
   "name": "GPT",
@@ -29,7 +29,7 @@
  },
  {
   "name": "Bloomberg",
-  "count": 32
+  "count": 33
  },
  {
   "name": "Meta",
@@ -45,7 +45,7 @@
  },
  {
   "name": "Claude",
-  "count": 27
+  "count": 28
  },
  {
   "name": "Gemini",
@@ -64,12 +64,12 @@
   "count": 22
  },
  {
-  "name": "Muse",
+  "name": "York",
   "count": 21
  },
  {
-  "name": "York",
-  "count": 20
+  "name": "Muse",
+  "count": 21
  },
  {
   "name": "ChatGPT",
@@ -92,12 +92,12 @@
   "count": 17
  },
  {
-  "name": "Lutnick",
-  "count": 16
+  "name": "Financial",
+  "count": 17
  },
  {
-  "name": "Financial",
-  "count": 15
+  "name": "Lutnick",
+  "count": 16
  },
  {
   "name": "Huang",
@@ -108,11 +108,11 @@
   "count": 14
  },
  {
-  "name": "算力",
-  "count": 13
+  "name": "Model",
+  "count": 14
  },
  {
-  "name": "Liang",
+  "name": "算力",
   "count": 13
  },
  {
@@ -120,11 +120,11 @@
   "count": 13
  },
  {
-  "name": "Wall",
+  "name": "Liang",
   "count": 13
  },
  {
-  "name": "Model",
+  "name": "Wall",
   "count": 13
  },
  {
@@ -156,7 +156,7 @@
   "count": 11
  },
  {
-  "name": "Jensen",
+  "name": "Agent",
   "count": 11
  }
 ]
