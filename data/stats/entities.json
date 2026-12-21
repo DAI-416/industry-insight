@@ -1,14 +1,34 @@
 [
  {
   "name": "OpenAI",
-  "count": 10
+  "count": 19
  },
  {
   "name": "GPT",
-  "count": 6
+  "count": 14
+ },
+ {
+  "name": "Anthropic",
+  "count": 11
+ },
+ {
+  "name": "Claude",
+  "count": 10
+ },
+ {
+  "name": "GPT-Ada",
+  "count": 8
  },
  {
   "name": "IPO",
+  "count": 5
+ },
+ {
+  "name": "Trump",
+  "count": 5
+ },
+ {
+  "name": "Opus",
   "count": 5
  },
  {
@@ -16,15 +36,35 @@
   "count": 4
  },
  {
+  "name": "融资",
+  "count": 4
+ },
+ {
+  "name": "网络安全",
+  "count": 4
+ },
+ {
   "name": "Amazon",
   "count": 4
  },
  {
-  "name": "When",
-  "count": 3
+  "name": "Google",
+  "count": 4
  },
  {
-  "name": "融资",
+  "name": "York",
+  "count": 4
+ },
+ {
+  "name": "Elon",
+  "count": 4
+ },
+ {
+  "name": "Musk",
+  "count": 4
+ },
+ {
+  "name": "When",
   "count": 3
  },
  {
@@ -36,7 +76,7 @@
   "count": 3
  },
  {
-  "name": "网络安全",
+  "name": "ETF",
   "count": 3
  },
  {
@@ -48,15 +88,7 @@
   "count": 3
  },
  {
-  "name": "Trump",
-  "count": 3
- },
- {
-  "name": "Anthropic",
-  "count": 3
- },
- {
-  "name": "GPT-Ada",
+  "name": "Voyager",
   "count": 3
  },
  {
@@ -68,7 +100,31 @@
   "count": 3
  },
  {
+  "name": "Microsoft",
+  "count": 3
+ },
+ {
+  "name": "Senate",
+  "count": 3
+ },
+ {
+  "name": "TechCrunch",
+  "count": 3
+ },
+ {
+  "name": "Sonnet",
+  "count": 3
+ },
+ {
   "name": "Prime",
+  "count": 2
+ },
+ {
+  "name": "Washington",
+  "count": 2
+ },
+ {
+  "name": "Russian",
   "count": 2
  },
  {
@@ -80,7 +136,19 @@
   "count": 2
  },
  {
+  "name": "Series",
+  "count": 2
+ },
+ {
   "name": "Axios",
+  "count": 2
+ },
+ {
+  "name": "Satya",
+  "count": 2
+ },
+ {
+  "name": "Nadella",
   "count": 2
  },
  {
@@ -89,62 +157,6 @@
  },
  {
   "name": "算力",
-  "count": 2
- },
- {
-  "name": "上市",
-  "count": 2
- },
- {
-  "name": "配置",
-  "count": 2
- },
- {
-  "name": "首席",
-  "count": 2
- },
- {
-  "name": "半导体",
-  "count": 2
- },
- {
-  "name": "ETF",
-  "count": 2
- },
- {
-  "name": "Former",
-  "count": 2
- },
- {
-  "name": "Voyager",
-  "count": 2
- },
- {
-  "name": "Claude",
-  "count": 2
- },
- {
-  "name": "Donald",
-  "count": 2
- },
- {
-  "name": "Sources",
-  "count": 2
- },
- {
-  "name": "Epic",
-  "count": 2
- },
- {
-  "name": "Altman",
-  "count": 2
- },
- {
-  "name": "York",
-  "count": 2
- },
- {
-  "name": "Financial",
   "count": 2
  }
 ]
