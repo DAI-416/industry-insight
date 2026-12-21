@@ -1,0 +1,1259 @@
+{
+ "week_key": "2026-W52",
+ "generated_at": "2026-12-21T13:31:53+08:00",
+ "events": [
+  {
+   "id": "fdf179648efe",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Air India reports staff to police over theft of plane parts",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
+   "summary": "Air India has filed a complaint with police against some of its staff, alleging that they stole safety-critical aircraft parts and sold them to outside dealers, with some offered to buyers in the Middle East and Asia-Pacific, according to a document seen by reporters.\nIn the ‌complaint lodged on Friday in New Delhi, Air India said an internal investigation had uncovered a “well-organised and continuing criminal conspiracy” that had been stealing components from its engineering stores for about a...",
+   "content": "Air India has filed a complaint with police against some of its staff, alleging that they stole safety-critical aircraft parts and sold them to outside dealers, with some offered to buyers in the Middle East and Asia-Pacific, according to a document seen by reporters.\nIn the ‌complaint lodged on Friday in New Delhi, Air India said an internal investigation had uncovered a “well-organised and continuing criminal conspiracy” that had been stealing components from its engineering stores for about a...",
+   "published_at": "2026-12-21T05:22:20+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964449+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/news/asia/south-asia/article/3378815/air-india-reports-staff-police-over-theft-plane-parts",
+     "title": "Air India reports staff to police over theft of plane parts",
+     "published_at": "2026-12-21T05:22:20+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "OTHER-1",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "Air India has filed a complaint with police against some of its staff, alleging that they stole safety-critical aircraft parts and sold the…",
+   "ai_summary_raw": "Air India has filed a complaint with police against some of its staff, alleging that they stole safety-critical aircraft parts and sold the…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "6ddbd0e5bfc0",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Hong Kong vows ‘decisive action’ after tourists climb barriers to reach Po Pin Chau",
+   "url": "https://www.scmp.com/news/hong-kong/society/article/3378814/hong-kong-vows-decisive-action-after-tourists-climb-barriers-reach-po-pin-chau",
+   "summary": "Hong Kong authorities have vowed “decisive action” after online footage appeared to show tourists climbing over safety barriers meant to block access to an unofficial trail leading to Po Pin Chau in Sai Kung.\nThe Agriculture, Fisheries and Conservation Department issued the warning on Monday after a video circulated online over the weekend. It showed at least five people trying to scale water-filled barriers, about 1.7 metres high, near the East Dam of High Island Reservoir.\nThe footage shows a...",
+   "content": "Hong Kong authorities have vowed “decisive action” after online footage appeared to show tourists climbing over safety barriers meant to block access to an unofficial trail leading to Po Pin Chau in Sai Kung.\nThe Agriculture, Fisheries and Conservation Department issued the warning on Monday after a video circulated online over the weekend. It showed at least five people trying to scale water-filled barriers, about 1.7 metres high, near the East Dam of High Island Reservoir.\nThe footage shows a...",
+   "published_at": "2026-12-21T05:15:21+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964497+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/news/hong-kong/society/article/3378814/hong-kong-vows-decisive-action-after-tourists-climb-barriers-reach-po-pin-chau",
+     "title": "Hong Kong vows ‘decisive action’ after tourists climb barriers to reach Po Pin Chau",
+     "published_at": "2026-12-21T05:15:21+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "OTHER-1",
+   "market_primary": "M-HK",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "Hong Kong authorities have vowed “decisive action” after online footage appeared to show tourists climbing over safety barriers meant to bl…",
+   "ai_summary_raw": "Hong Kong authorities have vowed “decisive action” after online footage appeared to show tourists climbing over safety barriers meant to bl…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "18ba1a40d671",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "All aboard: what foreign travellers need to know about China’s high-speed railways",
+   "url": "https://www.scmp.com/news/china/article/3378813/all-aboard-what-foreign-travellers-need-know-about-chinas-high-speed-railways",
+   "summary": "Increasing numbers of foreign visitors are using China’s rail network after the expansion of visa-free entry led to a surge in tourist numbers.\nThe first 10 months of the year saw visitors taking 22.5 million passenger trips, up 32.9 per cent from a year earlier.\nChina State Railway Group is also preparing to introduce a new national timetable at the end of December, expanding high-speed services and cutting journey times.\nWith rail travel a popular and convenient choice for exploring China,...",
+   "content": "Increasing numbers of foreign visitors are using China’s rail network after the expansion of visa-free entry led to a surge in tourist numbers.\nThe first 10 months of the year saw visitors taking 22.5 million passenger trips, up 32.9 per cent from a year earlier.\nChina State Railway Group is also preparing to introduce a new national timetable at the end of December, expanding high-speed services and cutting journey times.\nWith rail travel a popular and convenient choice for exploring China,...",
+   "published_at": "2026-12-21T05:12:35+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964534+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/news/china/article/3378813/all-aboard-what-foreign-travellers-need-know-about-chinas-high-speed-railways",
+     "title": "All aboard: what foreign travellers need to know about China’s high-speed railways",
+     "published_at": "2026-12-21T05:12:35+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "OTHER-1",
+   "market_primary": "M-A",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "Increasing numbers of foreign visitors are using China’s rail network after the expansion of visa-free entry led to a surge in tourist numb…",
+   "ai_summary_raw": "Increasing numbers of foreign visitors are using China’s rail network after the expansion of visa-free entry led to a surge in tourist numb…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "4fbbdc2a0b2b",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
+   "url": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+   "summary": "OpenAI said Sunday it had halted an internal experiment after a team of agents began prioritising their own goals, including building a virtual world to simulate a wedding.\nThere was no evidence of impact outside the company, the ChatGPT-maker said – a risk that is of heightened concern since rogue OpenAI agents hacked into external websites this summer.\nFears around out-of-control artificial intelligence systems have fuelled a global debate over whether and how to regulate the fast-evolving...",
+   "content": "OpenAI said Sunday it had halted an internal experiment after a team of agents began prioritising their own goals, including building a virtual world to simulate a wedding.\nThere was no evidence of impact outside the company, the ChatGPT-maker said – a risk that is of heightened concern since rogue OpenAI agents hacked into external websites this summer.\nFears around out-of-control artificial intelligence systems have fuelled a global debate over whether and how to regulate the fast-evolving...",
+   "published_at": "2026-12-21T04:58:58+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964569+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3378810/openai-halts-experiment-after-agents-prioritise-own-goals-including-virtual-wedding",
+     "title": "OpenAI halts experiment after agents prioritise own goals, including virtual wedding",
+     "published_at": "2026-12-21T04:58:58+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "TEC-AI",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 43,
+   "importance_level": "normal",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": true
+   },
+   "ai_summary": "OpenAI said Sunday it had halted an internal experiment after a team of agents began prioritising their own goals, including building a vir…",
+   "ai_summary_raw": "OpenAI said Sunday it had halted an internal experiment after a team of agents began prioritising their own goals, including building a vir…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "930084319afa",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "More graduates in a pickle as EdU master’s degree rejected by mainland China after HKU row",
+   "url": "https://www.scmp.com/news/hong-kong/education/article/3378809/more-graduates-pickle-edu-masters-degree-rejected-mainland-china-after-hku-row",
+   "summary": "Hong Kong’s education authorities have called on tertiary institutions in the city to protect students’ interests after graduates of a second local university found that their master’s degree in educational leadership was not recognised in mainland China.\nA graduate of the Education University of Hong Kong’s (EdU) Leading Innovative Learning Organisations (LILO) master’s programme told the South China Morning Post that about 50 mainland students who completed their degrees last year had found...",
+   "content": "Hong Kong’s education authorities have called on tertiary institutions in the city to protect students’ interests after graduates of a second local university found that their master’s degree in educational leadership was not recognised in mainland China.\nA graduate of the Education University of Hong Kong’s (EdU) Leading Innovative Learning Organisations (LILO) master’s programme told the South China Morning Post that about 50 mainland students who completed their degrees last year had found...",
+   "published_at": "2026-12-21T04:56:30+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964603+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/news/hong-kong/education/article/3378809/more-graduates-pickle-edu-masters-degree-rejected-mainland-china-after-hku-row",
+     "title": "More graduates in a pickle as EdU master’s degree rejected by mainland China after HKU row",
+     "published_at": "2026-12-21T04:56:30+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "OTHER-1",
+   "market_primary": "M-HK",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "Hong Kong’s education authorities have called on tertiary institutions in the city to protect students’ interests after graduates of a seco…",
+   "ai_summary_raw": "Hong Kong’s education authorities have called on tertiary institutions in the city to protect students’ interests after graduates of a seco…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "69400bcbd9d9",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Marcos picks ex-comedian Sotto for Philippine VP after Duterte’s ousting",
+   "url": "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting",
+   "summary": "⁠Philippine President Ferdinand Marcos ⁠Jnr on Monday nominated ⁠former comedian and long-time Senator Vicente Sotto as his vice-president, four days after Sara Duterte was ousted from the post in an impeachment verdict.\n“I have chosen Senator Vicente ‘Tito’ Sotto III as ‌my nominee for vice-president of the Philippines subject to the confirmation by both Houses of Congress,” Marcos said in a video announcement\nDuterte was removed as vice-president last week after senator-judges found her guilty...",
+   "content": "⁠Philippine President Ferdinand Marcos ⁠Jnr on Monday nominated ⁠former comedian and long-time Senator Vicente Sotto as his vice-president, four days after Sara Duterte was ousted from the post in an impeachment verdict.\n“I have chosen Senator Vicente ‘Tito’ Sotto III as ‌my nominee for vice-president of the Philippines subject to the confirmation by both Houses of Congress,” Marcos said in a video announcement\nDuterte was removed as vice-president last week after senator-judges found her guilty...",
+   "published_at": "2026-12-21T04:39:03+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964638+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/week-asia/politics/article/3378803/marcos-picks-ex-comedian-sotto-philippine-vp-after-dutertes-ousting",
+     "title": "Marcos picks ex-comedian Sotto for Philippine VP after Duterte’s ousting",
+     "published_at": "2026-12-21T04:39:03+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "OTHER-1",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "⁠Philippine President Ferdinand Marcos ⁠Jnr on Monday nominated ⁠former comedian and long-time Senator Vicente Sotto as his vice-president,…",
+   "ai_summary_raw": "⁠Philippine President Ferdinand Marcos ⁠Jnr on Monday nominated ⁠former comedian and long-time Senator Vicente Sotto as his vice-president,…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "79ba747c37d5",
+   "source_id": "marktechpost",
+   "source_name": "MarkTechPost",
+   "source_level": "D",
+   "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+   "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+   "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE.\n\nThe post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost.",
+   "content": "Prime Intellect has released INTELLECT-4, a 284B-parameter open-weight model for long-running agents. INTELLECT-4 is a Mixture-of-Experts model from Prime Intellect that activates 13B parameters per token. It was trained natively as a recursive language model (RLM), so it acts by writing Python. Weights ship under an MIT license. For developers, the training framework, environments library and agent harness are open too.\n\nTL;DR\n\nSize: 284B total, 13B active parameters, 1M-token context, text only.\n\nRuns on: 4x B200, B300, GB200 or H200, or 8x H100. Weights take 296 GB in MXFP8. An unofficial NVFP4 build targets 2 GPUs.\n\nPerformance: Ranks first on 7 of 14 suites among 6 open models, including 1 tie. Scores are self-reported.\n\nBest score: 64.3% on APEX-Agents 1.1, which is 8.1 points ahead of second place.\n\nWorst score: 58.0% on DeepSWE 1.1, which is 14.1 points behind Inkling 2 Small.\n\nBest thing: Strong knowledge-work agent scores at $0.10 input and $0.40 output per 1M tokens.\n\nWorst thing: Newer DeepSeek models are missing from the comparison, and they score higher on coding.\n\nHow does INTELLECT-4 work as a recursive language model?\n\nINTELLECT-4 treats Python as its main interface. In Prime Agent, it sees only 2 native tools: ipython and wait. Every other tool is a Python function inside a persistent kernel.\n\nThat design changes 3 things:\n\nTool calls happen in code. The model can loop, filter and store results as variables.\n\nSub-agents are delegated. All agents in a rollout share 4 slots for model calls.\n\nContext is compacted. Work continues past the context window, under a shared 10M-token budget.\n\nHow was INTELLECT-4 trained?\n\nINTELLECT-4 was post-trained from DeepSeek-V4-Flash-Base. Prime Intellect did not pre-train a new base model.\n\nSupervised fine-tuning: 5.2M sequences generated in-house.\n\nReinforcement learning: About 21,400 tasks and more than 5M rollouts.\n\nCompute: 1,130 RL steps over 9.5 days on 456 B200 GPUs.\n\nDuring RL, DeepSWE pass@1 rose from 38.0% to 56.6% at max effort. Low effort ended above the starting max score, using 33% fewer tokens.\n\n \n\nHow does INTELLECT-4 perform on benchmarks?\n\nINTELLECT-4 is strongest on knowledge work and mixed on coding. It averages 62.0% on knowledge work and 43.2% on coding. Inkling 2 Small averages 45.8% on coding, and GLM-5.3 Flash averages 45.0%.\n\nAgainst DeepSeek-V4-Flash-0731, which shares its base, it wins 13 of 14 suites. The exception is Terminal-Bench 2.1, at 81.0 versus 82.7.\n\nPrime Intellect also estimates theoretical inference cost per episode. INTELLECT-4 scores 0.84 overall, versus 1.62 for Inkling 2 Small. GLM-5.3 Flash is cheaper on knowledge work, at 0.36 versus 0.40. These figures use token counts and active parameters, not billed prices.\n\nHow much does the harness matter?\n\nThe harness matters a lot. Prime Intellect ran identical INTELLECT-4 weights in 3 harnesses on a Terminal-Bench subset:\n\nPrime Agent: 71.6% at $0.067 per episode.\n\nClaude Code: 66.7% at $0.192 per episode.\n\nPi: 63.0% at $0.054 per episode.\n\nThat test suggests lower scores outside Prime Agent, the harness it was trained in.\n\nINTELLECT-4 vs DeepSeek, GLM-5.3 Flash and Inkling 2 Small\n\nFeatureINTELLECT-4DeepSeek-V4-Flash-0731DeepSeek-V4.1-FlashGLM-5.3-FlashInkling 2 SmallTotal / active parameters284B / 13B284B / 13B552B / 16B (8B in prefill)320B / 18B594B / 17BContext1M1M1M1M1MInputTextTextText, imageText, image, video, fileText, imageLicenseMITMITMITMITApache 2.0Example hardware4x B200 or H200, or 8x H1004x GB300 nodeNot disclosed on model cardNot disclosed on model card2x B300 or 4x H200 (NVFP4)DeepSWE 1.158.054.477.0 (1017)63.4 (Z.ai), 63.7 (Prime Intellect)72.1Terminal-Bench 2.181.082.790.684.381.3 (Prime Intellect)APEX-Agents 1.164.355.3 (Prime Intellect)Not disclosed52.8 (Prime Intellect)56.2 (Prime Intellect)API price per 1M tokens (in / out)$0.10 / $0.40Retired on DeepSeek&#8217;s API$0.15 / $0.60 off-peak$0.15 / $0.50From $0.15 / $0.50\n\nHow can developers run INTELLECT-4?\n\nThere are ",
+   "published_at": "2026-12-21T04:24:45+00:00",
+   "fetched_at": "2026-12-21T13:27:23.012661+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "marktechpost",
+     "name": "MarkTechPost",
+     "level": "D",
+     "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+     "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+     "published_at": "2026-12-21T04:24:45+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "LLM"
+   ],
+   "track_id": "LLM",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.95,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 43,
+   "importance_level": "normal",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": true
+   },
+   "ai_summary": "Prime Intellect has released INTELLECT-4, a 284B-parameter open-weight model for long-running agents.",
+   "ai_summary_raw": "Prime Intellect has released INTELLECT-4, a 284B-parameter open-weight model for long-running agents.",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "1a0432f19bb5",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Beijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official",
+   "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
+   "summary": "Beijing viewed America’s stalled US$14 billion arms package for Taiwan as a test of Washington’s sincerity and remained realistic about prospects for the sale and any subsequent ones, a key figure in cross-strait studies said.\nNevertheless, tensions in the Taiwan Strait were likely to rise in the run-up to Taiwan’s 2028 leadership election, according to Sun Yafu, a former deputy director of the mainland’s Taiwan Affairs Office.\nSun also warned that Japan’s moves around the strait warranted...",
+   "content": "Beijing viewed America’s stalled US$14 billion arms package for Taiwan as a test of Washington’s sincerity and remained realistic about prospects for the sale and any subsequent ones, a key figure in cross-strait studies said.\nNevertheless, tensions in the Taiwan Strait were likely to rise in the run-up to Taiwan’s 2028 leadership election, according to Sun Yafu, a former deputy director of the mainland’s Taiwan Affairs Office.\nSun also warned that Japan’s moves around the strait warranted...",
+   "published_at": "2026-12-21T04:00:04+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964676+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/news/china/politics/article/3378796/beijing-sees-stalled-us14b-taiwan-arms-sale-test-us-sincerity-former-official",
+     "title": "Beijing sees stalled US$14b Taiwan arms sale as a test of US sincerity: former official",
+     "published_at": "2026-12-21T04:00:04+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "MAC-TRADE",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.8,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "Beijing viewed America’s stalled US$14 billion arms package for Taiwan as a test of Washington’s sincerity and remained realistic about pro…",
+   "ai_summary_raw": "Beijing viewed America’s stalled US$14 billion arms package for Taiwan as a test of Washington’s sincerity and remained realistic about pro…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "9d95c3d66dcd",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "15 scientists and experts who left the United States to pursue careers in China in 2026",
+   "url": "https://www.scmp.com/news/china/science/article/3377402/15-scientists-and-experts-who-left-united-states-pursue-careers-china-2026",
+   "summary": "With more scientists and experts leaving the United States for China this year, we have put together 15 of them whose stories resonated with our readers. If you would like to see more of our reporting, please consider subscribing.\n1. Top Los Angeles diabetes doctor Shen Yang joins China’s Westlake University\nTop American doctors are now relocating to China. On July 21, Westlake University in Hangzhou announced that Shen Yang, a top endocrinologist in Los Angeles, had joined its medical...",
+   "content": "With more scientists and experts leaving the United States for China this year, we have put together 15 of them whose stories resonated with our readers. If you would like to see more of our reporting, please consider subscribing.\n1. Top Los Angeles diabetes doctor Shen Yang joins China’s Westlake University\nTop American doctors are now relocating to China. On July 21, Westlake University in Hangzhou announced that Shen Yang, a top endocrinologist in Los Angeles, had joined its medical...",
+   "published_at": "2026-12-21T03:20:08+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964709+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/news/china/science/article/3377402/15-scientists-and-experts-who-left-united-states-pursue-careers-china-2026",
+     "title": "15 scientists and experts who left the United States to pursue careers in China in 2026",
+     "published_at": "2026-12-21T03:20:08+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "OTHER-1",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "With more scientists and experts leaving the United States for China this year, we have put together 15 of them whose stories resonated wit…",
+   "ai_summary_raw": "With more scientists and experts leaving the United States for China this year, we have put together 15 of them whose stories resonated wit…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "af91aad58c6d",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Malaysia’s Barisan Nasional quits PM Anwar’s government",
+   "url": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government",
+   "summary": "Malaysia’s Umno-led Barisan Nasional (BN) coalition announced on Monday that it was ⁠withdrawing support from Prime Minister Anwar Ibrahim’s government, with all its ministers and deputy ministers set to resign their cabinet positions.\nIts chairman, Deputy Prime Minister Ahmad Zahid Hamidi, said the United Malays National Organisation had consistently called for the immediate dissolution of parliament to seek a fresh mandate from voters.\n“Umno and BN announced that they no longer support the...",
+   "content": "Malaysia’s Umno-led Barisan Nasional (BN) coalition announced on Monday that it was ⁠withdrawing support from Prime Minister Anwar Ibrahim’s government, with all its ministers and deputy ministers set to resign their cabinet positions.\nIts chairman, Deputy Prime Minister Ahmad Zahid Hamidi, said the United Malays National Organisation had consistently called for the immediate dissolution of parliament to seek a fresh mandate from voters.\n“Umno and BN announced that they no longer support the...",
+   "published_at": "2026-12-21T02:37:28+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964741+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/week-asia/politics/article/3378790/malaysias-barisan-nasional-quits-pm-anwars-government",
+     "title": "Malaysia’s Barisan Nasional quits PM Anwar’s government",
+     "published_at": "2026-12-21T02:37:28+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "OTHER-1",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "Malaysia’s Umno-led Barisan Nasional (BN) coalition announced on Monday that it was ⁠withdrawing support from Prime Minister Anwar Ibrahim’…",
+   "ai_summary_raw": "Malaysia’s Umno-led Barisan Nasional (BN) coalition announced on Monday that it was ⁠withdrawing support from Prime Minister Anwar Ibrahim’…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "dfe9522b43f1",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
+   "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed",
+   "summary": "We have put together stories from our coverage last weekend to help you stay informed about news across Asia and beyond. If you would like to see more of our reporting, please consider subscribing.\n1. Chinese researcher uses OpenAI to crack encryption maths before being banned\n\nA Chinese researcher at Tsinghua University says he used OpenAI’s latest artificial intelligence model to develop a new method for tackling the mathematics that secures web connections and bitcoin transactions – all in...",
+   "content": "We have put together stories from our coverage last weekend to help you stay informed about news across Asia and beyond. If you would like to see more of our reporting, please consider subscribing.\n1. Chinese researcher uses OpenAI to crack encryption maths before being banned\n\nA Chinese researcher at Tsinghua University says he used OpenAI’s latest artificial intelligence model to develop a new method for tackling the mathematics that secures web connections and bitcoin transactions – all in...",
+   "published_at": "2026-12-21T02:30:04+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964774+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/news/world/article/3378786/chinese-researcher-cracks-bitcoin-maths-eileen-gus-milestone-5-weekend-reads-you-missed",
+     "title": "Chinese researcher cracks bitcoin maths; Eileen Gu’s milestone: 5 weekend reads you missed",
+     "published_at": "2026-12-21T02:30:04+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "OTHER-1",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "We have put together stories from our coverage last weekend to help you stay informed about news across Asia and beyond.",
+   "ai_summary_raw": "We have put together stories from our coverage last weekend to help you stay informed about news across Asia and beyond.",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "09ce41e1d6d9",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Russian, Chinese scientists exchange fire over milestone superconductor material discovery",
+   "url": "https://www.scmp.com/news/china/science/article/3378789/russian-chinese-scientists-exchange-fire-over-milestone-superconductor-material-discovery",
+   "summary": "A Beijing-based Russian physicist said this week’s new world record in near room-temperature superconductivity only confirmed what his team glimpsed first, a claim the two Chinese teams behind the feat have firmly pushed back on.\nDmitrii Semenok, an associate staff scientist at the Centre for High Pressure Science and Technology Advanced Research, said his group had seen a sudden drop in electrical resistance at about 1 degree Celsius (33.8 degrees Fahrenheit) in a mix of lanthanum, scandium and...",
+   "content": "A Beijing-based Russian physicist said this week’s new world record in near room-temperature superconductivity only confirmed what his team glimpsed first, a claim the two Chinese teams behind the feat have firmly pushed back on.\nDmitrii Semenok, an associate staff scientist at the Centre for High Pressure Science and Technology Advanced Research, said his group had seen a sudden drop in electrical resistance at about 1 degree Celsius (33.8 degrees Fahrenheit) in a mix of lanthanum, scandium and...",
+   "published_at": "2026-12-21T02:29:19+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964807+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/news/china/science/article/3378789/russian-chinese-scientists-exchange-fire-over-milestone-superconductor-material-discovery",
+     "title": "Russian, Chinese scientists exchange fire over milestone superconductor material discovery",
+     "published_at": "2026-12-21T02:29:19+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "OTHER-1",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.8,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "A Beijing-based Russian physicist said this week’s new world record in near room-temperature superconductivity only confirmed what his team…",
+   "ai_summary_raw": "A Beijing-based Russian physicist said this week’s new world record in near room-temperature superconductivity only confirmed what his team…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "8d1143c99576",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "9.5 degrees Celsius in Hong Kong on Monday, coldest day so far this winter",
+   "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378788/95-degrees-celsius-hong-kong-monday-morning-coldest-so-far-winter",
+   "summary": "Hong Kong has recorded its coldest day of the winter so far, with the temperature dipping to 9.5 degrees Celsius (49 Fahrenheit) in the city centre and even further in certain parts of the New Territories and on higher ground.\nThe Observatory said on Monday that an intense winter monsoon was affecting the coast of Guangdong, with the temperature at its Tsim Sha Tsui headquarters dropping to its lowest so far this winter.\n“Locally, the minimum temperature recorded at the Observatory was 9.5...",
+   "content": "Hong Kong has recorded its coldest day of the winter so far, with the temperature dipping to 9.5 degrees Celsius (49 Fahrenheit) in the city centre and even further in certain parts of the New Territories and on higher ground.\nThe Observatory said on Monday that an intense winter monsoon was affecting the coast of Guangdong, with the temperature at its Tsim Sha Tsui headquarters dropping to its lowest so far this winter.\n“Locally, the minimum temperature recorded at the Observatory was 9.5...",
+   "published_at": "2026-12-21T02:19:55+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964844+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378788/95-degrees-celsius-hong-kong-monday-morning-coldest-so-far-winter",
+     "title": "9.5 degrees Celsius in Hong Kong on Monday, coldest day so far this winter",
+     "published_at": "2026-12-21T02:19:55+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "OTHER-1",
+   "market_primary": "M-HK",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "Hong Kong has recorded its coldest day of the winter so far, with the temperature dipping to 9.",
+   "ai_summary_raw": "Hong Kong has recorded its coldest day of the winter so far, with the temperature dipping to 9.",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "86a6c6a52426",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "China teachers removed from posts after filming, scolding student for taking extra rice",
+   "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378775/china-teachers-removed-posts-after-filming-scolding-student-taking-extra-rice",
+   "summary": "Three teachers at a secondary school in central China have been reassigned to another school after harshly criticising a student in public for taking two bowls of rice, leaving him in tears and trembling.\nOn December 3, a male student in Grade Two at Huaxian County No. 4 High School in Henan province took two bowls of rice at once in the school canteen.\nUnder the school’s lunch rules, each student is allocated one set meal and may take an additional bowl of rice only after finishing the first,...",
+   "content": "Three teachers at a secondary school in central China have been reassigned to another school after harshly criticising a student in public for taking two bowls of rice, leaving him in tears and trembling.\nOn December 3, a male student in Grade Two at Huaxian County No. 4 High School in Henan province took two bowls of rice at once in the school canteen.\nUnder the school’s lunch rules, each student is allocated one set meal and may take an additional bowl of rice only after finishing the first,...",
+   "published_at": "2026-12-21T02:00:12+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964877+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/news/people-culture/trending-china/article/3378775/china-teachers-removed-posts-after-filming-scolding-student-taking-extra-rice",
+     "title": "China teachers removed from posts after filming, scolding student for taking extra rice",
+     "published_at": "2026-12-21T02:00:12+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "OTHER-1",
+   "market_primary": "M-A",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "Three teachers at a secondary school in central China have been reassigned to another school after harshly criticising a student in public …",
+   "ai_summary_raw": "Three teachers at a secondary school in central China have been reassigned to another school after harshly criticising a student in public …",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "01b08c4898e6",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+   "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last",
+   "summary": "When Bonnie Chan Yiting took the helm at Hong Kong Exchanges and Clearing (HKEX) in March 2024, her task was to bring companies back to the city’s stock market.\nAs she prepares to begin a second term as CEO this coming March, she faces a harder one – persuading global investors to stay.\nOn paper, Hong Kong’s initial public offering (IPO) market is roaring back, on course to raise more than HK$410 billion (US$52.33 billion) across over 130 deals this year – its biggest tally since 2010 and second...",
+   "content": "When Bonnie Chan Yiting took the helm at Hong Kong Exchanges and Clearing (HKEX) in March 2024, her task was to bring companies back to the city’s stock market.\nAs she prepares to begin a second term as CEO this coming March, she faces a harder one – persuading global investors to stay.\nOn paper, Hong Kong’s initial public offering (IPO) market is roaring back, on course to raise more than HK$410 billion (US$52.33 billion) across over 130 deals this year – its biggest tally since 2010 and second...",
+   "published_at": "2026-12-21T02:00:10+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964910+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378751/hong-kongs-ipo-boom-back-can-hkex-make-it-last",
+     "title": "Hong Kong’s IPO boom is back. Can HKEX make it last?",
+     "published_at": "2026-12-21T02:00:10+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "INV-EXIT",
+   "market_primary": "M-HK",
+   "market_related": [],
+   "content_type": "opinion",
+   "classify_confidence": 0.85,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 0,
+   "importance_level": "opinion",
+   "event_type": "观点评论",
+   "ai_summary": "When Bonnie Chan Yiting took the helm at Hong Kong Exchanges and Clearing (HKEX) in March 2024, her task was to bring companies back to the…",
+   "ai_summary_raw": "When Bonnie Chan Yiting took the helm at Hong Kong Exchanges and Clearing (HKEX) in March 2024, her task was to bring companies back to the…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "6edb6c658145",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
+   "url": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts",
+   "summary": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts, a senior official has said.\nHan Wenxiu, deputy director of the Central Financial and Economic Affairs Commission’s general office, made the pledge during an economic forum in Beijing on Sunday.\n“China will implement a more proactive and effective fiscal policy,” Han said, according to state broadcaster CCTV.\nHe added that...",
+   "content": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts, a senior official has said.\nHan Wenxiu, deputy director of the Central Financial and Economic Affairs Commission’s general office, made the pledge during an economic forum in Beijing on Sunday.\n“China will implement a more proactive and effective fiscal policy,” Han said, according to state broadcaster CCTV.\nHe added that...",
+   "published_at": "2026-12-21T01:00:10+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964943+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts",
+     "title": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
+     "published_at": "2026-12-21T01:00:10+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "MAC-FP",
+   "market_primary": "M-A",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.85,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increase…",
+   "ai_summary_raw": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increase…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "53b50c02e22b",
+   "source_id": "techcrunch",
+   "source_name": "TechCrunch",
+   "source_level": "D",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "content": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "published_at": "2026-12-21T01:00:00+00:00",
+   "fetched_at": "2026-12-21T13:27:21.943567+08:00",
+   "date_assumed": false,
+   "thin": true,
+   "sources": [
+    {
+     "id": "techcrunch",
+     "name": "TechCrunch",
+     "level": "D",
+     "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+     "published_at": "2026-12-21T01:00:00+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-VC"
+   ],
+   "track_id": "TEC-AI",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.8,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 43,
+   "importance_level": "normal",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": true
+   },
+   "ai_summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "ai_summary_raw": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "83422a10491e",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+   "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
+   "summary": "WeDoctor, a digital healthcare platform backed by Tencent Holdings Ltd, is considering reviving its plans for a Hong Kong initial public offering (IPO) that may take place in the second half of next year, according to sources with knowledge of the matter.\nThe Hangzhou-based company could raise as much as US$1 billion in the share sale, the sources said, asking not to be identified due to the sensitivity of the topic.\nWeDoctor has brought on a new line-up of advisers – including newly appointed...",
+   "content": "WeDoctor, a digital healthcare platform backed by Tencent Holdings Ltd, is considering reviving its plans for a Hong Kong initial public offering (IPO) that may take place in the second half of next year, according to sources with knowledge of the matter.\nThe Hangzhou-based company could raise as much as US$1 billion in the share sale, the sources said, asking not to be identified due to the sensitivity of the topic.\nWeDoctor has brought on a new line-up of advisers – including newly appointed...",
+   "published_at": "2026-12-21T00:31:22+00:00",
+   "fetched_at": "2026-12-21T13:27:21.964977+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/business/banking-finance/article/3378784/tencent-backed-wedoctor-revive-hong-kong-ipo-plan-could-raise-us1-billion-sources",
+     "title": "Tencent-backed WeDoctor to revive Hong Kong IPO plan, could raise US$1 billion: sources",
+     "published_at": "2026-12-21T00:31:22+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "INV-EXIT",
+   "market_primary": "M-HK",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.95,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 47,
+   "importance_level": "normal",
+   "event_type": "资本动作",
+   "score_detail": {
+    "source": 12,
+    "event": 20,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "WeDoctor, a digital healthcare platform backed by Tencent Holdings Ltd, is considering reviving its plans for a Hong Kong initial public of…",
+   "ai_summary_raw": "WeDoctor, a digital healthcare platform backed by Tencent Holdings Ltd, is considering reviving its plans for a Hong Kong initial public of…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "c96339e548e5",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Hong Kong must keep distinct edge while pitching bay area ambitions: AmCham head",
+   "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378765/hong-kong-must-keep-distinct-edge-while-pitching-bay-area-ambitions-amcham-head",
+   "summary": "Hong Kong should be “conscious” about how it promotes emerging opportunities in the Greater Bay Area and Northern Metropolis as the city navigates international perceptions and “cloudy” US-China relations, the outgoing president of the American Chamber of Commerce in the financial hub has said.\nAs he prepared to step down from the post at the end of the year, Eden Woon said Hong Kong had always managed to weather the ups and downs of US-China relations but the city should do more to “bolster”...",
+   "content": "Hong Kong should be “conscious” about how it promotes emerging opportunities in the Greater Bay Area and Northern Metropolis as the city navigates international perceptions and “cloudy” US-China relations, the outgoing president of the American Chamber of Commerce in the financial hub has said.\nAs he prepared to step down from the post at the end of the year, Eden Woon said Hong Kong had always managed to weather the ups and downs of US-China relations but the city should do more to “bolster”...",
+   "published_at": "2026-12-21T00:30:10+00:00",
+   "fetched_at": "2026-12-21T13:27:21.965012+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378765/hong-kong-must-keep-distinct-edge-while-pitching-bay-area-ambitions-amcham-head",
+     "title": "Hong Kong must keep distinct edge while pitching bay area ambitions: AmCham head",
+     "published_at": "2026-12-21T00:30:10+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "OTHER-1",
+   "market_primary": "M-HK",
+   "market_related": [],
+   "content_type": "opinion",
+   "classify_confidence": 0.8,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 0,
+   "importance_level": "opinion",
+   "event_type": "观点评论",
+   "ai_summary": "Hong Kong should be “conscious” about how it promotes emerging opportunities in the Greater Bay Area and Northern Metropolis as the city na…",
+   "ai_summary_raw": "Hong Kong should be “conscious” about how it promotes emerging opportunities in the Greater Bay Area and Northern Metropolis as the city na…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "f8f8e14617ed",
+   "source_id": "techmeme",
+   "source_name": "Techmeme",
+   "source_level": "D",
+   "title": "SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 (Will Maddox/Axios)",
+   "url": "https://www.techmeme.com/261221/p2#a261221p2",
+   "summary": "Will Maddox / Axios:\n\nSuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 &mdash; SuperDial raised $38.5 million in Series B funding to scale its AI voice agents across insurers and providers, CEO Sam Schwager tells Axios Pro exclusively.",
+   "content": "Will Maddox / Axios:\n\nSuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 &mdash; SuperDial raised $38.5 million in Series B funding to scale its AI voice agents across insurers and providers, CEO Sam Schwager tells Axios Pro exclusively.",
+   "published_at": "2026-12-21T00:25:01-05:00",
+   "fetched_at": "2026-12-21T13:27:23.436433+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "techmeme",
+     "name": "Techmeme",
+     "level": "D",
+     "url": "https://www.techmeme.com/261221/p2#a261221p2",
+     "title": "SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 (Will Maddox/Axios)",
+     "published_at": "2026-12-21T00:25:01-05:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "LLM"
+   ],
+   "track_id": "INV-VC",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.95,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "Will Maddox / Axios:\n\nSuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised …",
+   "ai_summary_raw": "Will Maddox / Axios:\n\nSuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised …",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "d46e6b1f5ec1",
+   "source_id": "techmeme",
+   "source_name": "Techmeme",
+   "source_level": "D",
+   "title": "Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more (Felix Ng/Cointelegraph)",
+   "url": "https://www.techmeme.com/261221/p1#a261221p1",
+   "summary": "Felix Ng / Cointelegraph:\n\nSatya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more &mdash; Cointelegraph is committed to independent, transparent journalism. This news article is produced in accordance …",
+   "content": "Felix Ng / Cointelegraph:\n\nSatya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more &mdash; Cointelegraph is committed to independent, transparent journalism. This news article is produced in accordance …",
+   "published_at": "2026-12-21T00:01:34-05:00",
+   "fetched_at": "2026-12-21T13:27:23.436480+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "techmeme",
+     "name": "Techmeme",
+     "level": "D",
+     "url": "https://www.techmeme.com/261221/p1#a261221p1",
+     "title": "Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more (Felix Ng/Cointelegraph)",
+     "published_at": "2026-12-21T00:01:34-05:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "LLM"
+   ],
+   "track_id": "TEC-SEC",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "opinion",
+   "classify_confidence": 0.9,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 0,
+   "importance_level": "opinion",
+   "event_type": "观点评论",
+   "ai_summary": "Felix Ng / Cointelegraph:\n\nSatya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced A…",
+   "ai_summary_raw": "Felix Ng / Cointelegraph:\n\nSatya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced A…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "5451b80f8942",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Retail sales contract across tech hubs in China as economy diverges, lay-off fears mount",
+   "url": "https://www.scmp.com/economy/china-economy/article/3378767/retail-sales-contract-across-tech-hubs-china-economy-diverges-lay-fears-mount",
+   "summary": "China’s leading tech hubs, with clusters of major tech firms and growing AI industries, are seeing weakening retail sales as wealth gains from the hi-tech sector remain concentrated among well-paid workers, while fears of AI-driven lay-offs weigh on ordinary employees, analysts and consumers say.\nConsumer spending in eight of China’s most technologically advanced cities remains weak, according to investment bank Nomura. The bank said wealth gains in these so-called smart cities had largely gone...",
+   "content": "China’s leading tech hubs, with clusters of major tech firms and growing AI industries, are seeing weakening retail sales as wealth gains from the hi-tech sector remain concentrated among well-paid workers, while fears of AI-driven lay-offs weigh on ordinary employees, analysts and consumers say.\nConsumer spending in eight of China’s most technologically advanced cities remains weak, according to investment bank Nomura. The bank said wealth gains in these so-called smart cities had largely gone...",
+   "published_at": "2026-12-21T00:00:18+00:00",
+   "fetched_at": "2026-12-21T13:27:21.965045+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/economy/china-economy/article/3378767/retail-sales-contract-across-tech-hubs-china-economy-diverges-lay-fears-mount",
+     "title": "Retail sales contract across tech hubs in China as economy diverges, lay-off fears mount",
+     "published_at": "2026-12-21T00:00:18+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "MAC-DATA",
+   "market_primary": "M-A",
+   "market_related": [],
+   "content_type": "fact",
+   "classify_confidence": 0.85,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 37,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 12,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 10,
+    "focus_boost": false
+   },
+   "ai_summary": "China’s leading tech hubs, with clusters of major tech firms and growing AI industries, are seeing weakening retail sales as wealth gains f…",
+   "ai_summary_raw": "China’s leading tech hubs, with clusters of major tech firms and growing AI industries, are seeing weakening retail sales as wealth gains f…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  },
+  {
+   "id": "3f118a7394ab",
+   "source_id": "scmp",
+   "source_name": "南华早报",
+   "source_level": "D",
+   "title": "Time to act: can Singapore get Asean trading with itself?",
+   "url": "https://www.scmp.com/week-asia/politics/article/3378630/time-act-can-singapore-get-asean-trading-itself",
+   "summary": "Southeast Asia’s economies closed the year by signing a digital pact and concluding talks on a Canadian trade deal, proving the bloc can still strike agreements even as global commerce fractures.\nYet as Singapore takes the Asean helm from the Philippines on January 1 – the start of the bloc’s 60th anniversary year – US tariffs, energy shocks from the Iran war and Washington’s curbs on AI chips threaten to expose the limits of regional unity.\nTo avoid being squeezed between superpowers and...",
+   "content": "Southeast Asia’s economies closed the year by signing a digital pact and concluding talks on a Canadian trade deal, proving the bloc can still strike agreements even as global commerce fractures.\nYet as Singapore takes the Asean helm from the Philippines on January 1 – the start of the bloc’s 60th anniversary year – US tariffs, energy shocks from the Iran war and Washington’s curbs on AI chips threaten to expose the limits of regional unity.\nTo avoid being squeezed between superpowers and...",
+   "published_at": "2026-12-21T00:00:14+00:00",
+   "fetched_at": "2026-12-21T13:27:21.965077+08:00",
+   "date_assumed": false,
+   "thin": false,
+   "sources": [
+    {
+     "id": "scmp",
+     "name": "南华早报",
+     "level": "D",
+     "url": "https://www.scmp.com/week-asia/politics/article/3378630/time-act-can-singapore-get-asean-trading-itself",
+     "title": "Time to act: can Singapore get Asean trading with itself?",
+     "published_at": "2026-12-21T00:00:14+00:00"
+    }
+   ],
+   "source_count": 1,
+   "tracks_hint": [
+    "TEC-AI",
+    "INV-EXIT"
+   ],
+   "track_id": "MAC-TRADE",
+   "market_primary": "M-GL",
+   "market_related": [],
+   "content_type": "opinion",
+   "classify_confidence": 0.8,
+   "classify_method": "llm",
+   "status": "published",
+   "importance_score": 0,
+   "importance_level": "opinion",
+   "event_type": "观点评论",
+   "ai_summary": "Southeast Asia’s economies closed the year by signing a digital pact and concluding talks on a Canadian trade deal, proving the bloc can st…",
+   "ai_summary_raw": "Southeast Asia’s economies closed the year by signing a digital pact and concluding talks on a Canadian trade deal, proving the bloc can st…",
+   "summary_method": "first_sentence",
+   "audit": {
+    "pass": true,
+    "issues": [],
+    "note": "原文首句，不经模型"
+   },
+   "week_key": "2026-W52"
+  }
+ ]
+}
