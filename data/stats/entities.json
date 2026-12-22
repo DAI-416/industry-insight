@@ -1,38 +1,46 @@
 [
  {
   "name": "OpenAI",
-  "count": 22
- },
- {
-  "name": "GPT",
-  "count": 20
+  "count": 26
  },
  {
   "name": "Anthropic",
-  "count": 19
+  "count": 23
+ },
+ {
+  "name": "GPT",
+  "count": 22
  },
  {
   "name": "Claude",
-  "count": 18
+  "count": 19
  },
  {
   "name": "Trump",
-  "count": 13
+  "count": 15
  },
  {
   "name": "Bloomberg",
-  "count": 9
+  "count": 13
  },
  {
-  "name": "Opus",
-  "count": 9
- },
- {
-  "name": "GPT-Ada",
-  "count": 8
+  "name": "Nvidia",
+  "count": 11
  },
  {
   "name": "York",
+  "count": 10
+ },
+ {
+  "name": "Opus",
+  "count": 10
+ },
+ {
+  "name": "Sources",
+  "count": 8
+ },
+ {
+  "name": "GPT-Ada",
   "count": 8
  },
  {
@@ -40,11 +48,19 @@
   "count": 7
  },
  {
+  "name": "Amazon",
+  "count": 7
+ },
+ {
   "name": "Google",
   "count": 7
  },
  {
-  "name": "Nvidia",
+  "name": "Donald",
+  "count": 7
+ },
+ {
+  "name": "Financial",
   "count": 7
  },
  {
@@ -56,7 +72,7 @@
   "count": 6
  },
  {
-  "name": "Amazon",
+  "name": "网络安全",
   "count": 6
  },
  {
@@ -64,23 +80,23 @@
   "count": 6
  },
  {
-  "name": "Donald",
+  "name": "Musk",
   "count": 6
  },
  {
-  "name": "Sources",
+  "name": "Elon",
   "count": 6
  },
  {
-  "name": "Financial",
+  "name": "Huang",
   "count": 6
  },
  {
-  "name": "半导体",
-  "count": 5
+  "name": "Congress",
+  "count": 6
  },
  {
-  "name": "网络安全",
+  "name": "首席",
   "count": 5
  },
  {
@@ -88,11 +104,7 @@
   "count": 5
  },
  {
-  "name": "Musk",
-  "count": 5
- },
- {
-  "name": "Elon",
+  "name": "SpaceX",
   "count": 5
  },
  {
@@ -104,11 +116,19 @@
   "count": 5
  },
  {
-  "name": "Congress",
+  "name": "Jensen",
   "count": 5
  },
  {
   "name": "Agent",
+  "count": 4
+ },
+ {
+  "name": "Washington",
+  "count": 4
+ },
+ {
+  "name": "Russian",
   "count": 4
  },
  {
@@ -128,35 +148,15 @@
   "count": 4
  },
  {
-  "name": "算力",
+  "name": "GPT-6.3",
   "count": 4
  },
  {
-  "name": "首席",
+  "name": "半导体",
   "count": 4
  },
  {
   "name": "EMBA",
-  "count": 4
- },
- {
-  "name": "Instinct",
-  "count": 4
- },
- {
-  "name": "Plus",
-  "count": 4
- },
- {
-  "name": "SCMP",
-  "count": 4
- },
- {
-  "name": "Sonnet",
-  "count": 4
- },
- {
-  "name": "Huang",
   "count": 4
  }
 ]
