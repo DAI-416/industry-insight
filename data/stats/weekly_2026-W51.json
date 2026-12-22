@@ -1,27 +1,27 @@
 {
  "week_key": "2026-W51",
- "generated_at": "2026-12-22T14:41:32+08:00",
+ "generated_at": "2026-12-23T00:45:09+08:00",
  "total": 1381,
- "fact_count": 1189,
- "opinion_count": 192,
+ "fact_count": 1185,
+ "opinion_count": 196,
  "track_activity": [
   {
    "track_id": "TEC-AI",
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 177,
-   "opinion_count": 16,
-   "score": 5521.2
+   "count": 169,
+   "opinion_count": 18,
+   "score": 5293.0
   },
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 100,
-   "opinion_count": 9,
-   "score": 3128.8
+   "count": 103,
+   "opinion_count": 10,
+   "score": 3214.0
   },
   {
    "track_id": "MAC-TRADE",
@@ -55,9 +55,9 @@
    "name": "云计算与软件",
    "domain": "tech",
    "is_focus": false,
-   "count": 55,
-   "opinion_count": 3,
-   "score": 1441.6
+   "count": 57,
+   "opinion_count": 2,
+   "score": 1487.4
   },
   {
    "track_id": "INV-FLOW",
@@ -118,18 +118,9 @@
    "name": "增长与景气数据",
    "domain": "macro",
    "is_focus": false,
-   "count": 24,
+   "count": 23,
    "opinion_count": 5,
-   "score": 921.6
-  },
-  {
-   "track_id": "MAC-MP",
-   "name": "货币政策与利率",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 20,
-   "opinion_count": 10,
-   "score": 844.4
+   "score": 892.4
   },
   {
    "track_id": "TEC-SEMI",
@@ -139,6 +130,15 @@
    "count": 22,
    "opinion_count": 3,
    "score": 814.6
+  },
+  {
+   "track_id": "MAC-MP",
+   "name": "货币政策与利率",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 19,
+   "opinion_count": 10,
+   "score": 813.4
   },
   {
    "track_id": "MAC-FP",
@@ -156,25 +156,25 @@
    "is_focus": true,
    "count": 14,
    "opinion_count": 4,
-   "score": 512.0
+   "score": 509.6
   },
   {
    "track_id": "INV-POLICY",
    "name": "投资政策与监管",
    "domain": "investment",
    "is_focus": false,
-   "count": 14,
+   "count": 15,
    "opinion_count": 0,
-   "score": 468.8
+   "score": 499.8
   },
   {
    "track_id": "MAC-CMD",
    "name": "大宗商品与能源",
    "domain": "macro",
    "is_focus": false,
-   "count": 13,
+   "count": 14,
    "opinion_count": 4,
-   "score": 468.4
+   "score": 497.6
   },
   {
    "track_id": "MAC-PROP",
@@ -220,9 +220,9 @@
   "M-CN": 108
  },
  "importance_dist": {
-  "normal": 307,
+  "normal": 301,
   "critical": 59,
-  "low": 712,
+  "low": 714,
   "important": 111
  },
  "source_dist": {
@@ -368,11 +368,11 @@
    "count": 13
   },
   {
-   "name": "Liang",
+   "name": "Jacky",
    "count": 13
   },
   {
-   "name": "Jacky",
+   "name": "Liang",
    "count": 13
   },
   {
@@ -404,7 +404,7 @@
    "count": 11
   }
  ],
- "total_score": 28463.8,
- "other_count": 270,
- "other_opinion_count": 25
+ "total_score": 28364.2,
+ "other_count": 269,
+ "other_opinion_count": 27
 }
