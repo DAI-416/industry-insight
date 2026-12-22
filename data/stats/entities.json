@@ -1,34 +1,62 @@
 [
  {
   "name": "OpenAI",
-  "count": 19
+  "count": 20
  },
  {
   "name": "GPT",
-  "count": 14
+  "count": 16
  },
  {
   "name": "Anthropic",
-  "count": 11
+  "count": 14
  },
  {
   "name": "Claude",
-  "count": 10
+  "count": 12
+ },
+ {
+  "name": "Trump",
+  "count": 11
+ },
+ {
+  "name": "Opus",
+  "count": 8
  },
  {
   "name": "GPT-Ada",
-  "count": 8
+  "count": 7
+ },
+ {
+  "name": "York",
+  "count": 7
+ },
+ {
+  "name": "Christmas",
+  "count": 6
  },
  {
   "name": "IPO",
   "count": 5
  },
  {
-  "name": "Trump",
+  "name": "网络安全",
   "count": 5
  },
  {
-  "name": "Opus",
+  "name": "Google",
+  "count": 5
+ },
+ {
+  "name": "Donald",
+  "count": 5
+ },
+ {
+  "name": "Elon",
+  "count": 5
+ },
+ {
+  "name": "Musk",
   "count": 5
  },
  {
@@ -40,7 +68,19 @@
   "count": 4
  },
  {
-  "name": "网络安全",
+  "name": "芯片",
+  "count": 4
+ },
+ {
+  "name": "首席",
+  "count": 4
+ },
+ {
+  "name": "ETF",
+  "count": 4
+ },
+ {
+  "name": "EMBA",
   "count": 4
  },
  {
@@ -48,23 +88,51 @@
   "count": 4
  },
  {
-  "name": "Google",
+  "name": "Sources",
   "count": 4
  },
  {
-  "name": "York",
+  "name": "Bloomberg",
   "count": 4
  },
  {
-  "name": "Elon",
+  "name": "Nvidia",
   "count": 4
  },
  {
-  "name": "Musk",
+  "name": "Financial",
   "count": 4
+ },
+ {
+  "name": "Sonnet",
+  "count": 4
+ },
+ {
+  "name": "Congress",
+  "count": 4
+ },
+ {
+  "name": "Agent",
+  "count": 3
+ },
+ {
+  "name": "Prime",
+  "count": 3
+ },
+ {
+  "name": "Washington",
+  "count": 3
  },
  {
   "name": "When",
+  "count": 3
+ },
+ {
+  "name": "大模型",
+  "count": 3
+ },
+ {
+  "name": "算力",
   "count": 3
  },
  {
@@ -72,15 +140,11 @@
   "count": 3
  },
  {
-  "name": "芯片",
+  "name": "GPT-6.3",
   "count": 3
  },
  {
-  "name": "ETF",
-  "count": 3
- },
- {
-  "name": "EMBA",
+  "name": "半导体",
   "count": 3
  },
  {
@@ -92,71 +156,7 @@
   "count": 3
  },
  {
-  "name": "Bloomberg",
+  "name": "Australia",
   "count": 3
- },
- {
-  "name": "Nvidia",
-  "count": 3
- },
- {
-  "name": "Microsoft",
-  "count": 3
- },
- {
-  "name": "Senate",
-  "count": 3
- },
- {
-  "name": "TechCrunch",
-  "count": 3
- },
- {
-  "name": "Sonnet",
-  "count": 3
- },
- {
-  "name": "Prime",
-  "count": 2
- },
- {
-  "name": "Washington",
-  "count": 2
- },
- {
-  "name": "Russian",
-  "count": 2
- },
- {
-  "name": "Three",
-  "count": 2
- },
- {
-  "name": "Greater",
-  "count": 2
- },
- {
-  "name": "Series",
-  "count": 2
- },
- {
-  "name": "Axios",
-  "count": 2
- },
- {
-  "name": "Satya",
-  "count": 2
- },
- {
-  "name": "Nadella",
-  "count": 2
- },
- {
-  "name": "大模型",
-  "count": 2
- },
- {
-  "name": "算力",
-  "count": 2
  }
 ]
