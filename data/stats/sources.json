@@ -1,27 +1,27 @@
 [
  {
   "name": "南华早报",
-  "count": 1570
+  "count": 1579
  },
  {
   "name": "华尔街见闻",
-  "count": 1133
+  "count": 1142
  },
  {
   "name": "Techmeme",
-  "count": 634
+  "count": 643
  },
  {
   "name": "TechCrunch",
-  "count": 330
+  "count": 336
  },
  {
   "name": "The Verge",
-  "count": 277
+  "count": 286
  },
  {
   "name": "The Decoder",
-  "count": 201
+  "count": 204
  },
  {
   "name": "虎嗅",
@@ -33,10 +33,10 @@
  },
  {
   "name": "MIT 科技评论",
-  "count": 60
+  "count": 63
  },
  {
   "name": "OpenAI 官方博客",
-  "count": 59
+  "count": 60
  }
 ]

@@ -1,27 +1,27 @@
 {
  "week_key": "2026-W51",
- "generated_at": "2026-12-23T21:42:24+08:00",
+ "generated_at": "2026-12-24T04:41:13+08:00",
  "total": 1381,
- "fact_count": 1190,
- "opinion_count": 191,
+ "fact_count": 1187,
+ "opinion_count": 194,
  "track_activity": [
   {
    "track_id": "TEC-AI",
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 175,
-   "opinion_count": 18,
-   "score": 5461.0
+   "count": 178,
+   "opinion_count": 15,
+   "score": 5534.8
   },
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 98,
+   "count": 97,
    "opinion_count": 8,
-   "score": 3068.6
+   "score": 3044.8
   },
   {
    "track_id": "MAC-TRADE",
@@ -37,9 +37,9 @@
    "name": "网络安全",
    "domain": "tech",
    "is_focus": false,
-   "count": 57,
+   "count": 55,
    "opinion_count": 8,
-   "score": 1557.6
+   "score": 1507.0
   },
   {
    "track_id": "INV-VC",
@@ -55,9 +55,9 @@
    "name": "云计算与软件",
    "domain": "tech",
    "is_focus": false,
-   "count": 57,
+   "count": 56,
    "opinion_count": 2,
-   "score": 1476.0
+   "score": 1457.0
   },
   {
    "track_id": "INV-FLOW",
@@ -91,9 +91,9 @@
    "name": "消费电子与智能硬件",
    "domain": "tech",
    "is_focus": false,
-   "count": 46,
+   "count": 45,
    "opinion_count": 5,
-   "score": 1240.6
+   "score": 1214.4
   },
   {
    "track_id": "INV-EXIT",
@@ -150,15 +150,6 @@
    "score": 545.0
   },
   {
-   "track_id": "MAC-CMD",
-   "name": "大宗商品与能源",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 15,
-   "opinion_count": 4,
-   "score": 523.8
-  },
-  {
    "track_id": "TEC-ROBO",
    "name": "人形机器人与具身智能",
    "domain": "tech",
@@ -172,9 +163,18 @@
    "name": "投资政策与监管",
    "domain": "investment",
    "is_focus": false,
-   "count": 14,
+   "count": 15,
    "opinion_count": 0,
-   "score": 468.8
+   "score": 495.0
+  },
+  {
+   "track_id": "MAC-CMD",
+   "name": "大宗商品与能源",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 13,
+   "opinion_count": 4,
+   "score": 471.4
   },
   {
    "track_id": "MAC-PROP",
@@ -209,7 +209,7 @@
    "domain": "investment",
    "is_focus": false,
    "count": 0,
-   "opinion_count": 62,
+   "opinion_count": 65,
    "score": 0.0
   }
  ],
@@ -220,9 +220,9 @@
   "M-CN": 108
  },
  "importance_dist": {
-  "normal": 299,
+  "normal": 300,
   "critical": 59,
-  "low": 721,
+  "low": 717,
   "important": 111
  },
  "source_dist": {
@@ -404,7 +404,7 @@
    "count": 11
   }
  ],
- "total_score": 28424.2,
+ "total_score": 28352.2,
  "other_count": 271,
- "other_opinion_count": 25
+ "other_opinion_count": 28
 }
