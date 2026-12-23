@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W51",
- "generated_at": "2026-12-23T13:54:40+08:00",
+ "generated_at": "2026-12-23T21:42:24+08:00",
  "total": 1381,
  "fact_count": 1190,
  "opinion_count": 191,
@@ -10,18 +10,18 @@
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 170,
-   "opinion_count": 17,
-   "score": 5316.2
+   "count": 175,
+   "opinion_count": 18,
+   "score": 5461.0
   },
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 104,
+   "count": 98,
    "opinion_count": 8,
-   "score": 3236.6
+   "score": 3068.6
   },
   {
    "track_id": "MAC-TRADE",
@@ -37,18 +37,9 @@
    "name": "网络安全",
    "domain": "tech",
    "is_focus": false,
-   "count": 56,
+   "count": 57,
    "opinion_count": 8,
-   "score": 1533.2
-  },
-  {
-   "track_id": "TEC-CLOUD",
-   "name": "云计算与软件",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 58,
-   "opinion_count": 2,
-   "score": 1502.2
+   "score": 1557.6
   },
   {
    "track_id": "INV-VC",
@@ -58,6 +49,15 @@
    "count": 51,
    "opinion_count": 1,
    "score": 1492.2
+  },
+  {
+   "track_id": "TEC-CLOUD",
+   "name": "云计算与软件",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 57,
+   "opinion_count": 2,
+   "score": 1476.0
   },
   {
    "track_id": "INV-FLOW",
@@ -91,9 +91,9 @@
    "name": "消费电子与智能硬件",
    "domain": "tech",
    "is_focus": false,
-   "count": 45,
+   "count": 46,
    "opinion_count": 5,
-   "score": 1214.4
+   "score": 1240.6
   },
   {
    "track_id": "INV-EXIT",
@@ -209,7 +209,7 @@
    "domain": "investment",
    "is_focus": false,
    "count": 0,
-   "opinion_count": 63,
+   "opinion_count": 62,
    "score": 0.0
   }
  ],
@@ -368,11 +368,11 @@
    "count": 13
   },
   {
-   "name": "Jacky",
+   "name": "Liang",
    "count": 13
   },
   {
-   "name": "Liang",
+   "name": "Jacky",
    "count": 13
   },
   {
@@ -404,7 +404,7 @@
    "count": 11
   }
  ],
- "total_score": 28423.0,
+ "total_score": 28424.2,
  "other_count": 271,
  "other_opinion_count": 25
 }

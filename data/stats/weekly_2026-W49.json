@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W49",
- "generated_at": "2026-12-23T13:54:40+08:00",
+ "generated_at": "2026-12-23T21:42:24+08:00",
  "total": 1202,
  "fact_count": 1037,
  "opinion_count": 165,
@@ -388,11 +388,11 @@
    "count": 10
   },
   {
-   "name": "Agent",
+   "name": "智能体",
    "count": 9
   },
   {
-   "name": "智能体",
+   "name": "Agent",
    "count": 9
   },
   {
