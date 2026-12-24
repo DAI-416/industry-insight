@@ -1,15 +1,15 @@
 [
  {
   "name": "Anthropic",
-  "count": 36
+  "count": 37
+ },
+ {
+  "name": "OpenAI",
+  "count": 30
  },
  {
   "name": "GPT",
   "count": 29
- },
- {
-  "name": "OpenAI",
-  "count": 28
  },
  {
   "name": "Claude",
@@ -17,23 +17,27 @@
  },
  {
   "name": "Trump",
-  "count": 20
+  "count": 23
  },
  {
   "name": "Bloomberg",
-  "count": 17
+  "count": 18
+ },
+ {
+  "name": "芯片",
+  "count": 16
  },
  {
   "name": "Nvidia",
   "count": 16
  },
  {
-  "name": "芯片",
+  "name": "Sources",
   "count": 14
  },
  {
-  "name": "Sources",
-  "count": 14
+  "name": "IPO",
+  "count": 12
  },
  {
   "name": "Financial",
@@ -64,23 +68,23 @@
   "count": 11
  },
  {
-  "name": "IPO",
-  "count": 10
- },
- {
-  "name": "美联储",
-  "count": 10
- },
- {
   "name": "半导体",
-  "count": 9
+  "count": 10
+ },
+ {
+  "name": "Donald",
+  "count": 10
+ },
+ {
+  "name": "SpaceX",
+  "count": 10
  },
  {
   "name": "网络安全",
   "count": 9
  },
  {
-  "name": "加息",
+  "name": "美联储",
   "count": 9
  },
  {
@@ -92,11 +96,11 @@
   "count": 8
  },
  {
-  "name": "Google",
+  "name": "首席",
   "count": 8
  },
  {
-  "name": "Donald",
+  "name": "Google",
   "count": 8
  },
  {
@@ -104,11 +108,19 @@
   "count": 8
  },
  {
-  "name": "Russian",
+  "name": "Reuters",
+  "count": 8
+ },
+ {
+  "name": "加息",
+  "count": 8
+ },
+ {
+  "name": "Washington",
   "count": 7
  },
  {
-  "name": "首席",
+  "name": "Russian",
   "count": 7
  },
  {
@@ -120,7 +132,11 @@
   "count": 7
  },
  {
-  "name": "SpaceX",
+  "name": "Musk",
+  "count": 7
+ },
+ {
+  "name": "Elon",
   "count": 7
  },
  {
@@ -128,11 +144,11 @@
   "count": 7
  },
  {
-  "name": "Reuters",
+  "name": "Huang",
   "count": 7
  },
  {
-  "name": "Huang",
+  "name": "出口管制",
   "count": 7
  },
  {
@@ -140,23 +156,7 @@
   "count": 6
  },
  {
-  "name": "Washington",
-  "count": 6
- },
- {
   "name": "大模型",
-  "count": 6
- },
- {
-  "name": "估值",
-  "count": 6
- },
- {
-  "name": "上市",
-  "count": 6
- },
- {
-  "name": "ETF",
   "count": 6
  }
 ]
