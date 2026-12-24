@@ -1,27 +1,27 @@
 {
  "week_key": "2026-W51",
- "generated_at": "2026-12-24T09:25:48+08:00",
+ "generated_at": "2026-12-24T18:17:11+08:00",
  "total": 1381,
- "fact_count": 1189,
- "opinion_count": 192,
+ "fact_count": 1191,
+ "opinion_count": 190,
  "track_activity": [
   {
    "track_id": "TEC-AI",
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 179,
-   "opinion_count": 16,
-   "score": 5557.4
+   "count": 173,
+   "opinion_count": 15,
+   "score": 5387.0
   },
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 98,
-   "opinion_count": 8,
-   "score": 3073.4
+   "count": 103,
+   "opinion_count": 9,
+   "score": 3215.2
   },
   {
    "track_id": "MAC-TRADE",
@@ -37,9 +37,9 @@
    "name": "网络安全",
    "domain": "tech",
    "is_focus": false,
-   "count": 55,
+   "count": 57,
    "opinion_count": 8,
-   "score": 1508.8
+   "score": 1557.6
   },
   {
    "track_id": "INV-VC",
@@ -55,9 +55,9 @@
    "name": "云计算与软件",
    "domain": "tech",
    "is_focus": false,
-   "count": 56,
+   "count": 57,
    "opinion_count": 2,
-   "score": 1451.6
+   "score": 1477.8
   },
   {
    "track_id": "INV-FLOW",
@@ -91,9 +91,9 @@
    "name": "消费电子与智能硬件",
    "domain": "tech",
    "is_focus": false,
-   "count": 46,
+   "count": 45,
    "opinion_count": 5,
-   "score": 1240.6
+   "score": 1214.4
   },
   {
    "track_id": "INV-EXIT",
@@ -150,6 +150,15 @@
    "score": 545.0
   },
   {
+   "track_id": "MAC-CMD",
+   "name": "大宗商品与能源",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 15,
+   "opinion_count": 4,
+   "score": 523.8
+  },
+  {
    "track_id": "TEC-ROBO",
    "name": "人形机器人与具身智能",
    "domain": "tech",
@@ -157,15 +166,6 @@
    "count": 14,
    "opinion_count": 4,
    "score": 509.6
-  },
-  {
-   "track_id": "MAC-CMD",
-   "name": "大宗商品与能源",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 13,
-   "opinion_count": 4,
-   "score": 471.4
   },
   {
    "track_id": "INV-POLICY",
@@ -222,7 +222,7 @@
  "importance_dist": {
   "normal": 298,
   "critical": 59,
-  "low": 721,
+  "low": 723,
   "important": 111
  },
  "source_dist": {
@@ -404,7 +404,7 @@
    "count": 11
   }
  ],
- "total_score": 28399.8,
- "other_count": 271,
- "other_opinion_count": 27
+ "total_score": 28472.4,
+ "other_count": 270,
+ "other_opinion_count": 25
 }
