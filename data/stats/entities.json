@@ -1,19 +1,19 @@
 [
  {
   "name": "Anthropic",
-  "count": 45
+  "count": 46
  },
  {
   "name": "OpenAI",
   "count": 43
  },
  {
-  "name": "GPT",
-  "count": 37
+  "name": "Christmas",
+  "count": 42
  },
  {
-  "name": "Christmas",
-  "count": 36
+  "name": "GPT",
+  "count": 38
  },
  {
   "name": "Claude",
@@ -29,26 +29,38 @@
  },
  {
   "name": "Bloomberg",
-  "count": 22
+  "count": 23
  },
  {
   "name": "Nvidia",
   "count": 21
  },
  {
+  "name": "Financial",
+  "count": 19
+ },
+ {
   "name": "Sources",
   "count": 18
  },
  {
-  "name": "Financial",
+  "name": "算力",
   "count": 17
  },
  {
   "name": "IPO",
-  "count": 15
+  "count": 16
  },
  {
   "name": "数据中心",
+  "count": 16
+ },
+ {
+  "name": "Meta",
+  "count": 16
+ },
+ {
+  "name": "融资",
   "count": 15
  },
  {
@@ -60,19 +72,11 @@
   "count": 15
  },
  {
-  "name": "Meta",
-  "count": 15
- },
- {
-  "name": "融资",
-  "count": 14
- },
- {
   "name": "Donald",
   "count": 14
  },
  {
-  "name": "算力",
+  "name": "美联储",
   "count": 13
  },
  {
@@ -80,11 +84,11 @@
   "count": 12
  },
  {
-  "name": "美联储",
+  "name": "Google",
   "count": 12
  },
  {
-  "name": "Google",
+  "name": "SpaceX",
   "count": 12
  },
  {
@@ -96,12 +100,16 @@
   "count": 12
  },
  {
-  "name": "黄金",
+  "name": "大模型",
   "count": 11
  },
  {
-  "name": "SpaceX",
+  "name": "Amazon",
   "count": 11
+ },
+ {
+  "name": "黄金",
+  "count": 10
  },
  {
   "name": "首席",
@@ -112,12 +120,24 @@
   "count": 10
  },
  {
-  "name": "Amazon",
+  "name": "SCMP",
+  "count": 10
+ },
+ {
+  "name": "Wall",
   "count": 10
  },
  {
   "name": "加息",
   "count": 10
+ },
+ {
+  "name": "出口管制",
+  "count": 10
+ },
+ {
+  "name": "Agent",
+  "count": 9
  },
  {
   "name": "Washington",
@@ -128,35 +148,15 @@
   "count": 9
  },
  {
-  "name": "大模型",
+  "name": "估值",
   "count": 9
  },
  {
-  "name": "SCMP",
+  "name": "上市",
   "count": 9
  },
  {
   "name": "Huang",
   "count": 9
- },
- {
-  "name": "出口管制",
-  "count": 9
- },
- {
-  "name": "Agent",
-  "count": 8
- },
- {
-  "name": "估值",
-  "count": 8
- },
- {
-  "name": "上市",
-  "count": 8
- },
- {
-  "name": "GPT-Ada",
-  "count": 8
  }
 ]
