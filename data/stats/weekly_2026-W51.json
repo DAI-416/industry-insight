@@ -1,27 +1,27 @@
 {
  "week_key": "2026-W51",
- "generated_at": "2026-12-27T05:46:25+08:00",
+ "generated_at": "2026-12-27T13:37:20+08:00",
  "total": 1382,
- "fact_count": 1190,
- "opinion_count": 192,
+ "fact_count": 1189,
+ "opinion_count": 193,
  "track_activity": [
   {
    "track_id": "TEC-AI",
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 175,
+   "count": 173,
    "opinion_count": 18,
-   "score": 5427.4
+   "score": 5377.4
   },
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 102,
-   "opinion_count": 8,
-   "score": 3171.0
+   "count": 104,
+   "opinion_count": 9,
+   "score": 3218.6
   },
   {
    "track_id": "MAC-TRADE",
@@ -55,9 +55,9 @@
    "name": "云计算与软件",
    "domain": "tech",
    "is_focus": false,
-   "count": 57,
+   "count": 55,
    "opinion_count": 2,
-   "score": 1463.4
+   "score": 1418.2
   },
   {
    "track_id": "INV-FLOW",
@@ -91,9 +91,9 @@
    "name": "消费电子与智能硬件",
    "domain": "tech",
    "is_focus": false,
-   "count": 45,
+   "count": 46,
    "opinion_count": 5,
-   "score": 1214.4
+   "score": 1238.8
   },
   {
    "track_id": "INV-EXIT",
@@ -222,7 +222,7 @@
  "importance_dist": {
   "normal": 290,
   "critical": 59,
-  "low": 730,
+  "low": 729,
   "important": 111
  },
  "source_dist": {
@@ -368,11 +368,11 @@
    "count": 13
   },
   {
-   "name": "Liang",
+   "name": "Jacky",
    "count": 13
   },
   {
-   "name": "Jacky",
+   "name": "Liang",
    "count": 13
   },
   {
@@ -404,7 +404,7 @@
    "count": 11
   }
  ],
- "total_score": 28344.0,
+ "total_score": 28320.8,
  "other_count": 272,
  "other_opinion_count": 26
 }
