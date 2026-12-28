@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W51",
- "generated_at": "2026-12-28T09:01:18+08:00",
+ "generated_at": "2026-12-28T19:17:46+08:00",
  "events": [
   {
    "id": "385fc079a444",
@@ -58051,7 +58051,7 @@
    "summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water.\nSo Tonga’s leaders are turning to something that sounds straight out of Jules Verne: an underwater power plant that harnesses heat from a subsea volcano. The proposed system accesses hot fluid from a seafloor well and feeds it into an undersea generator. The generator converts the fluid to electricity, which travels to shore via an unders",
    "content": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity. But the South Pacific island nation’s lack of land and frequent storms discourage building new energy generation above ground—or even above water.\nSo Tonga’s leaders are turning to something that sounds straight out of Jules Verne: an underwater power plant that harnesses heat from a subsea volcano. The proposed system accesses hot fluid from a seafloor well and feeds it into an undersea generator. The generator converts the fluid to electricity, which travels to shore via an undersea cable. Installed on the seabed, the technology won’t be disturbed by storms.\nSeattle-based startup Endurance Energy is developing the technology. In late 2027, Endurance plans to install a 2-megawatt system 40 to 50 kilometers from Tonga’s main island of Tongatapu, in the Tonga Volcanic Arc. If all goes well, the group will install up to six of these systems over the next few years with a total capacity of up to 12 MW—enough to cover around 80 percent of the peak electricity demand of the 74,000 inhabitants on Tongatapu.\nBut first the company must work through an engineering setback: A September test of Endurance’s largest pilot project, a 100-kilowatt system off the coast of Oregon, stopped producing power just seconds after it started due to multiple component failures. \nOn top of that, experts have doubts about whether these systems can be cost-competitive with other energy sources on a large scale. But for Tonga and other volcanically formed islands, offshore geothermal could turn out to be exactly what’s needed. \nTonga’s Undersea Volcano PowerIn 2022, the undersea eruption of the Hunga Tonga–Hunga Ha’apai volcano triggered a tsunami that cost Tonga an estimated US $90 million in damages—nearly a fifth of the annual GDP. That disaster, along with increasingly frequent Pacific cyclones and volatile petroleum prices, spurred the search for energy options that will be more insulated from catastrophic events and geopolitical whims, says Tonga’s director of energy, ‘Emeline Veikoso Laumanu. \nAn undersea power plant comes with risks of its own, such as destruction by an undersea volcanic eruption. But when it comes to energy these days, “everything is uncertain,” says Laumanu. \n Endurance Energy tested its undersea power generator, nicknamed Adélie, on the seafloor about 500 kilometers off the coast of Oregon in September 2026.Canadian Scientific Submersible Facility\nTonga consumes 70 to 80 gigawatt-hours of electricity annually and relies on imported diesel to supply up to 80 percent of it. Solar and onshore wind power supply the rest, but scaling up those resources would take scarce land from agriculture and housing. \nOther renewables aren’t ideal for Tonga. Offshore, fixed-bottom wind turbines need shallow continental shelves, but Tonga’s seafloor falls off abruptly into deep waters. Floating wind turbines would require billions in investment and are vulnerable to severe storms. Onshore geothermal systems require aboveground facilities. \nBut offshore geothermal offers a “zero surface footprint,” Laumanu says. In February 2026, Tonga signed a memorandum of understanding with Endurance to proceed with a pilot phase. “This is something new. It’s alien to us because we have never had geothermal before,” she says. \nTonga Plans Offshore Geothermal PowerWhen Endurance submerges its system in Tonga’s waters, the company will be looking for fluid hotter than 250 ºC that can be accessed via shallow wells away from areas of past lava flows, says Jennifer Kenyon, Endurance’s vice president of policy and external affairs. The hot fluid will be fed into a power-generation system, where it will heat pressurized CO2 that is used to spin a turbine.\n A well drilled into the seafloor [foreground] delivers geothermal fluid to Endurance’s pilot system off the coast of Oregon via an insulated flow line.Canadian Scientific Submersible Facility\nThe entire sy",
    "published_at": "2026-12-18T14:00:01+00:00",
-   "fetched_at": "2026-12-28T08:59:59.140684+08:00",
+   "fetched_at": "2026-12-28T19:16:54.342903+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -58070,14 +58070,14 @@
     "TEC-BCI",
     "TEC-QUANT"
    ],
-   "track_id": "OTHER-1",
+   "track_id": "TEC-ROBO",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.9,
-   "classify_method": "llm",
+   "classify_confidence": 0.62,
+   "classify_method": "rules:source_hint",
    "status": "published",
-   "importance_score": 34,
+   "importance_score": 39,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -58086,7 +58086,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity.",
    "ai_summary_raw": "The Kingdom of Tonga wants to move away from the expensive imported diesel fuel it uses to generate electricity.",
@@ -60847,7 +60847,7 @@
    "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18)\n\nTwo new plugins for Datasette Advent today:\n\ndatasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table\ndatasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports.\n\nYou can try them out directly in Datasette Lite in your browser.\n\n \n\n Tags: open-data, youtube, datasette, datasette-lite",
    "content": "Search open data portals and import data into Datasette (Datasette Advent Day 18)\n\nTwo new plugins for Datasette Advent today:\n\ndatasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table\ndatasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports.\n\nYou can try them out directly in Datasette Lite in your browser.\n\n \n\n Tags: open-data, youtube, datasette, datasette-lite",
    "published_at": "2026-12-18T21:31:00+00:00",
-   "fetched_at": "2026-12-28T08:59:59.995675+08:00",
+   "fetched_at": "2026-12-28T19:16:54.946493+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -60864,14 +60864,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-CLOUD",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
-   "classify_method": "llm",
+   "classify_confidence": 0.62,
+   "classify_method": "rules:source_hint",
    "status": "published",
-   "importance_score": 25,
+   "importance_score": 29,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -60880,7 +60880,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "Two new plugins for Datasette Advent today:\n\ndatasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to imp…",
    "ai_summary_raw": "Two new plugins for Datasette Advent today:\n\ndatasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to imp…",
@@ -61006,7 +61006,7 @@
    "summary": "Release: datasette-import-from-url 0.1a1\n\n The other of the two new plugins demonstrated in today's advent video.\n\n \n \n Tags: datasette",
    "content": "Release: datasette-import-from-url 0.1a1\n\n The other of the two new plugins demonstrated in today's advent video.\n\n \n \n Tags: datasette",
    "published_at": "2026-12-18T19:58:31+00:00",
-   "fetched_at": "2026-12-28T08:59:59.995710+08:00",
+   "fetched_at": "2026-12-28T19:16:54.946524+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -61023,14 +61023,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-CLOUD",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
-   "classify_method": "llm",
+   "classify_confidence": 0.62,
+   "classify_method": "rules:source_hint",
    "status": "published",
-   "importance_score": 25,
+   "importance_score": 29,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -61039,7 +61039,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "Release: datasette-import-from-url 0.",
    "ai_summary_raw": "Release: datasette-import-from-url 0.",
@@ -61117,7 +61117,7 @@
    "summary": "Release: datasette-open-data-search 0.1a0\n\n One of the two new plugins demonstrated in today's advent video.\n\n \n \n Tags: datasette",
    "content": "Release: datasette-open-data-search 0.1a0\n\n One of the two new plugins demonstrated in today's advent video.\n\n \n \n Tags: datasette",
    "published_at": "2026-12-18T19:54:46+00:00",
-   "fetched_at": "2026-12-28T08:59:59.995745+08:00",
+   "fetched_at": "2026-12-28T19:16:54.946556+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -61134,14 +61134,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-CLOUD",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
-   "classify_method": "llm",
+   "classify_confidence": 0.62,
+   "classify_method": "rules:source_hint",
    "status": "published",
-   "importance_score": 25,
+   "importance_score": 29,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -61150,7 +61150,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "Release: datasette-open-data-search 0.",
    "ai_summary_raw": "Release: datasette-open-data-search 0.",
@@ -61282,7 +61282,7 @@
    "summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now.\nThat’s why Wei Jen Lee says he became a power engineer.\nWei Jen Lee\nEmployer \nUniversity of Texas at Arlington\nTitle \nElectrical engineering professor and department chair\nMember grade \nLife Fellow\nAlma maters \nNational Taiwan University in Taipei; University of Texas, Arlington\n“You can have all the fancy stuff, but nothing can be done without power,” says Lee, an IEEE Life Fellow.\nHe is an electric",
    "content": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else. Without electricity, people cannot live comfortably or work the way they do now.\nThat’s why Wei Jen Lee says he became a power engineer.\nWei Jen Lee\nEmployer \nUniversity of Texas at Arlington\nTitle \nElectrical engineering professor and department chair\nMember grade \nLife Fellow\nAlma maters \nNational Taiwan University in Taipei; University of Texas, Arlington\n“You can have all the fancy stuff, but nothing can be done without power,” says Lee, an IEEE Life Fellow.\nHe is an electrical engineering professor at the University of Texas at Arlington, where he chairs the EE department. For almost 30 years, he has been integrating renewable energy into power grids across the United States while modernizing them.\nAlthough he didn’t initially pursue the power and energy field because of renewable energy, it became the focus of his research.\n“Renewable energy gives me an opportunity to make a positive impact on society and the environment,” he says. “I feel blessed that I made the choice to pursue this career.”\nAnother focus of his is advancing electrical safety in the workplace through developing IEEE standards.\nFor his contributions, Lee received this year’s IEEE Medal for Environmental and Safety Technologies. The medal is sponsored by Toyota.\nFollowing in his father’s footstepsLee says he was inspired to become an electrical engineer by his father, who worked as one at a hydropower plant in Taiwan, where Lee grew up. His father didn’t receive a formal education as a child, Lee says, but as an adult, he earned an EE bachelor’s degree through a telecourse program.\n“He woke up early every day to watch lessons on our TV,” Lee says. “At that time, there was no Internet.”\nHis father’s dedication and love of learning inspired his son to pursue a similar career path. Lee credits his father for sparking his interest in power and energy, as he often visited the hydropower plant to watch him work.\nLee earned a bachelor’s degree in EE in 1978 from the National Taiwan University, in Taipei. Two years later, he earned an EE master’s degree there.\nAfter completing his mandatory two-year military service, in 1982 he joined the doctoral program in EE at the University of Texas. His research in Arlington focused on designing electronic circuits for power systems.\nAfter earning his Ph.D. in 1985, he accepted the university’s offer of a postdoctoral position to continue his research. Six months later, he was hired as an assistant professor and later was promoted to full professor.\nAlthough he never set out to work in academia, he says, it was a great choice because he enjoys passing his expertise on to the next generation. He also has the freedom to conduct his own research—which he says expands his creativity.\nIn 2003 he was appointed as director of the university’s Energy Systems Research Center, whose mission is to evaluate problems faced by the electric power industry and develop interdisciplinary solutions.\nIn 2024 he became chair of the school’s EE department.\nIntegrating renewable energy into the gridLee began working in the renewable energy sector in 1999 after George W. Bush, then the Texas governor, signed a bill that restructured and deregulated the state’s retail electric utility market. The bill required the state’s Public Utility Commission to separate the three core functions of electricity service: production by power plants; high‑voltage wires and local distribution infrastructure; and supply to customers.\nWithin the bill was the Renewable Portfolio Standard, which required electricity companies to install 2,000 megawatts of renewable energy in 10 years. Wind turbines became the source of choice, Lee says.\nHe predicted the mandate would be challenging for utilities to meet because it’s difficult to anticipate how much power will be generated by wind turbines since weather patterns can change rapidly, he says. This would aff",
    "published_at": "2026-12-18T19:00:01+00:00",
-   "fetched_at": "2026-12-28T08:59:59.140360+08:00",
+   "fetched_at": "2026-12-28T19:16:54.342634+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -61301,14 +61301,14 @@
     "TEC-BCI",
     "TEC-QUANT"
    ],
-   "track_id": "OTHER-1",
+   "track_id": "TEC-ROBO",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.9,
-   "classify_method": "llm",
+   "classify_confidence": 0.62,
+   "classify_method": "rules:source_hint",
    "status": "published",
-   "importance_score": 34,
+   "importance_score": 39,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -61317,7 +61317,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else.",
    "ai_summary_raw": "We rely on electricity to power appliances, computers, heating and cooling systems, and just about everything else.",
@@ -61672,7 +61672,7 @@
    "summary": "Release: ijson-pyodide 3.6.0.post1\n\n See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.\n\nYou can use it in pyproject.toml like this:\n\ndependencies = [\n \"ijson; sys_platform != 'emscripten'\",\n \"ijson-pyodide; sys_platform == 'emscripten'\",\n]\n\nNow that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel.\n\n \n \n Tags: pyodide, webassembly, python, projects, json, datasette-lite",
    "content": "Release: ijson-pyodide 3.6.0.post1\n\n See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.\n\nYou can use it in pyproject.toml like this:\n\ndependencies = [\n \"ijson; sys_platform != 'emscripten'\",\n \"ijson-pyodide; sys_platform == 'emscripten'\",\n]\n\nNow that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel.\n\n \n \n Tags: pyodide, webassembly, python, projects, json, datasette-lite",
    "published_at": "2026-12-18T17:30:39+00:00",
-   "fetched_at": "2026-12-28T08:59:59.995800+08:00",
+   "fetched_at": "2026-12-28T19:16:54.946612+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -61689,14 +61689,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-CLOUD",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
-   "classify_method": "llm",
+   "classify_confidence": 0.62,
+   "classify_method": "rules:source_hint",
    "status": "published",
-   "importance_score": 25,
+   "importance_score": 29,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -61705,7 +61705,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "Release: ijson-pyodide 3.",
    "ai_summary_raw": "Release: ijson-pyodide 3.",
@@ -61986,7 +61986,7 @@
    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
    "content": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
    "published_at": "2026-12-18T16:00:00+00:00",
-   "fetched_at": "2026-12-28T08:59:59.488722+08:00",
+   "fetched_at": "2026-12-28T19:16:54.747331+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -62007,8 +62007,8 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.9,
-   "classify_method": "llm",
+   "classify_confidence": 0.95,
+   "classify_method": "rules",
    "status": "published",
    "importance_score": 39,
    "importance_level": "low",
@@ -62096,7 +62096,7 @@
    "summary": "Release: datasette-unsafe-root-for-all 0.1a0\n\n A really simple Datasette plugin - here's the full implementation:\n\nfrom datasette import hookimpl\n\n@hookimpl\ndef actor_from_request():\n return {\"id\": \"root\"}\n\nI found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:\n\nuvx --with datasette-unsafe-root-for-all datasette --root\n\n \n \n Tags: datasette, uv",
    "content": "Release: datasette-unsafe-root-for-all 0.1a0\n\n A really simple Datasette plugin - here's the full implementation:\n\nfrom datasette import hookimpl\n\n@hookimpl\ndef actor_from_request():\n return {\"id\": \"root\"}\n\nI found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins:\n\nuvx --with datasette-unsafe-root-for-all datasette --root\n\n \n \n Tags: datasette, uv",
    "published_at": "2026-12-18T15:33:37+00:00",
-   "fetched_at": "2026-12-28T08:59:59.995853+08:00",
+   "fetched_at": "2026-12-28T19:16:54.946659+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -62113,14 +62113,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-CLOUD",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
-   "classify_method": "llm",
+   "classify_confidence": 0.62,
+   "classify_method": "rules:source_hint",
    "status": "published",
-   "importance_score": 25,
+   "importance_score": 29,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -62129,7 +62129,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "Release: datasette-unsafe-root-for-all 0.",
    "ai_summary_raw": "Release: datasette-unsafe-root-for-all 0.",
@@ -62316,7 +62316,7 @@
    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
    "content": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
    "published_at": "2026-12-18T11:30:00+00:00",
-   "fetched_at": "2026-12-28T08:59:59.315092+08:00",
+   "fetched_at": "2026-12-28T19:16:54.729698+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -62333,12 +62333,12 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
-   "classify_method": "llm",
+   "classify_confidence": 0.62,
+   "classify_method": "rules:source_hint",
    "status": "published",
    "importance_score": 39,
    "importance_level": "low",
@@ -68262,7 +68262,7 @@
    "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\n\nIt was hard to argue across this code/text divide without sounding condescending or like a cult member.\n\n&mdash; Maciej Cegłowski, Notes From Atop the AI Summit",
    "content": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\n\nIt was hard to argue across this code/text divide without sounding condescending or like a cult member.\n\n&mdash; Maciej Cegłowski, Notes From Atop the AI Summit\n\n Tags: maciej-ceglowski, coding-agents, generative-ai, ai, llms",
    "published_at": "2026-12-19T21:53:24+00:00",
-   "fetched_at": "2026-12-28T08:59:59.995616+08:00",
+   "fetched_at": "2026-12-28T19:16:54.946438+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -68279,16 +68279,24 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
-   "content_type": "opinion",
-   "classify_confidence": 0.9,
-   "classify_method": "llm",
+   "content_type": "fact",
+   "classify_confidence": 0.62,
+   "classify_method": "rules:source_hint",
    "status": "published",
-   "importance_score": 0,
-   "importance_level": "opinion",
-   "event_type": "观点评论",
+   "importance_score": 29,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 8,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 2,
+    "focus_boost": true
+   },
    "ai_summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in t…",
    "ai_summary_raw": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in t…",
    "summary_method": "first_sentence",
@@ -68571,7 +68579,7 @@
    "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the world have been responding to public outrage about deepfakes.\nStarting in January 2027, the Californi",
    "content": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the world have been responding to public outrage about deepfakes.\nStarting in January 2027, the California AI Transparency Act (CAITA) is requiring large online platforms such as Meta to detect industry-standard generative-AI labels embedded in audio, images, and video, and ensure that users can read them. These machine-readable labels are relatively new: Since last August, CAITA has required the large generative AI providers, such as OpenAI, to add such labels to AI-generated images, audio, and video. California plans to keep ratcheting up the pressure: As of January 2028, it will require camera and smartphone makers to offer watermarking on their devices.\nBecause California is central to technology markets worldwide, 2027 is the year that engineers will have to field the software and hardware needed to reveal deepfakes and ensure that it’s durable enough to survive the rough and tumble of the internet.\nFrom metadata to durable provenanceCAITA requires companies to make the origin of a file and any unauthorized modifications easy for end users to see, but the law’s wording allows multiple ways of achieving that. One way is to add metadata to media files that the creator cryptographically signs. But because that metadata layer is accessible to anyone, it’s also easy to remove or modify. Another method, called watermarking, secretly modifies data inside the media file, unlike a conventional photographer’s visible watermark on a photo. A consumer is unlikely to notice this type of watermark, and an adversary will have difficulty detecting or modifying it. When labeled digital files become the default, consumers will know to suspect any file missing such a label to be fake. The European Union implemented requirements similar to California’s in 2026.\nThe ideas predate the laws. In 2021, Adobe, Microsoft, and other firms created the Coalition for Content Provenance and Authenticity (C2PA), to develop an open technical standard for signing digital content, akin to the digital certificates that web browsers use to verify a website publisher’s identity.\n“We are checking the story,” –Tina Nikoukhah, GetReal vice-president of research\nBut when LinkedIn began implementing C2PA labels, it had trouble capturing metadata from different hardware makers. Sociologist David Evan Harris at the University of California, Berkeley, tested devices from Google, Leica, Nikon, and Sony and found that their metadata-capture tools sometimes failed or mislabeled photos. “I spent a lot of time trying to get [one company’s camera] to work, then finally got a [company official] to admit, ‘Oh yeah, it’s a little bit broken,’” Harris says.\nHe discovered, for instance, that converting one camera’s RAW file to JPEG in Adobe Lightroom stripped the C2PA credentials for LinkedIn’s purposes. JPEGs from Google Pixel phones carried inaccurate origin metadata.\n“Google did not do the C2PA implementation right,” says digital-forensics researcher Hany Farid of Dartmouth College and cofounder of GetReal Security, a startup developing deepfake-detection tools. “These are complicated things, but it’s fixable.”\nWatermarking and storytellingThe job of fixing digital provenance will probably require more than just metadata. Watermarks are more tamper-resistant than metadata. And because watermarks are embedded within the media, they’re more resilient to the kind of cropping, compression, and transmission that can interfere with metadata. Nicolas Bodin, the CEO of AI detection and watermarking",
    "published_at": "2026-12-19T14:00:01+00:00",
-   "fetched_at": "2026-12-28T08:59:59.139861+08:00",
+   "fetched_at": "2026-12-28T19:16:54.342216+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -68590,12 +68598,12 @@
     "TEC-BCI",
     "TEC-QUANT"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "TEC-ROBO",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
-   "classify_method": "llm",
+   "classify_confidence": 0.62,
+   "classify_method": "rules:source_hint",
    "status": "published",
    "importance_score": 39,
    "importance_level": "low",
@@ -69676,7 +69684,7 @@
    "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\n\nA behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.\n\n \n\n Tags: youtube, datasette, baked-data",
    "content": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\n\nA behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.\n\n \n\n Tags: youtube, datasette, baked-data",
    "published_at": "2026-12-19T23:56:01+00:00",
-   "fetched_at": "2026-12-28T08:59:59.995547+08:00",
+   "fetched_at": "2026-12-28T19:16:54.946373+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -69693,14 +69701,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-CLOUD",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
-   "classify_method": "llm",
+   "classify_confidence": 0.95,
+   "classify_method": "rules",
    "status": "published",
-   "importance_score": 25,
+   "importance_score": 29,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -69709,7 +69717,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "A behind-the-scenes look at how datasette.",
    "ai_summary_raw": "A behind-the-scenes look at how datasette.",
@@ -74519,7 +74527,7 @@
    "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20)\n\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\n\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\n\nThe new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-p",
    "content": "The <datasette-lite> Web Component (Datasette Advent Day 20)\n\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\n\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\n\nThe new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data.\n\n \n\n Tags: youtube, datasette, web-components, datasette-lite",
    "published_at": "2026-12-20T22:50:17+00:00",
-   "fetched_at": "2026-12-28T08:59:59.995495+08:00",
+   "fetched_at": "2026-12-28T19:16:54.946323+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -74536,14 +74544,14 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-CLOUD",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.85,
-   "classify_method": "llm",
+   "classify_confidence": 0.62,
+   "classify_method": "rules:source_hint",
    "status": "published",
-   "importance_score": 25,
+   "importance_score": 29,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -74552,7 +74560,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "The Web Component (Datasette Advent Day 20)\n\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see…",
    "ai_summary_raw": "The Web Component (Datasette Advent Day 20)\n\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see…",

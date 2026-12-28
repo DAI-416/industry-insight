@@ -1,36 +1,198 @@
 {
  "week_key": "2026-W53",
- "generated_at": "2026-12-28T09:01:19+08:00",
- "total": 5,
- "fact_count": 3,
- "opinion_count": 2,
+ "generated_at": "2026-12-28T19:17:47+08:00",
+ "total": 266,
+ "fact_count": 185,
+ "opinion_count": 81,
  "track_activity": [
   {
-   "track_id": "MAC-MP",
-   "name": "货币政策与利率",
+   "track_id": "TEC-AI",
+   "name": "AI 应用与智能体",
+   "domain": "tech",
+   "is_focus": true,
+   "count": 19,
+   "opinion_count": 13,
+   "score": 590.2
+  },
+  {
+   "track_id": "TEC-AUTO",
+   "name": "自动驾驶与智能车",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 16,
+   "opinion_count": 0,
+   "score": 415.6
+  },
+  {
+   "track_id": "TEC-SEC",
+   "name": "网络安全",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 11,
+   "opinion_count": 2,
+   "score": 320.0
+  },
+  {
+   "track_id": "MAC-TRADE",
+   "name": "国际贸易与地缘",
    "domain": "macro",
    "is_focus": false,
-   "count": 1,
-   "opinion_count": 0,
-   "score": 53.2
+   "count": 12,
+   "opinion_count": 3,
+   "score": 307.8
   },
   {
    "track_id": "MAC-GLOBAL",
    "name": "全球宏观",
    "domain": "macro",
    "is_focus": false,
-   "count": 2,
+   "count": 9,
+   "opinion_count": 3,
+   "score": 238.2
+  },
+  {
+   "track_id": "MAC-DATA",
+   "name": "增长与景气数据",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 7,
+   "opinion_count": 3,
+   "score": 236.8
+  },
+  {
+   "track_id": "LLM",
+   "name": "大模型",
+   "domain": "tech",
+   "is_focus": true,
+   "count": 7,
+   "opinion_count": 4,
+   "score": 197.2
+  },
+  {
+   "track_id": "TEC-SEMI",
+   "name": "半导体",
+   "domain": "tech",
+   "is_focus": true,
+   "count": 6,
+   "opinion_count": 1,
+   "score": 192.6
+  },
+  {
+   "track_id": "INV-EXIT",
+   "name": "退出与并购",
+   "domain": "investment",
+   "is_focus": false,
+   "count": 7,
    "opinion_count": 0,
-   "score": 52.4
+   "score": 177.4
+  },
+  {
+   "track_id": "MAC-FP",
+   "name": "财政与产业政策",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 5,
+   "opinion_count": 0,
+   "score": 174.8
+  },
+  {
+   "track_id": "TEC-COMPUTE",
+   "name": "算力与基础设施",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 5,
+   "opinion_count": 0,
+   "score": 119.0
+  },
+  {
+   "track_id": "INV-FLOW",
+   "name": "资金流向与配置",
+   "domain": "investment",
+   "is_focus": false,
+   "count": 4,
+   "opinion_count": 4,
+   "score": 118.6
+  },
+  {
+   "track_id": "TEC-ROBO",
+   "name": "人形机器人与具身智能",
+   "domain": "tech",
+   "is_focus": true,
+   "count": 4,
+   "opinion_count": 3,
+   "score": 110.2
   },
   {
    "track_id": "INV-VC",
    "name": "一级市场投融资",
    "domain": "investment",
    "is_focus": false,
-   "count": 0,
+   "count": 3,
    "opinion_count": 0,
-   "score": 0.0
+   "score": 77.4
+  },
+  {
+   "track_id": "INV-POLICY",
+   "name": "投资政策与监管",
+   "domain": "investment",
+   "is_focus": false,
+   "count": 3,
+   "opinion_count": 0,
+   "score": 76.2
+  },
+  {
+   "track_id": "TEC-CLOUD",
+   "name": "云计算与软件",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 3,
+   "opinion_count": 4,
+   "score": 73.8
+  },
+  {
+   "track_id": "MAC-PROP",
+   "name": "地产与信贷周期",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 3,
+   "opinion_count": 1,
+   "score": 71.4
+  },
+  {
+   "track_id": "MAC-MP",
+   "name": "货币政策与利率",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 1,
+   "opinion_count": 1,
+   "score": 49.0
+  },
+  {
+   "track_id": "MAC-FX",
+   "name": "汇率与资本流动",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 1,
+   "opinion_count": 0,
+   "score": 49.0
+  },
+  {
+   "track_id": "MAC-CMD",
+   "name": "大宗商品与能源",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 1,
+   "opinion_count": 1,
+   "score": 31.0
+  },
+  {
+   "track_id": "TEC-CE",
+   "name": "消费电子与智能硬件",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 1,
+   "opinion_count": 1,
+   "score": 23.8
   },
   {
    "track_id": "INV-FUND",
@@ -38,25 +200,7 @@
    "domain": "investment",
    "is_focus": false,
    "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "INV-EXIT",
-   "name": "退出与并购",
-   "domain": "investment",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "INV-FLOW",
-   "name": "资金流向与配置",
-   "domain": "investment",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
+   "opinion_count": 1,
    "score": 0.0
   },
   {
@@ -65,168 +209,152 @@
    "domain": "investment",
    "is_focus": false,
    "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "INV-POLICY",
-   "name": "投资政策与监管",
-   "domain": "investment",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "TEC-AI",
-   "name": "AI 应用与智能体",
-   "domain": "tech",
-   "is_focus": true,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "LLM",
-   "name": "大模型",
-   "domain": "tech",
-   "is_focus": true,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "TEC-ROBO",
-   "name": "人形机器人与具身智能",
-   "domain": "tech",
-   "is_focus": true,
-   "count": 0,
-   "opinion_count": 1,
-   "score": 0.0
-  },
-  {
-   "track_id": "TEC-SEMI",
-   "name": "半导体",
-   "domain": "tech",
-   "is_focus": true,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "TEC-COMPUTE",
-   "name": "算力与基础设施",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "TEC-CLOUD",
-   "name": "云计算与软件",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "TEC-CE",
-   "name": "消费电子与智能硬件",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "TEC-AUTO",
-   "name": "自动驾驶与智能车",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "TEC-SEC",
-   "name": "网络安全",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "MAC-FP",
-   "name": "财政与产业政策",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "MAC-DATA",
-   "name": "增长与景气数据",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "MAC-PROP",
-   "name": "地产与信贷周期",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "MAC-FX",
-   "name": "汇率与资本流动",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "MAC-CMD",
-   "name": "大宗商品与能源",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 0,
-   "score": 0.0
-  },
-  {
-   "track_id": "MAC-TRADE",
-   "name": "国际贸易与地缘",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 0,
-   "opinion_count": 1,
+   "opinion_count": 12,
    "score": 0.0
   }
  ],
  "market_dist": {
-  "M-GL": 4,
-  "M-A": 1
+  "M-GL": 123,
+  "M-A": 90,
+  "M-HK": 21,
+  "M-CN": 32
  },
  "importance_dist": {
-  "critical": 1,
-  "low": 2
+  "critical": 6,
+  "low": 148,
+  "normal": 21,
+  "important": 10
  },
  "source_dist": {
-  "华尔街见闻": 2,
-  "南华早报": 3
+  "华尔街见闻": 31,
+  "南华早报": 48,
+  "虎嗅": 169,
+  "The Decoder": 3,
+  "国家统计局": 2,
+  "MIT 科技评论": 2,
+  "MarkTechPost": 1,
+  "Techmeme": 9,
+  "量子位": 1
  },
- "top_entities": [],
- "total_score": 105.6,
- "other_count": 0,
- "other_opinion_count": 0
+ "top_entities": [
+  {
+   "name": "GPT",
+   "count": 4
+  },
+  {
+   "name": "Trump",
+   "count": 4
+  },
+  {
+   "name": "SCMP",
+   "count": 4
+  },
+  {
+   "name": "Prime",
+   "count": 3
+  },
+  {
+   "name": "网络安全",
+   "count": 3
+  },
+  {
+   "name": "美联储",
+   "count": 3
+  },
+  {
+   "name": "Bloomberg",
+   "count": 3
+  },
+  {
+   "name": "US-China",
+   "count": 2
+  },
+  {
+   "name": "GPU",
+   "count": 2
+  },
+  {
+   "name": "APPSO",
+   "count": 2
+  },
+  {
+   "name": "DeepSeek",
+   "count": 2
+  },
+  {
+   "name": "IPO",
+   "count": 2
+  },
+  {
+   "name": "加息",
+   "count": 2
+  },
+  {
+   "name": "美国经济",
+   "count": 2
+  },
+  {
+   "name": "大模型",
+   "count": 2
+  },
+  {
+   "name": "芯片",
+   "count": 2
+  },
+  {
+   "name": "Cuba",
+   "count": 2
+  },
+  {
+   "name": "Washington",
+   "count": 2
+  },
+  {
+   "name": "AI-assisted",
+   "count": 2
+  },
+  {
+   "name": "Kowloon",
+   "count": 2
+  },
+  {
+   "name": "BusinessCars",
+   "count": 2
+  },
+  {
+   "name": "Donald",
+   "count": 2
+  },
+  {
+   "name": "Executive",
+   "count": 2
+  },
+  {
+   "name": "John",
+   "count": 2
+  },
+  {
+   "name": "Ka-chiu",
+   "count": 2
+  },
+  {
+   "name": "Sources",
+   "count": 2
+  },
+  {
+   "name": "Anthropic",
+   "count": 2
+  },
+  {
+   "name": "After",
+   "count": 2
+  },
+  {
+   "name": "Nvidia",
+   "count": 2
+  }
+ ],
+ "total_score": 3650.0,
+ "other_count": 57,
+ "other_opinion_count": 24
 }

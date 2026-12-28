@@ -1,27 +1,27 @@
 {
  "week_key": "2026-W51",
- "generated_at": "2026-12-28T09:01:19+08:00",
+ "generated_at": "2026-12-28T19:17:47+08:00",
  "total": 1382,
- "fact_count": 1189,
- "opinion_count": 193,
+ "fact_count": 1190,
+ "opinion_count": 192,
  "track_activity": [
   {
    "track_id": "TEC-AI",
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 173,
-   "opinion_count": 18,
-   "score": 5373.8
+   "count": 171,
+   "opinion_count": 17,
+   "score": 5319.0
   },
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 105,
+   "count": 114,
    "opinion_count": 9,
-   "score": 3247.2
+   "score": 3445.8
   },
   {
    "track_id": "MAC-TRADE",
@@ -51,15 +51,6 @@
    "score": 1482.6
   },
   {
-   "track_id": "TEC-CLOUD",
-   "name": "云计算与软件",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 56,
-   "opinion_count": 2,
-   "score": 1440.8
-  },
-  {
    "track_id": "INV-FLOW",
    "name": "资金流向与配置",
    "domain": "investment",
@@ -76,6 +67,15 @@
    "count": 41,
    "opinion_count": 3,
    "score": 1319.0
+  },
+  {
+   "track_id": "TEC-CLOUD",
+   "name": "云计算与软件",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 49,
+   "opinion_count": 2,
+   "score": 1307.8
   },
   {
    "track_id": "MAC-GLOBAL",
@@ -141,6 +141,15 @@
    "score": 814.6
   },
   {
+   "track_id": "TEC-ROBO",
+   "name": "人形机器人与具身智能",
+   "domain": "tech",
+   "is_focus": true,
+   "count": 17,
+   "opinion_count": 4,
+   "score": 591.8
+  },
+  {
    "track_id": "MAC-FP",
    "name": "财政与产业政策",
    "domain": "macro",
@@ -148,15 +157,6 @@
    "count": 17,
    "opinion_count": 0,
    "score": 545.0
-  },
-  {
-   "track_id": "TEC-ROBO",
-   "name": "人形机器人与具身智能",
-   "domain": "tech",
-   "is_focus": true,
-   "count": 14,
-   "opinion_count": 4,
-   "score": 509.6
   },
   {
    "track_id": "MAC-CMD",
@@ -222,7 +222,7 @@
  "importance_dist": {
   "normal": 290,
   "critical": 59,
-  "low": 729,
+  "low": 730,
   "important": 111
  },
  "source_dist": {
@@ -368,11 +368,11 @@
    "count": 13
   },
   {
-   "name": "Liang",
+   "name": "Jacky",
    "count": 13
   },
   {
-   "name": "Jacky",
+   "name": "Liang",
    "count": 13
   },
   {
@@ -404,7 +404,7 @@
    "count": 11
   }
  ],
- "total_score": 28319.6,
- "other_count": 272,
+ "total_score": 28412.6,
+ "other_count": 270,
  "other_opinion_count": 25
 }

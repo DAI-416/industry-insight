@@ -1,1 +1,118 @@
-[]
+[
+ {
+  "name": "GPT",
+  "count": 4
+ },
+ {
+  "name": "Trump",
+  "count": 4
+ },
+ {
+  "name": "SCMP",
+  "count": 4
+ },
+ {
+  "name": "Prime",
+  "count": 3
+ },
+ {
+  "name": "网络安全",
+  "count": 3
+ },
+ {
+  "name": "美联储",
+  "count": 3
+ },
+ {
+  "name": "Bloomberg",
+  "count": 3
+ },
+ {
+  "name": "US-China",
+  "count": 2
+ },
+ {
+  "name": "GPU",
+  "count": 2
+ },
+ {
+  "name": "APPSO",
+  "count": 2
+ },
+ {
+  "name": "DeepSeek",
+  "count": 2
+ },
+ {
+  "name": "IPO",
+  "count": 2
+ },
+ {
+  "name": "加息",
+  "count": 2
+ },
+ {
+  "name": "美国经济",
+  "count": 2
+ },
+ {
+  "name": "大模型",
+  "count": 2
+ },
+ {
+  "name": "芯片",
+  "count": 2
+ },
+ {
+  "name": "Cuba",
+  "count": 2
+ },
+ {
+  "name": "Washington",
+  "count": 2
+ },
+ {
+  "name": "AI-assisted",
+  "count": 2
+ },
+ {
+  "name": "Kowloon",
+  "count": 2
+ },
+ {
+  "name": "BusinessCars",
+  "count": 2
+ },
+ {
+  "name": "Donald",
+  "count": 2
+ },
+ {
+  "name": "Executive",
+  "count": 2
+ },
+ {
+  "name": "John",
+  "count": 2
+ },
+ {
+  "name": "Ka-chiu",
+  "count": 2
+ },
+ {
+  "name": "Sources",
+  "count": 2
+ },
+ {
+  "name": "Anthropic",
+  "count": 2
+ },
+ {
+  "name": "After",
+  "count": 2
+ },
+ {
+  "name": "Nvidia",
+  "count": 2
+ }
+]
