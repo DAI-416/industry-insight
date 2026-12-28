@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W51",
- "generated_at": "2026-12-28T03:42:28+08:00",
+ "generated_at": "2026-12-28T09:01:19+08:00",
  "total": 1382,
  "fact_count": 1189,
  "opinion_count": 193,
@@ -10,18 +10,18 @@
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 174,
-   "opinion_count": 17,
-   "score": 5401.2
+   "count": 173,
+   "opinion_count": 18,
+   "score": 5373.8
   },
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 103,
+   "count": 105,
    "opinion_count": 9,
-   "score": 3192.4
+   "score": 3247.2
   },
   {
    "track_id": "MAC-TRADE",
@@ -33,15 +33,6 @@
    "score": 2972.2
   },
   {
-   "track_id": "TEC-SEC",
-   "name": "网络安全",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 55,
-   "opinion_count": 8,
-   "score": 1507.0
-  },
-  {
    "track_id": "INV-VC",
    "name": "一级市场投融资",
    "domain": "investment",
@@ -51,13 +42,22 @@
    "score": 1492.2
   },
   {
+   "track_id": "TEC-SEC",
+   "name": "网络安全",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 54,
+   "opinion_count": 8,
+   "score": 1482.6
+  },
+  {
    "track_id": "TEC-CLOUD",
    "name": "云计算与软件",
    "domain": "tech",
    "is_focus": false,
    "count": 56,
    "opinion_count": 2,
-   "score": 1442.6
+   "score": 1440.8
   },
   {
    "track_id": "INV-FLOW",
@@ -163,9 +163,9 @@
    "name": "大宗商品与能源",
    "domain": "macro",
    "is_focus": false,
-   "count": 14,
+   "count": 13,
    "opinion_count": 4,
-   "score": 495.8
+   "score": 471.4
   },
   {
    "track_id": "INV-POLICY",
@@ -209,7 +209,7 @@
    "domain": "investment",
    "is_focus": false,
    "count": 0,
-   "opinion_count": 64,
+   "opinion_count": 63,
    "score": 0.0
   }
  ],
@@ -404,7 +404,7 @@
    "count": 11
   }
  ],
- "total_score": 28342.8,
- "other_count": 271,
+ "total_score": 28319.6,
+ "other_count": 272,
  "other_opinion_count": 25
 }
