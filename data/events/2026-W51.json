@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W51",
- "generated_at": "2026-12-29T15:04:58+08:00",
+ "generated_at": "2026-12-30T01:13:13+08:00",
  "events": [
   {
    "id": "385fc079a444",
@@ -68262,7 +68262,7 @@
    "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\n\nIt was hard to argue across this code/text divide without sounding condescending or like a cult member.\n\n&mdash; Maciej Cegłowski, Notes From Atop the AI Summit",
    "content": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\n\nIt was hard to argue across this code/text divide without sounding condescending or like a cult member.\n\n&mdash; Maciej Cegłowski, Notes From Atop the AI Summit\n\n Tags: maciej-ceglowski, coding-agents, generative-ai, ai, llms",
    "published_at": "2026-12-19T21:53:24+00:00",
-   "fetched_at": "2026-12-29T14:58:58.213963+08:00",
+   "fetched_at": "2026-12-30T01:11:34.723705+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -68283,7 +68283,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "opinion",
-   "classify_confidence": 0.8,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 0,
@@ -69676,7 +69676,7 @@
    "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\n\nA behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.\n\n \n\n Tags: youtube, datasette, baked-data",
    "content": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\n\nA behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.\n\n \n\n Tags: youtube, datasette, baked-data",
    "published_at": "2026-12-19T23:56:01+00:00",
-   "fetched_at": "2026-12-29T14:58:58.213848+08:00",
+   "fetched_at": "2026-12-30T01:11:34.723610+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -69697,7 +69697,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 25,
@@ -74519,7 +74519,7 @@
    "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20)\n\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\n\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\n\nThe new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-p",
    "content": "The <datasette-lite> Web Component (Datasette Advent Day 20)\n\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\n\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\n\nThe new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data.\n\n \n\n Tags: youtube, datasette, web-components, datasette-lite",
    "published_at": "2026-12-20T22:50:17+00:00",
-   "fetched_at": "2026-12-29T14:58:58.213757+08:00",
+   "fetched_at": "2026-12-30T01:11:34.723533+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -74540,7 +74540,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
+   "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 25,

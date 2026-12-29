@@ -1,18 +1,46 @@
 [
  {
   "name": "Cuba",
-  "count": 11
+  "count": 17
  },
  {
   "name": "Trump",
-  "count": 11
- },
- {
-  "name": "网络安全",
-  "count": 8
+  "count": 12
  },
  {
   "name": "Anthropic",
+  "count": 12
+ },
+ {
+  "name": "Claude",
+  "count": 10
+ },
+ {
+  "name": "网络安全",
+  "count": 9
+ },
+ {
+  "name": "Washington",
+  "count": 9
+ },
+ {
+  "name": "SCMP",
+  "count": 8
+ },
+ {
+  "name": "GPU",
+  "count": 7
+ },
+ {
+  "name": "GDP",
+  "count": 7
+ },
+ {
+  "name": "Donald",
+  "count": 7
+ },
+ {
+  "name": "Havana",
   "count": 7
  },
  {
@@ -20,7 +48,7 @@
   "count": 6
  },
  {
-  "name": "GPU",
+  "name": "IPO",
   "count": 6
  },
  {
@@ -28,19 +56,19 @@
   "count": 6
  },
  {
-  "name": "Donald",
+  "name": "OpenAI",
   "count": 6
  },
  {
-  "name": "Washington",
+  "name": "Bloomberg",
+  "count": 6
+ },
+ {
+  "name": "Desktop",
   "count": 6
  },
  {
   "name": "GPT",
-  "count": 5
- },
- {
-  "name": "IPO",
   "count": 5
  },
  {
@@ -52,19 +80,11 @@
   "count": 5
  },
  {
-  "name": "SCMP",
+  "name": "Nvidia",
   "count": 5
  },
  {
-  "name": "Havana",
-  "count": 5
- },
- {
-  "name": "Claude",
-  "count": 5
- },
- {
-  "name": "算力",
+  "name": "Google",
   "count": 5
  },
  {
@@ -76,87 +96,67 @@
   "count": 4
  },
  {
-  "name": "OpenAI",
+  "name": "Gemini",
   "count": 4
  },
  {
-  "name": "Nvidia",
+  "name": "Wall",
   "count": 4
+ },
+ {
+  "name": "Kowloon",
+  "count": 4
+ },
+ {
+  "name": "Every",
+  "count": 4
+ },
+ {
+  "name": "TechCrunch",
+  "count": 4
+ },
+ {
+  "name": "Disrupt",
+  "count": 4
+ },
+ {
+  "name": "Battlefield",
+  "count": 4
+ },
+ {
+  "name": "Startup",
+  "count": 4
+ },
+ {
+  "name": "Finch",
+  "count": 4
+ },
+ {
+  "name": "Umber",
+  "count": 4
+ },
+ {
+  "name": "Christmas",
+  "count": 4
+ },
+ {
+  "name": "Amazon",
+  "count": 4
+ },
+ {
+  "name": "Financial",
+  "count": 4
+ },
+ {
+  "name": "算力",
+  "count": 4
+ },
+ {
+  "name": "US-China",
+  "count": 3
  },
  {
   "name": "DeepSeek",
   "count": 3
- },
- {
-  "name": "原油",
-  "count": 3
- },
- {
-  "name": "Wall",
-  "count": 3
- },
- {
-  "name": "Inside",
-  "count": 3
- },
- {
-  "name": "Works",
-  "count": 3
- },
- {
-  "name": "GDP",
-  "count": 3
- },
- {
-  "name": "Bloomberg",
-  "count": 3
- },
- {
-  "name": "Reuters",
-  "count": 3
- },
- {
-  "name": "Desktop",
-  "count": 3
- },
- {
-  "name": "Pentagon",
-  "count": 3
- },
- {
-  "name": "Christmas",
-  "count": 3
- },
- {
-  "name": "Amazon",
-  "count": 3
- },
- {
-  "name": "Financial",
-  "count": 3
- },
- {
-  "name": "首席",
-  "count": 2
- },
- {
-  "name": "Radio",
-  "count": 2
- },
- {
-  "name": "Seki",
-  "count": 2
- },
- {
-  "name": "Yoshihiro",
-  "count": 2
- },
- {
-  "name": "Takaichi",
-  "count": 2
- },
- {
-  "name": "Sanae",
-  "count": 2
  }
 ]
