@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W51",
- "generated_at": "2026-12-29T06:26:54+08:00",
+ "generated_at": "2026-12-29T15:04:59+08:00",
  "total": 1382,
  "fact_count": 1189,
  "opinion_count": 193,
@@ -10,9 +10,9 @@
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 172,
+   "count": 171,
    "opinion_count": 18,
-   "score": 5346.4
+   "score": 5319.0
   },
   {
    "track_id": "LLM",
@@ -159,6 +159,15 @@
    "score": 545.0
   },
   {
+   "track_id": "INV-POLICY",
+   "name": "投资政策与监管",
+   "domain": "investment",
+   "is_focus": false,
+   "count": 15,
+   "opinion_count": 0,
+   "score": 493.2
+  },
+  {
    "track_id": "MAC-CMD",
    "name": "大宗商品与能源",
    "domain": "macro",
@@ -166,15 +175,6 @@
    "count": 13,
    "opinion_count": 4,
    "score": 471.4
-  },
-  {
-   "track_id": "INV-POLICY",
-   "name": "投资政策与监管",
-   "domain": "investment",
-   "is_focus": false,
-   "count": 14,
-   "opinion_count": 0,
-   "score": 468.8
   },
   {
    "track_id": "MAC-PROP",
@@ -404,7 +404,7 @@
    "count": 11
   }
  ],
- "total_score": 28386.4,
+ "total_score": 28383.4,
  "other_count": 270,
  "other_opinion_count": 25
 }

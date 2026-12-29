@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W51",
- "generated_at": "2026-12-29T06:26:53+08:00",
+ "generated_at": "2026-12-29T15:04:58+08:00",
  "events": [
   {
    "id": "385fc079a444",
@@ -68262,7 +68262,7 @@
    "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\n\nIt was hard to argue across this code/text divide without sounding condescending or like a cult member.\n\n&mdash; Maciej Cegłowski, Notes From Atop the AI Summit",
    "content": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\n\nIt was hard to argue across this code/text divide without sounding condescending or like a cult member.\n\n&mdash; Maciej Cegłowski, Notes From Atop the AI Summit\n\n Tags: maciej-ceglowski, coding-agents, generative-ai, ai, llms",
    "published_at": "2026-12-19T21:53:24+00:00",
-   "fetched_at": "2026-12-29T06:22:06.118644+08:00",
+   "fetched_at": "2026-12-29T14:58:58.213963+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -68283,7 +68283,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "opinion",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 0,
@@ -68571,7 +68571,7 @@
    "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the world have been responding to public outrage about deepfakes.\nStarting in January 2027, the Californi",
    "content": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the world have been responding to public outrage about deepfakes.\nStarting in January 2027, the California AI Transparency Act (CAITA) is requiring large online platforms such as Meta to detect industry-standard generative-AI labels embedded in audio, images, and video, and ensure that users can read them. These machine-readable labels are relatively new: Since last August, CAITA has required the large generative AI providers, such as OpenAI, to add such labels to AI-generated images, audio, and video. California plans to keep ratcheting up the pressure: As of January 2028, it will require camera and smartphone makers to offer watermarking on their devices.\nBecause California is central to technology markets worldwide, 2027 is the year that engineers will have to field the software and hardware needed to reveal deepfakes and ensure that it’s durable enough to survive the rough and tumble of the internet.\nFrom metadata to durable provenanceCAITA requires companies to make the origin of a file and any unauthorized modifications easy for end users to see, but the law’s wording allows multiple ways of achieving that. One way is to add metadata to media files that the creator cryptographically signs. But because that metadata layer is accessible to anyone, it’s also easy to remove or modify. Another method, called watermarking, secretly modifies data inside the media file, unlike a conventional photographer’s visible watermark on a photo. A consumer is unlikely to notice this type of watermark, and an adversary will have difficulty detecting or modifying it. When labeled digital files become the default, consumers will know to suspect any file missing such a label to be fake. The European Union implemented requirements similar to California’s in 2026.\nThe ideas predate the laws. In 2021, Adobe, Microsoft, and other firms created the Coalition for Content Provenance and Authenticity (C2PA), to develop an open technical standard for signing digital content, akin to the digital certificates that web browsers use to verify a website publisher’s identity.\n“We are checking the story,” –Tina Nikoukhah, GetReal vice-president of research\nBut when LinkedIn began implementing C2PA labels, it had trouble capturing metadata from different hardware makers. Sociologist David Evan Harris at the University of California, Berkeley, tested devices from Google, Leica, Nikon, and Sony and found that their metadata-capture tools sometimes failed or mislabeled photos. “I spent a lot of time trying to get [one company’s camera] to work, then finally got a [company official] to admit, ‘Oh yeah, it’s a little bit broken,’” Harris says.\nHe discovered, for instance, that converting one camera’s RAW file to JPEG in Adobe Lightroom stripped the C2PA credentials for LinkedIn’s purposes. JPEGs from Google Pixel phones carried inaccurate origin metadata.\n“Google did not do the C2PA implementation right,” says digital-forensics researcher Hany Farid of Dartmouth College and cofounder of GetReal Security, a startup developing deepfake-detection tools. “These are complicated things, but it’s fixable.”\nWatermarking and storytellingThe job of fixing digital provenance will probably require more than just metadata. Watermarks are more tamper-resistant than metadata. And because watermarks are embedded within the media, they’re more resilient to the kind of cropping, compression, and transmission that can interfere with metadata. Nicolas Bodin, the CEO of AI detection and watermarking",
    "published_at": "2026-12-19T14:00:01+00:00",
-   "fetched_at": "2026-12-29T06:22:04.947242+08:00",
+   "fetched_at": "2026-12-29T14:58:57.108063+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -68590,14 +68590,14 @@
     "TEC-BCI",
     "TEC-QUANT"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "INV-POLICY",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.9,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 39,
+   "importance_score": 34,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -68606,7 +68606,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 2,
-    "focus_boost": true
+    "focus_boost": false
    },
    "ai_summary": "Generative AI has led to a global blight of deepfake media.",
    "ai_summary_raw": "Generative AI has led to a global blight of deepfake media.",
@@ -69676,7 +69676,7 @@
    "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\n\nA behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.\n\n \n\n Tags: youtube, datasette, baked-data",
    "content": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\n\nA behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.\n\n \n\n Tags: youtube, datasette, baked-data",
    "published_at": "2026-12-19T23:56:01+00:00",
-   "fetched_at": "2026-12-29T06:22:06.118519+08:00",
+   "fetched_at": "2026-12-29T14:58:58.213848+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -69697,7 +69697,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 25,
@@ -74519,7 +74519,7 @@
    "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20)\n\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\n\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\n\nThe new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-p",
    "content": "The <datasette-lite> Web Component (Datasette Advent Day 20)\n\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\n\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\n\nThe new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data.\n\n \n\n Tags: youtube, datasette, web-components, datasette-lite",
    "published_at": "2026-12-20T22:50:17+00:00",
-   "fetched_at": "2026-12-29T06:22:06.118387+08:00",
+   "fetched_at": "2026-12-29T14:58:58.213757+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -74540,7 +74540,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 25,
