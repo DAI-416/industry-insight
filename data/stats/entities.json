@@ -1,22 +1,30 @@
 [
  {
   "name": "Cuba",
-  "count": 21
+  "count": 23
  },
  {
   "name": "Trump",
-  "count": 15
- },
- {
-  "name": "Anthropic",
-  "count": 12
- },
- {
-  "name": "网络安全",
-  "count": 10
+  "count": 16
  },
  {
   "name": "Claude",
+  "count": 13
+ },
+ {
+  "name": "Anthropic",
+  "count": 13
+ },
+ {
+  "name": "网络安全",
+  "count": 12
+ },
+ {
+  "name": "Washington",
+  "count": 11
+ },
+ {
+  "name": "Bloomberg",
   "count": 10
  },
  {
@@ -24,7 +32,7 @@
   "count": 9
  },
  {
-  "name": "Washington",
+  "name": "SCMP",
   "count": 9
  },
  {
@@ -40,7 +48,7 @@
   "count": 8
  },
  {
-  "name": "芯片",
+  "name": "OpenAI",
   "count": 8
  },
  {
@@ -48,15 +56,11 @@
   "count": 8
  },
  {
-  "name": "SCMP",
-  "count": 8
+  "name": "IPO",
+  "count": 7
  },
  {
-  "name": "Bloomberg",
-  "count": 8
- },
- {
-  "name": "黄金",
+  "name": "芯片",
   "count": 7
  },
  {
@@ -64,23 +68,23 @@
   "count": 7
  },
  {
+  "name": "Desktop",
+  "count": 7
+ },
+ {
+  "name": "Nvidia",
+  "count": 7
+ },
+ {
   "name": "Prime",
   "count": 6
  },
  {
-  "name": "IPO",
+  "name": "黄金",
   "count": 6
  },
  {
-  "name": "OpenAI",
-  "count": 6
- },
- {
-  "name": "Desktop",
-  "count": 6
- },
- {
-  "name": "Nvidia",
+  "name": "Financial",
   "count": 6
  },
  {
@@ -92,7 +96,19 @@
   "count": 5
  },
  {
+  "name": "大模型",
+  "count": 5
+ },
+ {
   "name": "Wall",
+  "count": 5
+ },
+ {
+  "name": "Kowloon",
+  "count": 5
+ },
+ {
+  "name": "Cuban",
   "count": 5
  },
  {
@@ -104,7 +120,15 @@
   "count": 5
  },
  {
-  "name": "Financial",
+  "name": "Finch",
+  "count": 5
+ },
+ {
+  "name": "Umber",
+  "count": 5
+ },
+ {
+  "name": "算力",
   "count": 5
  },
  {
@@ -116,23 +140,11 @@
   "count": 4
  },
  {
-  "name": "大模型",
-  "count": 4
- },
- {
   "name": "原油",
   "count": 4
  },
  {
   "name": "AI-assisted",
-  "count": 4
- },
- {
-  "name": "Kowloon",
-  "count": 4
- },
- {
-  "name": "Cuban",
   "count": 4
  },
  {
@@ -144,19 +156,7 @@
   "count": 4
  },
  {
-  "name": "Disrupt",
-  "count": 4
- },
- {
-  "name": "Startup",
-  "count": 4
- },
- {
-  "name": "Every",
-  "count": 4
- },
- {
-  "name": "Battlefield",
+  "name": "Pentagon",
   "count": 4
  }
 ]

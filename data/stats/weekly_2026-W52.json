@@ -1,27 +1,27 @@
 {
  "week_key": "2026-W52",
- "generated_at": "2026-12-30T07:30:59+08:00",
+ "generated_at": "2026-12-30T14:11:27+08:00",
  "total": 1339,
- "fact_count": 1103,
- "opinion_count": 236,
+ "fact_count": 1101,
+ "opinion_count": 238,
  "track_activity": [
   {
    "track_id": "LLM",
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 128,
+   "count": 124,
    "opinion_count": 10,
-   "score": 4056.8
+   "score": 3943.0
   },
   {
    "track_id": "TEC-AI",
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 122,
-   "opinion_count": 38,
-   "score": 3766.4
+   "count": 123,
+   "opinion_count": 39,
+   "score": 3796.8
   },
   {
    "track_id": "MAC-TRADE",
@@ -37,9 +37,9 @@
    "name": "网络安全",
    "domain": "tech",
    "is_focus": false,
-   "count": 60,
+   "count": 61,
    "opinion_count": 7,
-   "score": 1644.6
+   "score": 1669.0
   },
   {
    "track_id": "INV-VC",
@@ -56,8 +56,8 @@
    "domain": "tech",
    "is_focus": false,
    "count": 32,
-   "opinion_count": 3,
-   "score": 1082.0
+   "opinion_count": 4,
+   "score": 1079.0
   },
   {
    "track_id": "INV-EXIT",
@@ -84,7 +84,7 @@
    "is_focus": false,
    "count": 34,
    "opinion_count": 3,
-   "score": 949.6
+   "score": 944.2
   },
   {
    "track_id": "MAC-GLOBAL",
@@ -138,7 +138,7 @@
    "is_focus": false,
    "count": 27,
    "opinion_count": 4,
-   "score": 732.0
+   "score": 730.2
   },
   {
    "track_id": "MAC-DATA",
@@ -155,7 +155,7 @@
    "domain": "macro",
    "is_focus": false,
    "count": 15,
-   "opinion_count": 2,
+   "opinion_count": 3,
    "score": 525.6
   },
   {
@@ -220,7 +220,7 @@
   "M-CN": 106
  },
  "importance_dist": {
-  "normal": 301,
+  "normal": 299,
   "low": 631,
   "critical": 55,
   "important": 116
@@ -306,11 +306,11 @@
    "count": 17
   },
   {
-   "name": "数据中心",
+   "name": "算力",
    "count": 17
   },
   {
-   "name": "算力",
+   "name": "数据中心",
    "count": 17
   },
   {
@@ -406,7 +406,7 @@
    "count": 9
   }
  ],
- "total_score": 24431.2,
+ "total_score": 24362.0,
  "other_count": 334,
- "other_opinion_count": 34
+ "other_opinion_count": 33
 }
