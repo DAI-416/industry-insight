@@ -1,15 +1,15 @@
 [
  {
   "name": "南华早报",
-  "count": 1699
+  "count": 1732
  },
  {
   "name": "华尔街见闻",
-  "count": 1172
+  "count": 1188
  },
  {
   "name": "Techmeme",
-  "count": 693
+  "count": 700
  },
  {
   "name": "虎嗅",
@@ -25,7 +25,7 @@
  },
  {
   "name": "The Decoder",
-  "count": 200
+  "count": 202
  },
  {
   "name": "Simon Willison",
@@ -37,6 +37,6 @@
  },
  {
   "name": "MIT 科技评论",
-  "count": 54
+  "count": 55
  }
 ]

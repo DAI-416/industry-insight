@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W52",
- "generated_at": "2027-01-01T09:54:25+08:00",
+ "generated_at": "2027-01-01T18:57:50+08:00",
  "total": 1341,
  "fact_count": 1102,
  "opinion_count": 239,
@@ -11,7 +11,7 @@
    "domain": "tech",
    "is_focus": true,
    "count": 124,
-   "opinion_count": 9,
+   "opinion_count": 10,
    "score": 3941.8
   },
   {
@@ -20,7 +20,7 @@
    "domain": "tech",
    "is_focus": true,
    "count": 123,
-   "opinion_count": 39,
+   "opinion_count": 38,
    "score": 3792.0
   },
   {
@@ -37,9 +37,9 @@
    "name": "网络安全",
    "domain": "tech",
    "is_focus": false,
-   "count": 62,
+   "count": 63,
    "opinion_count": 8,
-   "score": 1688.0
+   "score": 1712.4
   },
   {
    "track_id": "INV-VC",
@@ -55,9 +55,9 @@
    "name": "算力与基础设施",
    "domain": "tech",
    "is_focus": false,
-   "count": 34,
+   "count": 33,
    "opinion_count": 3,
-   "score": 1129.6
+   "score": 1103.4
   },
   {
    "track_id": "INV-EXIT",
@@ -84,7 +84,7 @@
    "is_focus": false,
    "count": 33,
    "opinion_count": 3,
-   "score": 917.4
+   "score": 915.6
   },
   {
    "track_id": "MAC-GLOBAL",
@@ -100,9 +100,9 @@
    "name": "半导体",
    "domain": "tech",
    "is_focus": true,
-   "count": 23,
+   "count": 24,
    "opinion_count": 1,
-   "score": 806.6
+   "score": 836.4
   },
   {
    "track_id": "TEC-AUTO",
@@ -132,22 +132,22 @@
    "score": 749.8
   },
   {
-   "track_id": "TEC-CE",
-   "name": "消费电子与智能硬件",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 27,
-   "opinion_count": 5,
-   "score": 730.2
-  },
-  {
    "track_id": "MAC-DATA",
    "name": "增长与景气数据",
    "domain": "macro",
    "is_focus": false,
-   "count": 19,
+   "count": 20,
    "opinion_count": 3,
-   "score": 705.4
+   "score": 743.6
+  },
+  {
+   "track_id": "TEC-CE",
+   "name": "消费电子与智能硬件",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 26,
+   "opinion_count": 6,
+   "score": 708.8
   },
   {
    "track_id": "MAC-CMD",
@@ -209,7 +209,7 @@
    "domain": "investment",
    "is_focus": false,
    "count": 1,
-   "opinion_count": 72,
+   "opinion_count": 71,
    "score": 26.2
   }
  ],
@@ -220,8 +220,8 @@
   "M-CN": 106
  },
  "importance_dist": {
-  "normal": 297,
-  "low": 633,
+  "normal": 298,
+  "low": 632,
   "critical": 55,
   "important": 117
  },
@@ -306,11 +306,11 @@
    "count": 17
   },
   {
-   "name": "数据中心",
+   "name": "算力",
    "count": 17
   },
   {
-   "name": "算力",
+   "name": "数据中心",
    "count": 17
   },
   {
@@ -406,7 +406,7 @@
    "count": 9
   }
  ],
- "total_score": 24409.0,
- "other_count": 333,
+ "total_score": 24452.0,
+ "other_count": 332,
  "other_opinion_count": 34
 }

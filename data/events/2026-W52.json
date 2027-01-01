@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W52",
- "generated_at": "2027-01-01T09:54:25+08:00",
+ "generated_at": "2027-01-01T18:57:49+08:00",
  "events": [
   {
    "id": "fdf179648efe",
@@ -17426,7 +17426,7 @@
    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "content": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "published_at": "2026-12-22T14:02:46+00:00",
-   "fetched_at": "2027-01-01T03:47:43.192981+08:00",
+   "fetched_at": "2027-01-01T18:56:51.818568+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -17443,16 +17443,24 @@
    "tracks_hint": [
     "LLM"
    ],
-   "track_id": "TEC-AI",
+   "track_id": "TEC-SEC",
    "market_primary": "M-GL",
    "market_related": [],
-   "content_type": "opinion",
+   "content_type": "fact",
    "classify_confidence": 0.85,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 0,
-   "importance_level": "opinion",
-   "event_type": "观点评论",
+   "importance_score": 34,
+   "importance_level": "low",
+   "event_type": "常规经营",
+   "score_detail": {
+    "source": 17,
+    "event": 10,
+    "breadth": 5,
+    "density": 0,
+    "timeliness": 2,
+    "focus_boost": false
+   },
    "ai_summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "ai_summary_raw": "An early assessment of Google DeepMind’s built-in security oversight agent.",
    "summary_method": "first_sentence",
@@ -17529,7 +17537,7 @@
    "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. According to that 2017 paper, transformers allowed for “dispensing with recurrence…entirely.” But recently, something surprising has happened. Recurrence has made a recurrence.\nIn a recurrent neural network, the system digests data one bite at a time. It updates its internal state with each bite and uses",
    "content": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. According to that 2017 paper, transformers allowed for “dispensing with recurrence…entirely.” But recently, something surprising has happened. Recurrence has made a recurrence.\nIn a recurrent neural network, the system digests data one bite at a time. It updates its internal state with each bite and uses that state to guide its responses, continuing to update its state as it generates answers. The step-by-step process recurrently revises its memory. A transformer works differently. It processes every word in a question in parallel, accelerating computation. It uses a mechanism called attention to focus more on certain words when generating its output. That’s why the 2017 paper was titled “Attention Is All You Need.”\nAttention got the world’s attention. Transformers, and the software built around them, have drawn trillions of dollars in investment, allowing them to write emails, prove theorems, answer queries, translate conversations, generate code, and get up to no good by going “rogue” and hacking websites. The largest of large language models (LLMs) require massive resources, especially as their workloads have evolved. Power users now regularly ask them to analyze huge collections of documents, and reasoning models use long “chains of thought” to reach conclusions. They ingest multimedia, including images, video, and audio. And when connected to other software tools, LLMs act as agents that execute multistep tasks.\nIn all of these cases, the models operate over long “contexts,” filling their internal memories with what they’ve seen and done so far. The architecture that has allowed these feats—the ability to hold a lot of data at once and allocate attention to parts of it—also imposes limitations. Memory capacity is finite, and expensive. With long contexts, transformers are also computationally costly, because their attention mechanism calculates relationships between every pair of tokens in the context, even as it gives some relationships more weight than others.\nNow, proponents of a new generation of recurrent models, called state-space models (SSMs), say they offer dramatic gains in speed and efficiency. Some leading AI companies are combining transformers and SSMs in hybrid architectures. Looking into 2027, “All I can say is that I think these will be around to stay,” says Albert Gu, a computer scientist at Carnegie Mellon University. “I predict that more and more frontier or near-frontier models will become hybrids.” \nThe Evolution of State-Space Models Understanding the advantages—and weaknesses—of state-space models requires looking at how their memory operates. LLMs process text as tokens, typically words or word fragments. In conventional transformers, “attention maps” track relationships between every token and every other token. Because the map expands both horizontally and vertically, it grows in proportion to the square of the context length. Doubling the context quadruples the memory and compute needed to process the entire sequence, slowing down the model. \nSSMs, by contrast, maintain a fixed-size memory in each layer. When a new token passes through, the network updates its state according to rules learned during training, maintaining a compressed version of the sequence so far. Computation thus scales only linearly for SSMs. \nGu offers an analogy for comparing transformers with SSMs. “I think of transformers as being like a database,” he says. “It caches the whole data, and then it can look back over everything that it’s seen before. And the linear models are more like a brain. They’re basically trying to summarize all the information into a state.” For example, when you read a book, you’re not memorizing the text; yo",
    "published_at": "2026-12-22T14:00:01+00:00",
-   "fetched_at": "2027-01-01T09:53:32.456049+08:00",
+   "fetched_at": "2027-01-01T18:56:51.413148+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -17548,11 +17556,11 @@
     "TEC-BCI",
     "TEC-QUANT"
    ],
-   "track_id": "INV-VIEW",
+   "track_id": "LLM",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "opinion",
-   "classify_confidence": 0.9,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 0,
@@ -22040,7 +22048,7 @@
    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "content": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
    "published_at": "2026-12-22T19:00:00+00:00",
-   "fetched_at": "2027-01-01T09:53:32.802075+08:00",
+   "fetched_at": "2027-01-01T18:56:51.631991+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -22061,7 +22069,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 39,
@@ -23129,7 +23137,7 @@
    "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
    "content": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
    "published_at": "2026-12-22T12:00:00+00:00",
-   "fetched_at": "2027-01-01T09:53:32.802110+08:00",
+   "fetched_at": "2027-01-01T18:56:51.632022+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -23150,7 +23158,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.95,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 39,
@@ -25589,7 +25597,7 @@
    "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\n\nAlex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.\n\nThe video features these plugins, all created by Alex:\n\ndatasette-otel-viewer for debugging traces locally\ndatasette-otel-otlp-exporter for sending them to OTLP endpoints\ndatasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3\n\n \n\n Tags: youtube, datasette, alex-gar",
    "content": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\n\nAlex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.\n\nThe video features these plugins, all created by Alex:\n\ndatasette-otel-viewer for debugging traces locally\ndatasette-otel-otlp-exporter for sending them to OTLP endpoints\ndatasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3\n\n \n\n Tags: youtube, datasette, alex-garcia, opentelemetry",
    "published_at": "2026-12-22T23:58:27+00:00",
-   "fetched_at": "2027-01-01T09:53:33.663794+08:00",
+   "fetched_at": "2027-01-01T18:56:52.007609+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -25644,7 +25652,7 @@
    "summary": "Release: datasette-export-database 0.3a3\n\n \n\nFixed a bug where exporting a database with a malicious filename could trigger code execution. #8\n\nSpotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
    "content": "Release: datasette-export-database 0.3a3\n\n \n\nFixed a bug where exporting a database with a malicious filename could trigger code execution. #8\n\nSpotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
    "published_at": "2026-12-22T23:57:20+00:00",
-   "fetched_at": "2027-01-01T09:53:33.663838+08:00",
+   "fetched_at": "2027-01-01T18:56:52.007648+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -25699,7 +25707,7 @@
    "summary": "Release: llm-anthropic 0.32\n\n \n\nAdded models claude-opus-5.6 and claude-sonnet-5.6 #110\n\n \n \n Tags: llm, anthropic, claude",
    "content": "Release: llm-anthropic 0.32\n\n \n\nAdded models claude-opus-5.6 and claude-sonnet-5.6 #110\n\n \n \n Tags: llm, anthropic, claude",
    "published_at": "2026-12-22T23:53:09+00:00",
-   "fetched_at": "2027-01-01T09:53:33.663880+08:00",
+   "fetched_at": "2027-01-01T18:56:52.007683+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -25720,7 +25728,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.99,
+   "classify_confidence": 0.95,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 29,
@@ -25809,7 +25817,7 @@
    "summary": "Release: asgi-gzip 0.4\n\n My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library.\n\nThis release catches up to Starlette's most recent implementation, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).\n\n \n \n Tags: starlette, gzip, asgi, pyodide",
    "content": "Release: asgi-gzip 0.4\n\n My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library.\n\nThis release catches up to Starlette's most recent implementation, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).\n\n \n \n Tags: starlette, gzip, asgi, pyodide",
    "published_at": "2026-12-22T23:49:26+00:00",
-   "fetched_at": "2027-01-01T09:53:33.663935+08:00",
+   "fetched_at": "2027-01-01T18:56:52.007730+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -35988,7 +35996,7 @@
    "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\n\nWhen I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build nex",
    "content": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\n\nWhen I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next.\n\n&mdash; Boris Cherny, We are entering the software singularity\n\n Tags: coding-agents, anthropic, claude, generative-ai, boris-cherny, ai, llms, ai-assisted-programming",
    "published_at": "2026-12-23T10:29:47+00:00",
-   "fetched_at": "2027-01-01T09:53:33.663720+08:00",
+   "fetched_at": "2027-01-01T18:56:52.007545+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -42356,7 +42364,7 @@
    "summary": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats.\nHENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination, a distant retrograde orbit around the sun that’s never before been occupied by an artificial satellite. The CubeSat is set to launch in March aboard an Ariane 6 rocket, as a piggyback on the Plato mis",
    "content": "European engineers are readying a CubeSat jam-packed with innovative technologies for its mission to help protect Earth’s pipelines and power grids from the impacts of severe solar storms. The mission will also pave the way for cheaper, more agile deep-space exploration using CubeSats.\nHENON will be the first CubeSat to use its own thrusters to cross a vast region of space to reach a destination, a distant retrograde orbit around the sun that’s never before been occupied by an artificial satellite. The CubeSat is set to launch in March aboard an Ariane 6 rocket, as a piggyback on the Plato mission, which will search for earthlike exoplanets.\n“The first and foremost objective of the HENON mission is to demonstrate that CubeSats can fly by themselves in deep space and perform missions,” says Roger Walker, head of the In-Orbit Technology Demonstration & Validation Division at the European Space Agency, which developed the mission. “In HENON’s case, it will also prove whether we can provide those advanced warnings of CMEs, which would be a big improvement on what we currently have.”\nWhy are CMEs such a big problem?CMEs, or coronal mass ejections, are the expulsions of magnetized plasma from the sun’s upper atmosphere that hurtle toward our planet. In its remote orbit, HENON will spend around three months a year directly between the sun and Earth, having a unique view of the intensity of CMEs. Although space weather forecasters on Earth see when the sun blasts out a CME, they currently have very limited means of predicting how powerful the impacts of that mass ejection will be. CMEs take about three days to reach Earth. When they hit the planet’s magnetosphere, they can disrupt its magnetic field, triggering mesmerizing auroral displays but also geomagnetic storms that can knock out power grids, damage satellites and oil pipelines, and disrupt GPS signals.\nThe scale of the impact does not depend only on the mass ejection’s size. The orientation of the plasma’s magnetic field affects whether the charged cloud slides past our planet or breaks through its magnetic field, inducing currents in Earth’s crust and atmosphere.\nGeomagnetic storms can knock out power grids, damage satellites and oil pipelines, and disrupt GPS signals.\n“We can’t tell from a picture of the sun where the CME’s magnetic field is pointing,” says Jonathan Eastwood, a professor of space physics at Imperial College London, and a leader of the team that built one of the instruments aboard HENON. “The only way to know is to measure it in situ with a satellite, but the satellites that do that currently sit at the Lagrange point 1 between the sun and Earth.”\n Imagery from the ESA Proba-3 spacecraft shows mass ejections from the sun in the inner corona (green) and outer corona (red).Proba-2/Proba-3/SOHO/SWAP/ASPIICS/LASCO C2/NASA/ESA\nThe Lagrange point 1 (L1) is a region on the sun-Earth axis, around 1.5 million km from Earth, where the gravitational forces of the two bodies are in balance. When a CME reaches L1, satellites such as the National Oceanic and Atmospheric Administration’s SOLAR-1 and DSCOVR measure its strength and magnetic orientation and beam the data to Earth. But the warning only reaches Earth one hour—at best—before the CME does.\nThat’s not enough. “Power grid operators need at least 2 to 3 hours’ advance warning to take operational measures to protect the grids from the worst effects of severe space weather,” says Eastwood.\nHow will HENON warn us about CMEs?This is where the 30-kilogram HENON will make a difference. In its distant retrograde orbit, the CubeSat will circle the sun on a slightly elliptical trajectory overlapping with Earth’s more circular orbit. (The retrograde part means that the satellite will appear from Earth to be orbiting around it in the opposite direction of the moon’s orbit.) An object in a distant retrograde orbit can move within a range from 12 million to 24 million km from Earth. For about three months each year, the spacecraf",
    "published_at": "2026-12-23T14:00:01+00:00",
-   "fetched_at": "2027-01-01T09:53:32.454445+08:00",
+   "fetched_at": "2027-01-01T18:56:51.411720+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -42739,7 +42747,7 @@
    "summary": "This article is brought to you by The Lee Company.\nCooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights.\nAs AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When cooling can’t keep up with modern workloads, the consequences can be costly: chips throttle, performance collapses, and systems shut down. Engineers are increasingly turning to direct-to-chip liquid cooling (D2C) — an approach that removes heat far more eff",
    "content": "This article is brought to you by The Lee Company.\nCooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights.\nAs AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When cooling can’t keep up with modern workloads, the consequences can be costly: chips throttle, performance collapses, and systems shut down. Engineers are increasingly turning to direct-to-chip liquid cooling (D2C) — an approach that removes heat far more efficiently than traditional air systems. But simply bringing coolant to the processor isn’t enough. The real performance gains come from how precisely that fluid is controlled, metered, and distributed to the chip.\nThis article explores how precision microfluidic components can help thermal design engineers get more out of their direct-to-chip cooling systems through smarter flow control. To do that, we’ll answer three questions:\nWhy is thermal management getting harder?How does D2C liquid cooling address what air systems can’t?What microfluidic components enable precise chip-level flow control in D2C systems?Why is thermal management getting harder?Every watt spent on cooling is a watt not driving processing needs — resulting in wasted energy that drives up costs and limits performance. While that tradeoff has always existed, modern performance demands have made it a defining challenge for thermal design engineers, who are under increasing pressure to minimize cooling overhead and maximize computing power.\nThis inefficiency is reflected in power usage effectiveness (PUE), a key metric for measuring data center energy efficiency. As modern chip power densities rise, improving PUE increasingly requires removing heat closer to where it is generated: right at the chip.\nSeveral converging factors are making that goal harder to achieve:\nRising Power Density: High end data center CPUs and GPUs now dissipate ~300-1000 watts per chip, depending on platform and form factor, with each generation raising that ceiling further. At these heat fluxes, the gap between power consumed and power delivered to processing widens.Escalating Energy Costs: Cooling represents a substantial share of total data center energy consumption. Small inefficiencies multiply, making every cooling decision a direct tradeoff against performance.Growing Thermal Bottlenecks: Higher chip densities strain traditional air cooling methods. In liquid cooling architectures, engineers have long relied on orifices or channel geometry to control flow, but that approach offers little precision over where and how coolant is applied.Water and Sustainability Constraints: Evaporative and other water-intensive thermal management approaches can consume large amounts of water, raising sustainability concerns at scale.How does D2C liquid cooling address what air systems can’t?D2C liquid cooling removes heat directly from CPUs and GPUs by mounting liquid-cooled cold plates onto the processor package itself. By coupling the coolant at the source of heat generation, D2C achieves significantly higher heat transfer efficiency than air cooling —while still integrating into standard server architectures. As a result, this approach enables higher chip power levels, increased rack densities, and more consistent thermal performance across varying workloads.\nWithin D2C liquid cooling, two primary approaches are commonly used:\nSingle-Phase CoolingIn single-phase cooling systems, the working fluid remains in a liquid state throughout operation. The liquid flows through the cold plate, absorbs heat from the chip, and is then cooled in a heat exchanger before being recirculated.\nBecause single-phase cooling relies on well-understood liquid heat transfer rather than phase change, these designs are widely deployed today. They offer substantial gains over air cooling in efficiency and scalability while maintaining ",
    "published_at": "2026-12-23T12:17:45+00:00",
-   "fetched_at": "2027-01-01T09:53:32.455330+08:00",
+   "fetched_at": "2027-01-01T18:56:51.412509+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -43398,7 +43406,7 @@
    "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
    "content": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
    "published_at": "2026-12-23T00:00:00+00:00",
-   "fetched_at": "2027-01-01T09:53:32.801990+08:00",
+   "fetched_at": "2027-01-01T18:56:51.631905+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -44195,7 +44203,7 @@
    "summary": "Datasette Edit (Datasette Advent Day 23)\n\nDatasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\n\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.\n\nDatasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account.\n\n \n\n Tags: projects",
    "content": "Datasette Edit (Datasette Advent Day 23)\n\nDatasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\n\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.\n\nDatasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account.\n\n \n\n Tags: projects, youtube, datasette, webassembly, pyodide, datasette-lite, openrouter, datasette-agent",
    "published_at": "2026-12-23T23:55:15+00:00",
-   "fetched_at": "2027-01-01T09:53:33.663631+08:00",
+   "fetched_at": "2027-01-01T18:56:52.007468+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -46623,7 +46631,7 @@
    "summary": "中国统计信息服务中心 卓创资讯  据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年12月中旬与12月上旬相比，15种产品价格上涨，32种下降，3种持平。 2026年12月中旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属    螺纹钢...",
    "content": "中国统计信息服务中心 卓创资讯  据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年12月中旬与12月上旬相比，15种产品价格上涨，32种下降，3种持平。 2026年12月中旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属    螺纹钢（Φ20mm，HRB400E）吨3084.3-45.2-1.4线材（Φ8—10mm，HPB300）吨3294.6-40.7-1.2普通中板（20mm，Q235）吨3263.0-25.2-0.8热轧普通板卷（4.75—11.5mm，Q235）吨3134.9-44.2-1.4无缝钢管（219*6，20#）吨3971.9-12.0-0.3角钢（5#）吨3321.5-29.1-0.9二、有色金属    电解铜（1#）吨94941.7-4570.8-4.6铝锭（A00）吨19943.3-2145.5-9.7铅锭（1#）吨15500.0-162.5-1.0锌锭（0#）吨23533.3-488.0-2.0三、化工产品    硫酸（98%）吨1151.3-99.6-8.0烧碱（液碱，32%）吨582.919.23.4甲醇（优等品）吨3399.5-56.3-1.6纯苯（石油苯，工业级）吨7775.282.41.1乙醇（95.0%）吨5470.2-31.9-0.6聚乙烯（LLDPE，熔融指数2薄膜料）吨9550.3-258.0-2.6聚丙烯（拉丝料）吨10291.735.40.3冰醋酸（99.5%及以上）吨3187.214.10.4顺丁胶（BR9000）吨16919.4519.43.2涤纶长丝（POY150D/48F）吨8970.8-16.7-0.2磷酸铁锂（普通动力型）吨42275.4400.41.0四、石油天然气    液化天然气（LNG）吨6329.4-208.6-3.2液化石油气（LPG）吨6266.4-295.0-4.5汽油（95#国VI）吨9439.230.30.3柴油（0#国VI）吨8345.5-269.4-3.1石蜡（58#半）吨7435.0-115.0-1.5五、煤炭    无烟煤（洗中块）吨1547.50.00.0山西优混（5500大卡）吨1042.224.62.4焦煤（主焦煤）吨2150.00.00.0焦炭（准一级冶金焦）吨1854.78.30.4六、非金属矿物制品    普通硅酸盐水泥（P.O 42.5散装）吨269.4-1.4-0.5浮法平板玻璃（5/6mm）吨1075.1-3.1-0.3多晶硅（致密料）千克39.1-1.9-4.6七、农产品（主要用于加工）    稻米（粳稻米）吨3887.9-59.3-1.5小麦（国标三等）吨2448.53.60.1玉米（黄玉米二等）吨2128.5-8.9-0.4棉花（皮棉，白棉三级）吨16380.342.00.3生猪（外三元）千克9.80.11.0大豆（黄豆）吨4718.8-52.5-1.1豆粕（粗蛋白含量≥43%）吨3172.6-43.1-1.3花生（油料花生米）吨7533.30.00.0白糖（国标一级白砂糖）吨5075.8-11.1-0.2八、农业生产资料    尿素（中小颗粒）吨1783.76.80.4磷肥（55%磷酸一铵）吨3633.1-3.2-0.1钾肥（港口62%白色氯化钾）吨2594.4-15.0-0.6复合肥（硫酸钾复合肥，氮磷钾含量45%）吨3258.9-60.1-1.8农药（草甘膦，95%原药）吨25458.3-1885.5-6.9九、林产品    天然橡胶（标准胶SCRWF）吨19926.7556.72.9纸浆（进口针叶浆）吨4811.4-63.5-1.3瓦楞纸（AA级120g）吨2776.160.12.2注：上期为2026年12月上旬。  附注  1.指标解释  流通领域重要生产资料市场价格，是指重要生产资料经营企业的批发和销售价格。与出厂价格不同，生产资料市场价格既包含出厂价格，也包含有经营企业的流通费用、利润和税费等。出厂价格与市场价格互相影响，存在时滞，两者的变动趋势在某一时间段内有可能会出现不完全一致的情况。  2.监测内容  流通领域重要生产资料市场价格监测内容包括9大类50种产品的价格。类别与产品规格说明详见附表。  3.监测范围  监测范围涵盖全国31个省（区、市）300多个交易市场的近2000家批发商、代理商、经销商等经营企业。  4.监测方法  价格监测方法包括信息员现场采价，电话、即时通讯工具和电子邮件询价等。  5.涨跌个数的统计  产品价格上涨、下降、持平个数按照涨跌幅（%）进行统计。 附表 流通领域重要生产资料市场价格监测产品规格说明表 序号监测产品规格型号说明 一、黑色金属   1螺纹钢Φ20mm，HRB400E屈服强度≥400MPa 2线材Φ8-10mm，HPB300屈服强度≥300MPa 3普通中板20mm，Q235屈服强度≥235MPa 4热轧普通板卷4.75-11.5mm，Q235屈服强度≥235MPa，宽度1500mm 5无缝钢管219*6，20#20#钢材，屈服强度≥245MPa 6角钢5#屈服强度≥235MPa 二、有色金属   7电解铜1#铜与银质量分数≥99.95% 8铝锭A00铝质量分数≥99.7% 9铅锭1#铅质量分数≥99.994%10锌锭0#锌质量分数≥99.995% 三、化工产品  11硫酸98%H2SO4质量分数≥98%12烧碱（液碱）32%NaOH质量分数≥32%的离子膜碱13甲醇优等品水质量含量≤0.10%14纯苯（石油苯）工业级苯纯度≥99.8%15乙醇95.0%普级乙醇16聚乙烯（LLDPE）熔融指数2薄膜料熔融指数：2.0±0.5g/10min17聚丙烯拉丝料熔融指数：3.0±0.9g/10min18冰醋酸99.5%及以上醋酸纯度≥99.5%19顺丁胶BR9000块状、乳白色，灰分≤0.20%20涤纶长丝POY150D/48F半光167分特，AA级21磷酸铁锂普通动力型能量密度≥120Wh/kg 四、石油天然气  22液化天然气LNG甲烷含量≥75%，密度≥430kg/m323液化石油气LPG饱和蒸汽压1380-1430kPa24汽油95#国VI国VI标准25柴油0#国VI国VI标准26石蜡58#半熔点不低于58℃ 五、煤炭  27无烟煤洗中块挥发分≤8%28山西优混5500大卡优质的混煤，热值5500大卡29焦煤主焦煤含硫量<1%30焦炭准一级冶金焦12.01%≤灰分≤13.50% 六、非金属矿物制品  31普通硅酸盐水泥P.O 42.5散装抗压强度42.5MPa32浮法平板玻璃5/6mm厚度为5/6mm的无色透明玻璃33多晶硅致密料纯度6N-9N 七、农产品（主要用于加工）  34稻米粳稻米杂质≤0.25%，水分≤15.5%35小麦国标三等杂质≤1.0%，水分≤12.5%36玉米黄玉米二等杂质≤1.0%，水分≤14.0%37棉花（皮棉）白棉三级纤维长度≥28mm，白或乳白色38生猪外三元三种外国猪杂交的肉食猪39大豆黄豆杂质≤1.0%，水分≤13.0%40豆粕粗蛋白含量≥43%粗蛋白≥43%，水分≤13.0%41花生油料花生米杂质≤1.0%，水分≤9.0%42白糖国标一级白砂糖蔗糖分≥99.6g/100g 八、农业生产资料  43尿素中小颗粒总氮≥46%，水分≤1.0%44磷肥磷酸一铵总养分(N+P2O5)=55%45钾肥氯化钾K2O=62%46复合肥硫酸钾复合肥氮磷钾含量45%47农药（草甘膦）95%原药草甘膦质量分数≥95% 九、林产品  48天然橡胶标准胶SCRWF杂质含量≤0.05%，灰分≤0.5%49纸浆进口针叶浆抗张指数≥85.0N·m/g，耐破指数≥6.5KPa·m2/g，撕裂指数≥9.0mN·m2/g50瓦楞纸AA级120g120±5g/m2",
    "published_at": "2026-12-24T09:30:00+08:00",
-   "fetched_at": "2027-01-01T09:53:46.046350+08:00",
+   "fetched_at": "2027-01-01T18:57:11.265112+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -49614,7 +49622,7 @@
    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
    "content": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
    "published_at": "2026-12-23T00:00:00+00:00",
-   "fetched_at": "2027-01-01T09:53:32.802035+08:00",
+   "fetched_at": "2027-01-01T18:56:51.631948+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -50443,7 +50451,7 @@
    "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids. Anywhere a legged robot is working around humans, it presents a potential danger of falling on them, which has made prospective custom",
    "content": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids. Anywhere a legged robot is working around humans, it presents a potential danger of falling on them, which has made prospective customers wary.\nSome robotics companies are therefore taking a different approach: robots with humanlike upper bodies but wheeled bases instead of legs and feet. Such designs aren’t ideal for deployment in less structured environments like homes, which are full of such things as stairs and narrow doorways, but they’re well suited for more predictable environments like factories and warehouses. The hope is that trading off some capability will yield more near-term scalability.\nOne of the leading companies betting on wheels is Walden Robotics, which emerged from stealth in July 2026 as a spin-off of Toyota Research Institute. In 2027, Walden plans to scale the production version of its Walden 1 wheeled humanoid, and expand commercial partnerships with companies that include Toyota and Samsung.\n“There are many reasons to build a robot with legs,” says Walden cofounder and CEO Russ Tedrake. “But the question is, what’s the addressable market, and what percentage of it is covered by a wheeled base? I think it’s a very high percentage.”\nThe Case for Wheeled HumanoidsThere are also many reasons to avoid legged humanoids. One issue is battery life. Legs have to constantly work just to hold the robot upright, whereas wheels don’t consume power when they’re not moving. What’s more, a bipedal robot that’s powerful enough to match a human in lifting capacity needs a large battery, which needs a heavy frame and more powerful motors, which in turn require an even larger battery.\nLegged robots are also inherently unstable. They rely on dynamic stability, which means that the robot must continuously make small adjustments to its position to keep from falling. Even so, falling is inevitable. “With a bipedal robot, falling is the event that sets the requirements on all of your components—they will experience forces during a fall that they never would during normal operation,” Tedrake explains. “If you can have a robot that doesn’t fall, that changes the design space considerably.” Greater design flexibility can mean increased efficiency and reliability, along with lower cost.\nIf a legged robot falls, it can damage itself and, more importantly, anyone nearby. That’s why bipedal humanoids deployed in warehouses or factories are typically required to remain behind safety barriers. To date, the only bipedal humanoid to directly address this safety issue is Agility Robotics’ recently announced Digit 5, which will lower itself to the ground and disable its motors whenever it detects a person approaching. It’s an effective solution, if not an elegant one. Wheeled robots don’t have these issues.\nAn Emerging Market for Wheeled Humanoids?“I think a lot of people underestimate safety,” says Tedrake. “The biggest advantage for a humanoid robot with wheels is that factories already have safety cases built around autonomous mobile robots with wheels. We can piggyback on that. Legged robots cannot.” \nNick Paine, CTO of the Austin, Texas–based robotics company Apptronik, agrees. “There are more mature standards out there for wheel platforms than there are for legged platforms.” The companies building legged humanoids can’t simply make their platforms safe by applying existing technology, says Paine. “It’s a bit of a science project. It’s possible, but there’s nondeterministic work involved to get there.”\n While Apptronik offers a legged version of its Apollo robot, the wheeled ",
    "published_at": "2026-12-24T14:00:03+00:00",
-   "fetched_at": "2027-01-01T09:53:32.454020+08:00",
+   "fetched_at": "2027-01-01T18:56:51.411353+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -52620,7 +52628,7 @@
    "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\n\ndbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.\n\nIn today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.\n\n \n\n Tags: sqlite, youtube, datasette, datasette-lite, alex-garcia, bluesky",
    "content": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\n\ndbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.\n\nIn today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.\n\n \n\n Tags: sqlite, youtube, datasette, datasette-lite, alex-garcia, bluesky",
    "published_at": "2026-12-24T22:58:15+00:00",
-   "fetched_at": "2027-01-01T09:53:33.663558+08:00",
+   "fetched_at": "2027-01-01T18:56:52.007406+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -54996,9 +55004,9 @@
    "title": "Tiny trackers are unlocking the lives of insects",
    "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
    "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;",
-   "content": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north, traveling several hundred miles from Mexico.\n\nDaniels is among a growing number of researchers building a kind of internet of insects, powered by networks of tiny trackers attached to critters like butterflies and bumblebees. In an era when pollinator numbers are plummeting amid habitat destruction and climate change, even the smallest detail about how these organisms move could inform crucial conservation decisions.\n\nAlthough radio collars and GPS tags have followed migrating mammals and birds on their long treks through the wild for decades, until now the devices have simply been too large and heavy for insects. Daniels’s team is testing a new transmitter called BluMorpho, which weighs less than a grain of rice and sports a small solar panel and a two-inch antenna. The US Fish and Wildlife Service (USFWS) is using the same tags to track bumblebees near a recently restored prairie in Illinois.\n\nBuilding out this network has already created buzz. Biologists with the USFWS watched a bumblebee cross the Mississippi River 30 times in four days, which hints that it forages on one side of the river and nests on the other. Another traveled 14 miles in one day, the equivalent of a human traveling over 1,000 miles.\n\nStill, the devices aren’t perfect. BluMorpho trackers work like Apple AirTags, which means there has to be a Bluetooth-enabled smartphone nearby to capture an insect’s location. That makes following them through unpopulated areas difficult. And at $200 a pop, the tags aren’t cheap. The University of Florida has only 20 trackers, and the USFWS deploys just 18. That’s scant given the quadrillions of bugs in the US alone, but it’s enough to glean insights. “We didn’t get any locations from these animals before, and now we’re getting thousands,” says Ryan Norris, a movement ecologist at the University of Guelph in Canada who studies dragonflies and monarchs.\n\nAs prices come down and access to the devices grows, Daniels is looking forward to a new era of big bug data. The insights it uncovers could allow scientists to track the journeys that pollinate plants and form the basis of our food webs, bolstering efforts to save beleaguered pollinators. \n\nCarrie Arnold is a freelance science journalist who lives in Virginia.",
+   "content": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north, traveling several hundred miles from Mexico.\n\nDaniels is among a growing number of researchers building a kind of internet of insects, powered by networks of tiny trackers attached to critters like butterflies and bumblebees. In an era when pollinator numbers are plummeting amid habitat destruction and climate change, even the smallest detail about how these organisms move could inform crucial conservation decisions.\n\nAlthough radio collars and GPS tags have followed migrating mammals and birds on their long treks through the wild for decades, until now the devices have simply been too large and heavy for insects. Daniels’s team is testing a new transmitter called BluMorpho, which weighs less than a grain of rice and sports a small solar panel and a two-inch antenna. The US Fish and Wildlife Service (USFWS) is using the same tags to track bumblebees near a recently restored prairie in Illinois.\n\nBuilding out this network has already created buzz. Biologists with the USFWS watched a bumblebee cross the Mississippi River 30 times in four days, which hints that it forages on one side of the river and nests on the other. Another traveled 14 miles in one day, the equivalent of a human traveling over 1,000 miles.\n\nStill, the devices aren’t perfect. BluMorpho trackers work like Apple AirTags, which means there has to be a Bluetooth-enabled smartphone nearby to capture an insect’s location. That makes following them through unpopulated areas difficult. And at $200 a pop, the tags aren’t cheap. The University of Florida has only 20 trackers, and the USFWS deploys just 18. That’s scant given the quadrillions of bugs in the US alone, but it’s enough to glean insights. “We didn’t get any locations from these animals before, and now we’re getting thousands,” says Ryan Norris, a movement ecologist at the University of Guelph in Canada who studies dragonflies and monarchs.\n\nAs prices come down and access to the devices grows, Daniels is looking forward to a new era of big bug data. The insights it uncovers could allow scientists to track the journeys that pollinate plants and form the basis of our food webs, bolstering efforts to save beleaguered pollinators.&nbsp;\n\nCarrie Arnold is a freelance science journalist who lives in Virginia.",
    "published_at": "2026-12-25T10:00:00+00:00",
-   "fetched_at": "2027-01-01T09:53:33.089484+08:00",
+   "fetched_at": "2027-01-01T18:56:51.917194+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -55019,10 +55027,10 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.9,
+   "classify_confidence": 0.95,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 32,
+   "importance_score": 29,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -55030,7 +55038,7 @@
     "event": 10,
     "breadth": 5,
     "density": 0,
-    "timeliness": 5,
+    "timeliness": 2,
     "focus_boost": false
    },
    "ai_summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida.",
@@ -57394,7 +57402,7 @@
    "summary": "根据对全国31个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），2026年全国棉花播种面积、单位面积产量和总产量分别如下：  一、全国棉花播种面积3018.7千公顷（4528.0万亩），比2025年增加39.5千公顷（59.3万亩），增长1.3%。  二、全国棉花单位面积产量2181.0公斤/公顷（145.4公斤/亩），比...",
    "content": "根据对全国31个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），2026年全国棉花播种面积、单位面积产量和总产量分别如下：  一、全国棉花播种面积3018.7千公顷（4528.0万亩），比2025年增加39.5千公顷（59.3万亩），增长1.3%。  二、全国棉花单位面积产量2181.0公斤/公顷（145.4公斤/亩），比2025年减少48.0公斤/公顷（3.2公斤/亩），下降2.2%。  三、全国棉花总产量658.4万吨，比2025年减少5.7万吨，下降0.9%。 国家统计局 2026年12月25日 2026年全国及各省（区、市）棉花生产情况 地区播种面积单位面积产量总产量（千公顷）（公斤/公顷）（万吨）全国总计3018.72181.0658.4北 京   天 津0.41534.80.1河 北53.71274.76.8山 西   内 蒙 古   辽 宁   吉 林   黑 龙 江   上 海   江 苏1.81603.10.3浙 江0.91434.80.1安 徽17.4955.31.7福 建   江 西19.11115.62.1山 东99.71253.212.5河 南3.71164.20.4湖 北89.3966.48.6湖 南62.51393.78.7广 东   广 西   海 南   重 庆   四 川   贵 州   云 南   西 藏   陕 西   甘 肃26.82098.85.6青 海   宁 夏   新 疆2642.82313.1611.3注：1.此表中部分数据因四舍五入，分省数合计与全国数略有差异。2.北京、山西、广西、贵州、云南、陕西等省（市）的棉花产量因不足0.1万吨，未列出；内蒙古、辽宁、吉林、黑龙江、上海、福建、广东、海南、重庆、四川、西藏、青海、宁夏等省（区、市）没有棉花生产。 关于棉花产量统计调查制度和方法的说明  全国棉花总产量为31个省（区、市）棉花产量的总和。  一、统计调查方法  棉花产量统计调查采取对主产区遥感测量和抽样调查，对非主产区全面统计相结合的方法，调查对象包括地块、农业生产经营户和经营单位。新疆通过遥感测量的方式取得棉花播种面积，抽样调查取得单位面积产量。其他地区由各省（区、市）统计局通过全面统计获取棉花面积和单产数据。  从2014年开始，国家统计局在新疆开展棉花遥感测量工作，通过高、中空间分辨率多时相卫星遥感影像结合地面抽样调查的方式，测量取得新疆棉花种植面积。新疆棉花遥感测量野外调查包括2000多个样本，总共50多万亩调查地块。  二、实测方法  按照《农林牧渔业统计报表制度》，棉花单位面积产量调查分别采用实地测量和入户测产的方法取得。  实地测量在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内的所有地块进行估产，按地块单产水平通过面积累计排序后等距抽样的方式，抽选5个具有代表性的地块作为实测地块。在棉花成熟后，人工实地抽选3个小样方，通过数桃、称重、核定损失等方法调查取得棉花单产。  入户测产在随机抽取的面积调查样本点内开展调查，棉花成熟期临近时，对样本点内所有户的地块进行估产，根据估产取得的各地块单产推算每户平均单产水平；在棉花成熟后，通过每户平均单产按面积累计等距抽样的方法，抽取10户，在棉花采摘结束后，入户对调查户的棉花播种面积、收获量、出售量、存放量、自用量等进行登记，计算单产水平。根据抽中样本地块单产推算全省（区、市）平均单位面积产量。",
    "published_at": "2026-12-25T03:00:01+08:00",
-   "fetched_at": "2027-01-01T09:53:46.046209+08:00",
+   "fetched_at": "2027-01-01T18:57:11.264960+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -57411,7 +57419,7 @@
    "tracks_hint": [
     "MAC-DATA"
    ],
-   "track_id": "OTHER-1",
+   "track_id": "MAC-DATA",
    "market_primary": "M-A",
    "market_related": [],
    "content_type": "fact",
@@ -58812,7 +58820,7 @@
    "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\n\nDon't miss the diva pelican hidden in the gift box at the back of the scene!\n\n Tags: claude",
    "content": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\n\nDon't miss the diva pelican hidden in the gift box at the back of the scene!\n\n Tags: claude",
    "published_at": "2026-12-25T15:45:33+00:00",
-   "fetched_at": "2027-01-01T09:53:33.663386+08:00",
+   "fetched_at": "2027-01-01T18:56:52.007263+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -58833,7 +58841,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.9,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 32,
@@ -59408,7 +59416,7 @@
    "summary": "How I build and release Datasette plugins (Datasette Advent Day 25)\n\nMy full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.\n\nThe plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite.\n\n \n\n Tags: youtube, datasette",
    "content": "How I build and release Datasette plugins (Datasette Advent Day 25)\n\nMy full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.\n\nThe plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite.\n\n \n\n Tags: youtube, datasette",
    "published_at": "2026-12-25T11:31:54+00:00",
-   "fetched_at": "2027-01-01T09:53:33.663450+08:00",
+   "fetched_at": "2027-01-01T18:56:52.007316+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -61225,7 +61233,7 @@
    "summary": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph.\nTo celebrate the 150th anniversary of Bell’s achievement, IEEE cohosted an event marking the anniversary of his foundational patent being granted. The event was held at the U.S. Patent and Trademark Office’s (USPTO) headquarters in Wash",
    "content": "You might not think twice about calling your distant friends and family to share news. But someone who wanted to do so before the invention of the telephone 150 years ago would have had to send a letter, which might have taken weeks or months to be delivered. It wasn’t until 1876 that Alexander Graham Bell made the first phone call using his harmonic telegraph.\nTo celebrate the 150th anniversary of Bell’s achievement, IEEE cohosted an event marking the anniversary of his foundational patent being granted. The event was held at the U.S. Patent and Trademark Office’s (USPTO) headquarters in Washington, D.C. IEEE collaborated with descendents of Bell, AT&T, the U.S. Library of Congress, Qualcomm, the Smithsonian Institution, and a number of patent and professional organizations.\nPanelists at the event discussed the history of patents and why they are still important. The IEEE History and Heritage group debuted two IEEE Global Museum virtual exhibits and documentary shorts about Bell and the landmark first telephone call.\n“As one of IEEE’s founders, Alexander Graham Bell represents exactly the kind of curiosity-driven, cross-disciplinary thinking that has always defined our community,” Jill Gostin, 2026 IEEE president-elect, said in a news release. Bell was a founding vice president of the American Institute of Electrical Engineers, an IEEE predecessor society.\n“This exhibit shows the full arc of Bell’s work and the inventive thinking that helped shape modern communication, right through to the Internet and artificial intelligence,” Gostin said.\nBell’s groundbreaking work is honored with three separate IEEE Milestones: first intelligible voice transmission over electric wire; first distant speech transmission in Canada; and the early achievements of Bell Telephone Laboratories. \nReviewed by the IEEE History Committee and approved by the IEEE Board of Directors, IEEE Milestones recognize outstanding technical developments around the world that are at least 25 years old. The program is administered by the IEEE History and Heritage group.\nHow the telephone came to beBell was born and raised in Edinburgh. His father, Alexander Melville Bell, was an educator and researcher who devised a set of symbols that represented speech sounds, which he called “visible speech.” The elder Bell used the technique to teach deaf people to speak, according to the Engineering and Technology History Wiki.\nThe younger Bell followed in his father’s footsteps and taught visible speech in London. In 1872 he joined Boston University as a professor of elocution, but he was interested in the technological application of electricity and conducted research on the side.\nCombining his passions, Bell began developing a “harmonic telegraph” in 1872. It would transmit multiple messages by using musical tones of several frequencies. He based it off of a telegraph, which encoded text as sequences of on-and-off electrical pulses—Morse code—sent over a conducting wire. The pulses were decoded at the receiving end into readable text. Two years later Bell had the idea to use an “induced undulating current,” or an analog signal rather than a digital one, to transmit a person’s voice electrically. By June 1875 he had succeeded in transmitting sounds.\nHe filed an application for a U.S. patent in February 1876 describing a process for transmitting vocal sounds, according to the IEEE Global Museum exhibit. The USPTO issued it to Bell on 7 March.\nThree days later, Bell spoke to his assistant Thomas Watson, who was in the next room, using the harmonic telegraph.\nWhy are patents important?In late 2025 IEEE was approached by W. Bernard “Bernie” Carlson, a former IEEE Life Members’ Fellow in Electrical History, to partner on an event focused on Bell’s patent in connection to the 250th anniversary of the United States. Carlson is a professor emeritus of humanities and of engineering and society at the University of Virginia, in Charlottesville.\n“The patent has its own lore associated ",
    "published_at": "2026-12-24T19:00:03+00:00",
-   "fetched_at": "2027-01-01T09:53:32.453507+08:00",
+   "fetched_at": "2027-01-01T18:56:51.410835+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -61248,7 +61256,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.8,
+   "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 34,
@@ -62201,7 +62209,7 @@
    "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\n\n&mdash; Sholto Douglas, Anthropic, in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our m",
    "content": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\n\n&mdash; Sholto Douglas, Anthropic, in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\"\n\n Tags: ai-ethics, anthropic, claude, generative-ai, ai, llms",
    "published_at": "2026-12-26T05:10:47+00:00",
-   "fetched_at": "2027-01-01T09:53:33.663280+08:00",
+   "fetched_at": "2027-01-01T18:56:52.007220+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -65262,7 +65270,7 @@
    "summary": "Release: datasette-sparklines 0.1\n\n The plugin I built while recording this video.\n\n \n \n Tags: datasette",
    "content": "Release: datasette-sparklines 0.1\n\n The plugin I built while recording this video.\n\n \n \n Tags: datasette",
    "published_at": "2026-12-25T08:57:27+00:00",
-   "fetched_at": "2027-01-01T09:53:33.663492+08:00",
+   "fetched_at": "2027-01-01T18:56:52.007351+08:00",
    "date_assumed": false,
    "thin": true,
    "sources": [
@@ -65286,7 +65294,7 @@
    "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 28,
+   "importance_score": 25,
    "importance_level": "low",
    "event_type": "常规经营",
    "score_detail": {
@@ -65294,7 +65302,7 @@
     "event": 10,
     "breadth": 5,
     "density": 0,
-    "timeliness": 5,
+    "timeliness": 2,
     "focus_boost": false
    },
    "ai_summary": "Release: datasette-sparklines 0.",
@@ -66338,7 +66346,7 @@
    "summary": "1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%（按可比口径计算，详见附注二）。  1—11月份，规模以上工业企业中，国有控股企业实现利润总额22676.9亿元，同比增长12.1%；股份制企业实现利润总额57958.6亿元，增长19.6%；外商及港澳台投资企业实现利润总额16289.6亿元，增长0.6%；私...",
    "content": "1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%（按可比口径计算，详见附注二）。  1—11月份，规模以上工业企业中，国有控股企业实现利润总额22676.9亿元，同比增长12.1%；股份制企业实现利润总额57958.6亿元，增长19.6%；外商及港澳台投资企业实现利润总额16289.6亿元，增长0.6%；私营企业实现利润总额19825.7亿元，增长8.8%。  1—11月份，采矿业实现利润总额10981.2亿元，同比增长38.3%；制造业实现利润总额56885.4亿元，增长16.4%；电力、热力、燃气及水生产和供应业实现利润总额6682.0亿元，下降17.6%。  1—11月份，主要行业利润情况如下：计算机、通信和其他电子设备制造业利润同比增长1.0倍，有色金属冶炼和压延加工业增长62.4%，煤炭开采和洗选业增长61.0%，化学原料和化学制品制造业增长47.2%，石油和天然气开采业增长24.3%，纺织业增长3.8%，通用设备制造业增长3.3%，石油、煤炭及其他燃料加工业由亏转盈，专用设备制造业下降3.1%，电气机械和器材制造业下降7.9%，农副食品加工业下降19.0%，电力、热力生产和供应业下降21.7%，黑色金属冶炼和压延加工业下降25.4%，汽车制造业下降28.5%，非金属矿物制品业下降44.5%。  1—11月份，规模以上工业企业实现营业收入131.27万亿元，同比增长6.6%；发生营业成本111.69万亿元，增长6.2%；营业收入利润率为5.68%，同比提高0.41个百分点。  11月末，规模以上工业企业资产总计202.16万亿元，同比增长6.5%；负债合计118.52万亿元，增长7.1%；所有者权益合计83.64万亿元，增长5.5%；资产负债率为58.6%，同比上升0.3个百分点。  11月末，规模以上工业企业应收账款30.86万亿元，同比增长9.1%；产成品存货7.71万亿元，增长13.0%。  1—11月份，规模以上工业企业每百元营业收入中的成本为85.08元，同比减少0.36元；每百元营业收入中的费用为8.33元，同比减少0.16元。  11月末，规模以上工业企业每百元资产实现的营业收入为73.3元，同比增加0.4元；人均营业收入为196.1万元，同比增加12.9万元；产成品存货周转天数为21.3天，同比增加0.8天；应收账款平均回收期为72.2天，同比增加1.1天。  11月份，规模以上工业企业利润同比增长4.9%。    表1 2026年1-11月份规模以上工业企业主要财务指标 分 组营业收入营业成本利润总额金额（亿元）同比增长（%）金额（亿元）同比增长（%）金额（亿元）同比增长（%）总计1312665.96.61116861.96.274548.514.8其中：采矿业52253.410.433520.62.810981.238.3 制造业1142899.37.0977386.66.756885.416.4 电力、热力、燃气及水生产和供应业117513.21.2105954.62.86682.0-17.6其中：国有控股企业360460.55.5303743.65.022676.912.1其中：股份制企业1067033.37.3910632.56.757958.619.6 外商及港澳台投资企业240450.44.0201889.04.116289.60.6其中：私营企业448005.54.1384332.43.919825.78.8注：1.经济类型分组之间存在交叉，故各经济类型企业数据之和大于总计。2.本表部分指标存在总计不等于分项之和情况，是数据四舍五入所致，未作机械调整。  点击下载：相关数据表 表2 2026年1-11月份规模以上工业企业经济效益指标 分 组营业收入利润率每百元营业收入中的成本每百元营业收入中的费用每百元资产实现的营业收入人均营业收入资产负债率产成品存货周转天数应收账款平均回收期1-11月1-11月1-11月11月末11月末11月末11月末11月末（%）（元）（元）（元）（万元/人）（%）（天）（天）总计5.6885.088.3373.3196.158.621.372.2其中：采矿业21.0264.159.5337.8150.056.615.553.1 制造业4.9885.528.6186.1189.358.323.674.3 电力、热力、燃气及水生产和供应业5.6990.165.1236.3384.660.71.459.6其中：国有控股企业6.2984.275.9954.3333.057.912.755.5其中：股份制企业5.4385.348.1172.0195.459.621.569.9 外商及港澳台投资企业6.7783.969.3179.9203.153.620.082.4其中：私营企业4.4385.799.8590.6141.259.927.176.8 表3 2026年1-11月份规模以上工业企业主要财务指标（分行业） 行 业营业收入营业成本利润总额金额同比增长金额同比增长金额同比增长（亿元）（%）（亿元）（%）（亿元）（%）总计1312665.96.61116861.96.274548.514.8 煤炭开采和洗选业26854.513.617986.55.74808.361.0 石油和天然气开采业12404.418.76617.911.43666.924.3 黑色金属矿采选业3801.5-10.23030.8-10.1404.5-14.7 有色金属矿采选业4663.121.42213.11.81810.555.6 非金属矿采选业2509.2-16.61801.8-15.2235.9-27.8 开采专业及辅助性活动2017.9-6.41868.5-5.554.838.4 其他采矿业2.73.81.90.00.30.0 农副食品加工业47258.91.643946.02.0859.7-19.0 食品制造业20101.53.815856.84.11452.2-3.4 酒、饮料和精制茶制造业11783.1-7.47888.4-5.92229.3-15.2 烟草制品业13680.60.53944.1-0.51778.30.4 纺织业19674.23.017480.62.7542.73.8 纺织服装、服饰业8880.8-2.27473.0-2.6300.8-11.3 皮革、毛皮、羽毛及其制品和制鞋业5518.4-6.64757.4-6.5239.3-14.2 木材加工和木、竹、藤、棕、草制品业5679.9-14.35209.4-14.090.8-40.7 家具制造业4771.2-9.93956.5-9.3135.5-41.7 造纸和纸制品业12721.42.611250.12.8318.8-3.5 印刷和记录媒介复制业5513.4-0.14592.80.3228.7-12.6 文教、工美、体育和娱乐用品制造业10550.9-12.99212.7-13.9319.1-24.4 石油、煤炭及其他燃料加工业51580.39.843178.57.91173.4（注1） 化学原料和化学制品制造业87253.09.974820.48.64808.947.2 医药制造业21099.3-0.812205.80.72961.22.2 化学纤维制造业9726.54.08782.72.0404.769.0 橡胶和塑料制品业28382.83.024023.03.31268.9-10.7 非金属矿物制品业35221.5-10.830187.2-10.3728.9-44.5 黑色金属冶炼和压延加工业67954.6-1.764896.1-0.8760.1-25.4 有色金属冶炼和压延加工业99687.715.292073.713.35286.262.4 金属制品业43674.34.438762.54.81322.9-8.1 通用设备制造业48199.25.839020.95.83261.63.3 专用设备制造业36085.86.528004.56.62470.6-3.1 汽车制造业101270.11.190437.12.43142.1-28.5 铁路、船舶、航空航天和其他运输设备制造业17307.711.614280.711.31390.711.7 电气机械和器材制造业115165.011.299861.212.25120.8-7.9 计算机、通信和其他电子设备制造业188147.921.8159396.018.512762.1103.1 仪器仪表制造业10604.97.97834.07.8978.7-1.2 其他制造业1881.92.51531.82.0100.3-3.1 废弃资源综合利用业10783.2-0.510184.6-1.3248.417.7 金属制品、机械和设备修理业2739.39.92338.310.7199.72.4 电力、热力生产和供应业92029.30.383063.82.25419.5-21.7 燃气生产和供应业21218.55.719824.35.7844.013.4 水的生产和供应业4265.5-0.93066.5-0.5418.5-5.2注：1.石油、煤炭及其他燃料加工业上年同期为亏损，无法计算同比增速。2.本表部分指标存在总计不等于分项之和情况，是数据四舍五入所致，未作机械调整。  附注  一、指标解释及相关说明  1.利润总额：指企业在生产经营过程中各种收入扣除各种耗费后的盈余，反映企业在报告期内实现的盈亏总额。  2.营业收入：指企业从事销售商品、提供劳务和让渡资产使用权",
    "published_at": "2026-12-27T09:30:01+08:00",
-   "fetched_at": "2027-01-01T09:53:46.046109+08:00",
+   "fetched_at": "2027-01-01T18:57:11.264872+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -67848,7 +67856,7 @@
    "summary": "Publishing Git repos with a static site generator\n\nLovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \"dumb protocol\", which supports serving a read-only copy of a repository using static file served over HTTP.\n\n Via Lobste.rs\n\n Tags: git, open-source",
    "content": "Publishing Git repos with a static site generator\n\nLovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \"dumb protocol\", which supports serving a read-only copy of a repository using static file served over HTTP.\n\n Via Lobste.rs\n\n Tags: git, open-source",
    "published_at": "2026-12-27T12:25:25+00:00",
-   "fetched_at": "2027-01-01T09:53:33.662956+08:00",
+   "fetched_at": "2027-01-01T18:56:52.006954+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -68015,7 +68023,7 @@
    "summary": "Endings and Beginnings\n\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.\n\nI share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:\n\nMany of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this ",
    "content": "Endings and Beginnings\n\nArmin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.\n\nI share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:\n\nMany of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...]\n\nThe fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one. And we won it. Now our view has to shift to a dramatically different environment where large language models are trained on information in the open, but the doors are being closed behind the companies that came first.\n\nMany of our communities see this change as a threat to their existence, and they are not wrong about the risks. But much of what is happening is also aligned with the values we fought for in the first place.\n\nAnd precisely because there are moral challenges and because we might see a complete reconfiguration of labor I wish many of the people who are currently opting out of that conversation were part of it.\n\n Tags: armin-ronacher, open-source, ai, generative-ai, llms, coding-agents",
    "published_at": "2026-12-27T11:54:04+00:00",
-   "fetched_at": "2027-01-01T09:53:33.663111+08:00",
+   "fetched_at": "2027-01-01T18:56:52.007088+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -68508,7 +68516,7 @@
    "summary": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News.\nSince I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.\n\nIt used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.\n\nNow, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can revie",
    "content": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News.\nSince I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.\n\nIt used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on.\n\nNow, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later.\n\n \n \n Tags: technical-debt, hacker-news, coding-agents",
    "published_at": "2026-12-27T10:05:56+00:00",
-   "fetched_at": "2027-01-01T09:53:33.663201+08:00",
+   "fetched_at": "2027-01-01T18:56:52.007156+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -71122,7 +71130,7 @@
    "summary": "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation.\nAnalog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consuming wait for data to move between memory and logic chips. Researchers have explored it for edge devices like wearables and autonomous vehicles, where fast, low-power inference is of the essence.\nLow acc",
    "content": "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models. AI accelerators and related hardware abound these days, but Vanguard’s product isn’t like most others in one crucial regard: It does analog computation.\nAnalog AI is not a new idea. It operates right on the computer memory, eliminating the time- and energy-consuming wait for data to move between memory and logic chips. Researchers have explored it for edge devices like wearables and autonomous vehicles, where fast, low-power inference is of the essence.\nLow accuracy has kept analog from handling heavy-duty LLMs. Yet chip designers like Mythic, EnCharge AI, and others are now exploring analog for tasks that formerly belonged to GPUs because data centers’ endless hunger for power makes low-power analog look temptingly attractive by comparison. If they are right, analog could run LLMs with a fraction of the power of today’s data-center systems.\n“The industry is at a point right now where power efficiency across the board is the binding constraint,” says Naveen Verma, EnCharge’s CEO and an electrical engineer at Princeton University.\nAnalog Confronts the von Neumann Bottleneck\nData centers are notorious gluttons for power, owing in part to a fundamental design principle. For decades, chipmakers zoned logic and memory into different neighborhoods within a computer, using data buses to shuttle information between the two.\nWHAT ANALOGIZATION DOES FOR COMPUTING\nTraditional GPUs lose energy and time moving data between memory and processors. If analog chips can keep the noise down, they could move calculations to the memory, saving energy and time.\n\nWHAT ANALOGIZATION DOES FOR COMPUTING\nTraditional GPUs lose energy and time moving data between memory and processors. If analog chips can keep the noise down, they could move calculations to the memory, saving energy and time.\nGPU or other AI accelerator\nTraditional GPUs have to move data between memory and processor at a high energy cost and with limited bandwidth. \n\nEarly current-based analog AI chip\nAnalog approaches perform calculations using current in the memory, saving energy. But errors accumulate, limiting the size of computation. \n\nNew analog AI chip\nNewer analog approaches limit errors, allowing for large computations while still saving energy. \nAlas, modern AI has outgrown its hardware’s transport infrastructure. Since at least the 1990s, interconnect bandwidth has not kept pace with the explosion in peak processing power.\nThe resulting congestion, known as the von Neumann bottleneck, means processors must often wait for their data to arrive. AI computing is particularly vulnerable because it requires the repetitive retrieval of model weights from memory. When researchers tested several different open-source LLMs on an Nvidia H100 GPU, they found its processors idled for more than half the time on average. This explains why the vast majority of a GPU’s power budget is spent on memory access. Typically, more power buys more operations per second, but those returns diminish sharply in today’s data-center systems.\nEngineers have floated many ideas for relieving the congestion. One is to redesign the hardware to cut trips short by ensuring that data doesn’t leave its local district, since shorter trips require less power. The company d-Matrix’s Raptor, for example, stacks logic atop memory, shortening most data movement from millimeters to micrometers.\nWhat, then, if you cut the distance to zero by computing in the memory itself, as some conventional digital chipmakers are doing?\nThis is where analog enters the scene. In analog hardware like resistive RAM, flash memory, and analog SRAM, you can store values as electrical conductance (or equivalently, as resistance) that interacts with passing current. This approach is particularly beneficial for neural networks because it’s easy to store model weights in those values. Applying a voltage representing",
    "published_at": "2026-12-26T15:00:02+00:00",
-   "fetched_at": "2027-01-01T09:53:32.452893+08:00",
+   "fetched_at": "2027-01-01T18:56:51.410040+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -71141,15 +71149,15 @@
     "TEC-BCI",
     "TEC-QUANT"
    ],
-   "track_id": "TEC-COMPUTE",
+   "track_id": "TEC-SEMI",
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
    "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 37,
-   "importance_level": "low",
+   "importance_score": 43,
+   "importance_level": "normal",
    "event_type": "常规经营",
    "score_detail": {
     "source": 17,
@@ -71157,7 +71165,7 @@
     "breadth": 5,
     "density": 0,
     "timeliness": 5,
-    "focus_boost": false
+    "focus_boost": true
    },
    "ai_summary": "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models.",
    "ai_summary_raw": "In 2027, chipmaker Mythic AI will launch Vanguard, a data-processing device designed for the hefty workloads of large language models.",
@@ -72320,7 +72328,7 @@
    "summary": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero, a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1, by the end of 2027.\nJet1 is a proof of concept for a future passenger plane. A successful flight would help JetZero raise the money to design, build, and certify its planned commercial successor, the Z4. The Z4 would target what the industry calls the “middle of the market”: jets with 200 to 270 seats flying medi",
    "content": "A full-scale demonstration aircraft shaped like a manta ray is taking form in a hangar in California’s Mojave Desert. JetZero, a startup based in Long Beach, Calif., says this flying wing could cut airliner fuel use by up to half. The company aims to fly the demonstrator, called Jet1, by the end of 2027.\nJet1 is a proof of concept for a future passenger plane. A successful flight would help JetZero raise the money to design, build, and certify its planned commercial successor, the Z4. The Z4 would target what the industry calls the “middle of the market”: jets with 200 to 270 seats flying medium- to long-haul routes. Airbus’s A321neo serves that segment today. So did Boeing’s 757 and 767, which airlines are now retiring.\nIn a conventional jet, a tube-shaped fuselage holds the passengers, and the wings attached to it produce most of the lift. A blended wing body (BWB) like Jet1 merges the fuselage and wings into a single lifting surface so that nearly the entire aircraft generates lift. Jet1’s wide, flat cabin replaces the tube, allowing more flexible interiors and larger windows. Engines mounted atop the rear are meant to reduce ground noise and improve efficiency.\nThe idea dates back to the 1920s but has resurged in recent years. Airbus has worked on BWB demonstrators since 2017, testing a scale model called Maveric in 2019. NASA has studied BWBs for decades, and Boeing nearly built one, but no full-scale BWB airliner exists. “This design is inevitable,” says Dean Peters, a retired U.S. Navy vice admiral who leads JetZero’s demonstrator program. “It’s just a matter of who’s going to build it.”\nBuilding a Giant in MojaveIn the U.S., the Air Force is putting $235 million into Jet1. It sees BWBs as a possible basis for future cargo planes and refueling tankers. The venture arms of United Airlines and Alaska Airlines have also invested.\nThe Air Force has set a specific goal for Jet1: It must beat the lift-to-drag ratio of a conventional 767-size jet by 30 percent. That ratio is a core measure of aerodynamic efficiency, because an aircraft that makes more lift for each unit of drag burns less fuel.\nWhether Jet1 hits that target depends on the hardware taking shape in the Mojave. JetZero has contracted Scaled Composites, a specialist in envelope-pushing experimental aircraft, to build the demonstrator. Scaled is a subsidiary of Northrop Grumman, which is also a JetZero investor.\n The Jet1 demonstrator is fabricated by Scaled Composites inside a giant hangar in Mojave, Calif.JetZero \nLike the Boeing 787 and Airbus A350, Jet1 is built from carbon-fiber composites. Unlike those two airliners, Jet1’s composite components are huge. The all-composite wings span roughly 56 meters. The production Z4’s will stretch to about 65 meters.\nAs of October, Peters says, the team had nearly finished the test cockpit. In the forward fuselage, the lower skins—the large composite panels that form the aircraft’s shell—were in place. Mounted on top of them were bulkheads, the solid walls that divide the fuselage into compartments. So were the ring frames, the ribs that enable the fuselage to hold its shape.\nThese parts are too large to fit in a standard autoclave, a pressurized oven used to cure composite parts. So Scaled builds ovens around each structure and cures it in place. That’s fine for a one-off demonstrator, Peters says, but too slow for a production airliner. The company is still working on a way to make the parts at scale, he says.\n“This design is inevitable. It’s just a matter of who’s going to build it.” –Dean Peters, JetZero\nJet1 uses PW2000-series jet engines from Pratt & Whitney, which powered the Boeing 757. But instead of hanging beneath the wings, the engines will sit on top of the airframe. Collins Aerospace, an RTX subsidiary, headquartered in Charlotte, N.C., is building custom housings that will enclose the engines and channel air into and out of them.\nMounting the engines up top meant rerouting the wiring, fuel lines, and hydraul",
    "published_at": "2026-12-27T15:00:02+00:00",
-   "fetched_at": "2027-01-01T09:53:32.452328+08:00",
+   "fetched_at": "2027-01-01T18:56:51.409441+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -72343,7 +72351,7 @@
    "market_primary": "M-GL",
    "market_related": [],
    "content_type": "fact",
-   "classify_confidence": 0.85,
+   "classify_confidence": 0.8,
    "classify_method": "llm",
    "status": "published",
    "importance_score": 37,
@@ -72617,7 +72625,7 @@
    "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the [&#8230;]",
    "content": "The Art Frame 2 is at its best when displaying traditional paintings in bright, natural light. | Photo: Sheena Vasani / The Verge \n\nIhave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around.\n\nNot only was I struck by how much some of the artwork resembled actual prints, but I also had more fun than I expected experimenting with the display. I even enjoyed using some of SwitchBot's gimmicky AI tools to turn my own doodles into artwork, which I was happy to put on display. Despite its shortcomings, the Art Frame 2 is a surprisingly versatile way to bring more art into your …\n\nRead the full story at The Verge.",
    "published_at": "2026-12-23T17:52:10-05:00",
-   "fetched_at": "2027-01-01T09:53:32.529123+08:00",
+   "fetched_at": "2027-01-01T18:56:51.431208+08:00",
    "date_assumed": false,
    "thin": false,
    "sources": [
@@ -72638,21 +72646,13 @@
    "track_id": "TEC-CE",
    "market_primary": "M-GL",
    "market_related": [],
-   "content_type": "fact",
+   "content_type": "opinion",
    "classify_confidence": 0.9,
    "classify_method": "llm",
    "status": "published",
-   "importance_score": 29,
-   "importance_level": "low",
-   "event_type": "常规经营",
-   "score_detail": {
-    "source": 12,
-    "event": 10,
-    "breadth": 5,
-    "density": 0,
-    "timeliness": 2,
-    "focus_boost": false
-   },
+   "importance_score": 0,
+   "importance_level": "opinion",
+   "event_type": "观点评论",
    "ai_summary": "The Art Frame 2 is at its best when displaying traditional paintings in bright, natural light.",
    "ai_summary_raw": "The Art Frame 2 is at its best when displaying traditional paintings in bright, natural light.",
    "summary_method": "first_sentence",
