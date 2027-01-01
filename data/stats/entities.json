@@ -1,34 +1,42 @@
 [
  {
+  "name": "Trump",
+  "count": 32
+ },
+ {
   "name": "Cuba",
   "count": 30
  },
  {
-  "name": "Trump",
-  "count": 29
- },
- {
   "name": "Claude",
-  "count": 27
+  "count": 28
  },
  {
   "name": "芯片",
-  "count": 25
+  "count": 26
  },
  {
   "name": "Anthropic",
   "count": 24
  },
  {
+  "name": "Donald",
+  "count": 20
+ },
+ {
   "name": "网络安全",
-  "count": 18
+  "count": 19
  },
  {
   "name": "Google",
-  "count": 18
+  "count": 19
  },
  {
-  "name": "Donald",
+  "name": "美联储",
+  "count": 17
+ },
+ {
+  "name": "Bloomberg",
   "count": 17
  },
  {
@@ -36,7 +44,7 @@
   "count": 15
  },
  {
-  "name": "Bloomberg",
+  "name": "Gemini",
   "count": 15
  },
  {
@@ -48,12 +56,8 @@
   "count": 14
  },
  {
-  "name": "美联储",
-  "count": 13
- },
- {
-  "name": "Gemini",
-  "count": 13
+  "name": "GPT",
+  "count": 12
  },
  {
   "name": "IPO",
@@ -72,15 +76,7 @@
   "count": 11
  },
  {
-  "name": "GPT",
-  "count": 10
- },
- {
   "name": "大模型",
-  "count": 10
- },
- {
-  "name": "GDP",
   "count": 10
  },
  {
@@ -112,7 +108,15 @@
   "count": 9
  },
  {
+  "name": "黄金",
+  "count": 9
+ },
+ {
   "name": "算力",
+  "count": 9
+ },
+ {
+  "name": "Grok",
   "count": 9
  },
  {
@@ -120,7 +124,11 @@
   "count": 8
  },
  {
-  "name": "黄金",
+  "name": "GDP",
+  "count": 8
+ },
+ {
+  "name": "After",
   "count": 8
  },
  {
@@ -140,23 +148,15 @@
   "count": 8
  },
  {
+  "name": "SpaceX",
+  "count": 8
+ },
+ {
   "name": "Alexandr",
   "count": 8
  },
  {
   "name": "原油",
   "count": 7
- },
- {
-  "name": "Iran",
-  "count": 7
- },
- {
-  "name": "University",
-  "count": 6
- },
- {
-  "name": "AI-assisted",
-  "count": 6
  }
 ]
