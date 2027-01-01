@@ -1,8 +1,8 @@
 {
  "week_key": "2026-W52",
- "generated_at": "2027-01-01T18:57:50+08:00",
- "total": 1341,
- "fact_count": 1102,
+ "generated_at": "2027-01-02T03:46:55+08:00",
+ "total": 1342,
+ "fact_count": 1103,
  "opinion_count": 239,
  "track_activity": [
   {
@@ -10,18 +10,18 @@
    "name": "大模型",
    "domain": "tech",
    "is_focus": true,
-   "count": 124,
+   "count": 125,
    "opinion_count": 10,
-   "score": 3941.8
+   "score": 3963.2
   },
   {
    "track_id": "TEC-AI",
    "name": "AI 应用与智能体",
    "domain": "tech",
    "is_focus": true,
-   "count": 123,
+   "count": 122,
    "opinion_count": 38,
-   "score": 3792.0
+   "score": 3768.8
   },
   {
    "track_id": "MAC-TRADE",
@@ -55,9 +55,9 @@
    "name": "算力与基础设施",
    "domain": "tech",
    "is_focus": false,
-   "count": 33,
+   "count": 34,
    "opinion_count": 3,
-   "score": 1103.4
+   "score": 1129.6
   },
   {
    "track_id": "INV-EXIT",
@@ -84,7 +84,7 @@
    "is_focus": false,
    "count": 33,
    "opinion_count": 3,
-   "score": 915.6
+   "score": 913.8
   },
   {
    "track_id": "MAC-GLOBAL",
@@ -96,22 +96,22 @@
    "score": 849.0
   },
   {
-   "track_id": "TEC-SEMI",
-   "name": "半导体",
-   "domain": "tech",
-   "is_focus": true,
-   "count": 24,
-   "opinion_count": 1,
-   "score": 836.4
-  },
-  {
    "track_id": "TEC-AUTO",
    "name": "自动驾驶与智能车",
    "domain": "tech",
    "is_focus": false,
-   "count": 26,
+   "count": 27,
    "opinion_count": 3,
-   "score": 806.0
+   "score": 832.2
+  },
+  {
+   "track_id": "TEC-SEMI",
+   "name": "半导体",
+   "domain": "tech",
+   "is_focus": true,
+   "count": 23,
+   "opinion_count": 1,
+   "score": 806.6
   },
   {
    "track_id": "MAC-FP",
@@ -181,9 +181,9 @@
    "name": "投资政策与监管",
    "domain": "investment",
    "is_focus": false,
-   "count": 9,
+   "count": 10,
    "opinion_count": 4,
-   "score": 316.2
+   "score": 337.6
   },
   {
    "track_id": "MAC-FX",
@@ -214,14 +214,14 @@
   }
  ],
  "market_dist": {
-  "M-GL": 960,
+  "M-GL": 961,
   "M-A": 150,
   "M-HK": 125,
   "M-CN": 106
  },
  "importance_dist": {
-  "normal": 298,
-  "low": 632,
+  "normal": 297,
+  "low": 634,
   "critical": 55,
   "important": 117
  },
@@ -235,7 +235,7 @@
   "OpenAI 官方博客": 10,
   "The Decoder": 53,
   "MIT 科技评论": 13,
-  "The Verge": 64,
+  "The Verge": 65,
   "美联储": 1,
   "Simon Willison": 18,
   "Google AI 博客": 1,
@@ -306,11 +306,11 @@
    "count": 17
   },
   {
-   "name": "算力",
+   "name": "数据中心",
    "count": 17
   },
   {
-   "name": "数据中心",
+   "name": "算力",
    "count": 17
   },
   {
@@ -406,7 +406,7 @@
    "count": 9
   }
  ],
- "total_score": 24452.0,
- "other_count": 332,
+ "total_score": 24492.4,
+ "other_count": 331,
  "other_opinion_count": 34
 }
