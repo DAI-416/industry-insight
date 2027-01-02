@@ -1,6 +1,6 @@
 {
  "week_key": "2026-W52",
- "generated_at": "2027-01-02T03:46:55+08:00",
+ "generated_at": "2027-01-02T09:58:16+08:00",
  "total": 1342,
  "fact_count": 1103,
  "opinion_count": 239,
@@ -20,7 +20,7 @@
    "domain": "tech",
    "is_focus": true,
    "count": 122,
-   "opinion_count": 38,
+   "opinion_count": 37,
    "score": 3768.8
   },
   {
@@ -83,7 +83,7 @@
    "domain": "tech",
    "is_focus": false,
    "count": 33,
-   "opinion_count": 3,
+   "opinion_count": 4,
    "score": 913.8
   },
   {
@@ -96,15 +96,6 @@
    "score": 849.0
   },
   {
-   "track_id": "TEC-AUTO",
-   "name": "自动驾驶与智能车",
-   "domain": "tech",
-   "is_focus": false,
-   "count": 27,
-   "opinion_count": 3,
-   "score": 832.2
-  },
-  {
    "track_id": "TEC-SEMI",
    "name": "半导体",
    "domain": "tech",
@@ -112,6 +103,15 @@
    "count": 23,
    "opinion_count": 1,
    "score": 806.6
+  },
+  {
+   "track_id": "TEC-AUTO",
+   "name": "自动驾驶与智能车",
+   "domain": "tech",
+   "is_focus": false,
+   "count": 26,
+   "opinion_count": 3,
+   "score": 806.0
   },
   {
    "track_id": "MAC-FP",
@@ -132,15 +132,6 @@
    "score": 749.8
   },
   {
-   "track_id": "MAC-DATA",
-   "name": "增长与景气数据",
-   "domain": "macro",
-   "is_focus": false,
-   "count": 20,
-   "opinion_count": 3,
-   "score": 743.6
-  },
-  {
    "track_id": "TEC-CE",
    "name": "消费电子与智能硬件",
    "domain": "tech",
@@ -148,6 +139,15 @@
    "count": 26,
    "opinion_count": 6,
    "score": 708.8
+  },
+  {
+   "track_id": "MAC-DATA",
+   "name": "增长与景气数据",
+   "domain": "macro",
+   "is_focus": false,
+   "count": 19,
+   "opinion_count": 3,
+   "score": 705.4
   },
   {
    "track_id": "MAC-CMD",
@@ -306,11 +306,11 @@
    "count": 17
   },
   {
-   "name": "数据中心",
+   "name": "算力",
    "count": 17
   },
   {
-   "name": "算力",
+   "name": "数据中心",
    "count": 17
   },
   {
@@ -406,7 +406,7 @@
    "count": 9
   }
  ],
- "total_score": 24492.4,
- "other_count": 331,
+ "total_score": 24428.0,
+ "other_count": 333,
  "other_opinion_count": 34
 }
